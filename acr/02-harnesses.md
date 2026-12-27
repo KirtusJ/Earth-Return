@@ -30,3 +30,9 @@ Empress controls used the upstream tests/golden.py implementation, NumPy float64
 
 In the private Lattice working graph, I pinned the first nine notes, revised the visibility input in light of the communications reference and checked that both the pacing test and its reviewer were flagged downstream. Rewrote the affected judgments and checked the updated dependency path with the new baseline locked. The same methods will be applied to story assumptions. No game text comes from Lattice.
 
+
+## 00:11–00:12 · Try to break the harness
+
+Ran both upstream Lattice backend QA suites through the Windows adapter and the workspace unit suite. All 13 backend tests and 7 workspace tests passed. That covers the imported subset, not the Linux release, the UI or the game. The native console probe survived 4,096 piped commands, an unterminated final line, empty input, and a line longer than 64 KiB. A separate Windows pseudo-terminal trial via pywinpty 3.1.2 and pyte 0.8.2 showed the expected prompt output, echoed input and exit code 0. The raw terminal can return a carriage return before newline. Normalize it before matching a command.
+
+G1 is bounded to the checks in these two records. Active limitations include the absence of a D volume, an experimental model that failed controls, no external human playtester, and an untried live guest round trip. Check actual collaboration and product behavior at G5. No preflight probe counts as a playthrough.
