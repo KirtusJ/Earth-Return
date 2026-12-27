@@ -277,7 +277,7 @@ The hands follow the cutters down. You get a good second in which to see the sha
 From side to side, as far down as you can see, it's full of the backs of hands. Your light picks out the fine hairs. Acres of them, all moving in the draught.
 *The top pair comes up again. Each hand has the shape of a tool clenched inside it.
 >across|Brace on the lip and reach Nell before they open|d_catch
->below|Turn your light into the seam between the hands|d_orchard
+>below|Lean over the lip to light the seam between the hands|d_orchard
 
 @d_orchard|The shelter belt|73|loss
 At the bottom is the crown of a spruce in full sun. Then an entire hillside seen from above, right down to your open truck. There's a figure heading in to collect the wire.
@@ -341,7 +341,8 @@ Six fresh cylinders and a row of black masks look down at you from their clips. 
 ?short|Nell fits you out first. The short bottle comes off with a little frost round the valve.
 ?lit|The spare lamp is on Nell's good wrist now. She gives it a shake to show you it's working.
 While you get her into the harness something knocks on the rock. Behind you a white face has come up into the air. Its first breath whistles through a chipped tooth.
-*Your sister's good hand is holding your belt. The face in the water is holding your belt too. You feel the two pulls exactly together.
+Your sister's good hand is holding your belt. The woman in the water is holding it too.
+*You feel the two pulls exactly together. On Nell's side the leather slips a little with each pull. On the other side it dimples like flesh.
 >drop|Ask both of them to drop what they're holding|d_belt
 >light|Shine a second lamp across the pool|d_shadow|-spare,+lit|spare
 >call|Ask each one a question only Nell would know|d_memory
@@ -365,7 +366,7 @@ It has a terrible, practical little smile. It knows what hands are for.
 
 @d_split|No purchase|72
 You get one jaw of the cutters under the belt. The cut end falls away on Nell's side. On the other it sticks straight out in the air, as stiff as a rule.
-The old rule comes back to you. Cut round anything healed over.
+You remember the pencil digging into the card. Cut round anything healed over.
 *The waist strap of your harness is separate. The receiver is still clipped to the belt, inside its sealed bag.
 >leave|Leave the field set on the belt|d_water|+bare,-doubt,-certain,-short,-meter
 >salvage|Unclip the bag and bring the set out|d_pocket
@@ -455,7 +456,9 @@ Nell flies forward into the dark. You try to follow and a bright thread comes ti
 >bolt|Take the pain and swim hard for the exit|d_filament
 
 @d_filament|From the end|77|loss
-It's quite a lot longer than you think, the nerve that runs into your middle finger. You can feel your shoulder pass through the eye of the stitch before you lose the use of your back.
+?!scar|It's quite a lot longer than you think, the nerve that runs into your middle finger.
+?scar|You could have sworn the wire in your wrist was only an inch long. The first yard comes out clean. The rest is braided with a thick yellow nerve.
+You can feel your shoulder pass through the eye of the stitch before you lose the use of your back.
 
 @d_join|The upwelling|64
 There is daylight in the water.
@@ -533,7 +536,8 @@ You put your hand flat against the glass. Holt puts his palm against yours. A pa
 ?pledge|You move your lips. "I'll see you home." This time you look at the hand.
 ?!pledge|You look from his hand to the truck, the way you used to when a job was done.
 Very slowly, he rolls the window down. For one inch there's nothing between your palms.
-*The last turn of white tape has a little square ear, folded out for cold hands. His nail is under it. All he needs is a little more room to turn his wrist.
+His thumb works against yours. There's a square ear of white tape on the last strand.
+*His nail is under the fold. All he needs is a little more room to turn his wrist.
 >room|Draw your hand away and give him room|d_release|+holt
 >hold|Keep his hand pressed to yours|d_cab
 

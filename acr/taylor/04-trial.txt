@@ -1,0 +1,20 @@
+* Reading your wish
+Your wish and the page about how things are made go to the model "home". Nothing else of yours does, unless you allow it.
+* The model writes
+| On the far side of the alder hangs the yard of slack you left at the truck.
+|
+| The measure is the risk. A line worker might judge a yard by eye. Leave room for a second loop.
+* The checkweighman asks you
+? Put "The loose yard" into your system?
+  One sentence for the alder if the player paid out wire at the truck.
+  text, 3 lines, 173 bytes
+  It goes to /notes/the-loose-yard.txt
+  Checksum d955d5c54244a63342f932dc49533407da4ca5b6da1d2a1bd805530c17cf3cc7
+  yes, no, or all (everything in that folder)
+> yes
+All done! It's in /notes/the-loose-yard.txt now. Say: open it. Or tell me what should be different.
++ /notes/the-loose-yard.txt
+> read /notes/the-loose-yard.txt
+On the far side of the alder hangs the yard of slack you left at the truck.
+
+The measure is the risk. A line worker might judge a yard by eye. Leave room for a second loop.

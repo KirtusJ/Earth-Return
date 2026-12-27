@@ -4,7 +4,9 @@ Run after building. Use --all-states for a longer sweep of every reachable
 state with GEAR and a bad command to check that the trail stays intact.
 """
 from __future__ import annotations
-from collections import Counter
+from collections import Counter, deque
+from concurrent.futures import ThreadPoolExecutor
+from threading import Lock
 import argparse
 import hashlib
 import re
@@ -17,6 +19,7 @@ PAGES, FLAGS = read()
 OBJECTS = [row.split("|",1) for row in (ROOT/"story/kit.txt").read_text().splitlines()
            if row.strip() and not row.startswith("#")]
 RUNS = Counter()
+COUNTER_LOCK = Lock()
 
 
 def flatten(s):
@@ -25,8 +28,9 @@ def flatten(s):
 
 def run_bytes(raw, mode):
     p = subprocess.run([BIN, "--"+mode], input=raw, capture_output=True, timeout=45)
-    RUNS["processes"] += 1
-    RUNS["input_lines"] += raw.count(b"\n")
+    with COUNTER_LOCK:
+        RUNS["processes"] += 1
+        RUNS["input_lines"] += raw.count(b"\n")
     assert p.returncode == 0 and not p.stderr, (p.returncode,p.stderr[-500:],p.stdout[-400:])
     s = p.stdout.decode("ascii")
     assert ("\x1b" in s) == (mode=="color")
@@ -177,31 +181,47 @@ def exhaustive():
     import struct
     path = (ROOT/"build/cases.bin").read_bytes()
     pages = list(PAGES.values())
-    pending = []
+    jobs = deque()
 
-    def batch():
-        cmds = []
-        for _,_,history in pending:
-            cmds += ["resume "+spool(history),"gear","9foo","save"]
-        frames = iter(play(cmds))
-        for page, facts, history in pending:
+    def batches():
+        p = 8
+        pending = []
+        while p < len(path):
+            word,_,n,h,_ = struct.unpack_from("<QHBBH",path,p)
+            history = path[p+14:p+14+h]
+            facts = frozenset(f for i,f in enumerate(FLAGS) if (word>>(i+10)) & 1)
+            pending.append((pages[(word&1023)-1],facts,history))
+            p += 14+h+12*n
+            if len(pending) == 512:
+                yield pending
+                pending = []
+        if pending:
+            yield pending
+
+    def verify_batch():
+        batch, future = jobs.popleft()
+        frames = iter(future.result())
+        for page, facts, history in batch:
             verify_frame(next(frames),page,facts,"plain")
             check_gear(flatten(next(frames)),facts)
-            next(frames)
+            refusal = ["printed number", "RETRY", "START again"][page.kind]
+            assert refusal in next(frames), (page.name, refusal)
             assert "RESUME "+spool(history)+"\n" in next(frames)
-        pending.clear()
+        RUNS["full_states"] += len(batch)
+        if RUNS["full_states"] % 16384 == 0:
+            print("State sweeps verified", RUNS["full_states"], flush=True)
 
-    p = 8
-    while p < len(path):
-        word,meta,n,h,check = struct.unpack_from("<QHBBH",path,p)
-        history = path[p+14:p+14+h]
-        facts = frozenset(f for i,f in enumerate(FLAGS) if (word>>(i+10)) & 1)
-        pending.append((pages[(word&1023)-1],facts,history))
-        if len(pending) >= 512:
-            batch()
-        p += 14+h+12*n
-    if pending:
-        batch()
+    # Bounded in-flight terminal sessions. Verify and count in source order.
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for batch in batches():
+            cmds = []
+            for _,_,history in batch:
+                cmds += ["resume "+spool(history),"gear","9foo","save"]
+            jobs.append((batch, pool.submit(play,cmds)))
+            if len(jobs) >= 5:
+                verify_batch()
+        while jobs:
+            verify_batch()
 
 
 if __name__ == "__main__":
@@ -215,5 +235,6 @@ if __name__ == "__main__":
     adverse()
     if args.all_states:
         exhaustive()
+        assert RUNS["full_states"] == stats["states"]
     print("PASS",dict(RUNS))
 

@@ -1,0 +1,34 @@
+# Field book 05 · Release review
+
+**Spoilers, including the ending.** Focused review of the four claims in [01](01-grounding.md). Retain the opening scope and authority. All times UTC on 27 December 2026. Evidence from [harness tests](02-harnesses.md), [first construction](03-construction.md) and [intermediate builds](04-playtest.md) is dated to those activities. Recheck the shipping candidate separately.
+
+## 00:39–00:46 · Corrections
+
+* At the return siphon a player carrying no useful tool or spare light could face two choices without knowing what either woman held. Both hands and the belt are now in the body. LOOK adds a difference in how the material gives under pressure.
+* At the window the last fold of white tape is now visible before giving Holt room, even if the player never learned a splice. Holding on is still a terrible temptation. The decoy choice now declares that you lean over the lip. A thread caught in an old wound produces the wrist version of the death.
+* The crew compared routes that differed by one early decision. An old gear line still listed the reel when the player had cut its strap. It now lists the helmet and cutters. The note about slack now says what you did, since the wire you meet later may be pulling regardless.
+* The first yard of slack could be taken up without an acknowledgement. At 00:43:50–00:45:11 we took this back through Taylor. [Brief](taylor/04-brief.txt), [home response](taylor/yard.reply.txt), [guest display and read-back](taylor/04-trial.txt). The new line puts the same loose yard on the far side of a tree. A worker could be mistaken about its length. Leave time for doubt. Only the player who let out that yard and used the rag sees it. Request SHA-256 e334934813b3e6176b1e7b906346f19f7cc9a9d3d6a949d7576d9f77ab3935cf. Reply 11f3bd29af6a37ef34f66914046d434a724d91c6e6846bfc93975e8868c71abd.
+* Issued OFF in the disposable guest after reading the fourth note back. QEMU and its wrapper exited with status 0. The two monitoring threads reported exceptions during teardown after all four read-backs. The guest had no direct access to physical disks. The local relay ended with the guest.
+
+## Release candidate under check
+
+The exact [programs and checked module](../play/SHA256SUMS) under review are below. The set of legal moves and their destinations stayed the same after 3df7bcd. One label changed to make the risk explicit. The new conditional sentence does change the compiled guard table. The new build was checked again.
+
+| Artifact | SHA-256 |
+| --- | --- |
+| Windows x64 | 49607829884f68daf79a4961e1eb52af2b06ff79ec6510a9a4ea6ff199ba2e42 |
+| Linux x86-64 | cd13eddd3ef3e73768761f2a4e1f643314bbb3c9f9c7c5459f496c7092be327a |
+| Canary | f71a3c6aa0305140b3a236932422c39f26bba9cd22298dba3d54cbc26f6de08a |
+
+### Evidence for checking
+
+1. **Terminal.** A real process reads lines from stdin and responds to the terminal. [Recorded walks](../tests/routes/) exercise both a 71-decision first pass and a shorter route after seven losses. On Windows, the two walks also ran through ConPTY in plain, color and compact modes. The terminal can show every essential cue with no escapes. The tallest plain scene used 25 rows including spacing, color 24, compact 32. Long journals, save codes and a full incident list may scroll.
+2. **Language boundary.** [return.rows](../engine/return.rows) and the generated immutable tables are the rules. The pinned checker accepted all seven functions and reported termination for each. [terminal.hn](../tools/terminal.hn) runs a Humboldt cell with access to the linked functions. [game.hn](../ui/game.hn) retains the history, screen preferences and incident list. It asks Canary to evaluate every route. The Python packer produces data at build time. A separate Python parser and a [Humboldt comparison program](../tests/kernel.hn) checked the module against all reachable states and transitions. This establishes agreement on this book. Termination by itself would not establish story correctness.
+3. **Branches.** 227 authored scenes include 126 live scenes, 100 distinct losses and one successful terminal. All 333 action rows and all paragraphs occur. 39 facts give 160,134 reachable states and 195,761 permitted transitions. The independent walk found no identical immediate successors from the same state, cycles, or live states with no way to win. Losses occur after 4–89 forward choices. Winning takes 49–93. The [limit tests](../tests/limits.py) played all four extremes in all three modes and imported each save into a new process. The 133 possible loss texts include context changes within 100 incidents. No claim of a unique paragraph for every sequence of earlier moves.
+4. **Construction.** Four live Taylor requests used the same loopback process described in 03, with Relay as the home model. Empress contributed the red light, with the reliability limit in 02. The private Lattice book flagged ten affected joins after the late edits, then two more after the slack line. We checked those changes against their arrivals. On the expanded graph, a second Lattice reachability and reverse-propagation pass found exactly 66,752 losing states with no path to the ending. Every other state can reach it. Multiple combinations of facts arrive at the same ending. No Lattice workspace, graph dump or guest image ships.
+
+### Editorial finding
+
+The strongest delayed consequence belongs to the rag. It can preserve a wrist, affect the reserve choice and give the player a way to pass the barb later. Taking the sandwich makes the paper available under the hill. Promising a ride changes what the dispatcher and the passenger say without becoming a required password. The choice at the forms can change who takes the pencil first. Both readings leave the last step to Nell.
+
+Some decisions converge quickly. For example, easing the wire again can leave the same equipment and tension regardless of the first yard. The opening already distinguishes those histories. We judge the slow shift from routine work to physical impossibility, the tightening spaces and the return to the forms to answer the creative brief. Fear and satisfaction remain judgments. These playtests involved AI collaborators and automated checks. There was no independent human audience test.

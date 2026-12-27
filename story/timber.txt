@@ -53,6 +53,7 @@ Cut round anything healed over.
 @t_pitch|Pitch|0
 The reel takes up sixty yards. Copper whiskers stand up in the cloth. One has gone right through and pricks your thumb when you fold it away.
 A splice passes under your hand. Then the wire stops. It goes into a young alder at the height of your navel and comes out the other side. A shiny collar of new bark fits it exactly.
+?hush|On the far side of the alder hangs the yard of slack you left at the truck.
 *Three names and a heart are cut high on this tree. The bark's had years to close those cuts. Your wire went up on Monday.
 >ease|Ease the line and cut out the buried length|t_limb|+hush
 >study|Study the splice before you nip either side|t_fork|+splice

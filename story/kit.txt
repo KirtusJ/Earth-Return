@@ -1,6 +1,6 @@
 !onjob|Line crew / Your helmet and cutters are on the truck.
 onjob,!home|Red lantern / Type CARD to recall the three instructions.
-onjob,!set|Helmet, take-up reel and a pair of wire cutters.
+onjob,!set|Crew helmet and a pair of wire cutters.
 set,!bare,!rig|Helmet lights and the upper phone.
 set,!broken,!busy,!home|Wire cutters with insulated grips.
 rig,!bare|Field set in a sealed bag.
@@ -12,7 +12,7 @@ rag|A piece of oilcloth for the reel.
 splice|Crew splice / A square ear of tape for a cold thumbnail.
 soaked|Cold water in your clothes.
 pledge|A promise to the man in the suit. "I'll see you home."
-hush|The wire is quiet while you keep the tension off it.
+hush|You left slack in the crew's line.
 tape|Nell's last call. One diver. Something had her sleeve.
 spare,!home|A spare hand lamp that will shine through a thumb.
 ink|Route mark / Feel for a steel washer on the dive line.
