@@ -1,0 +1,25 @@
+* Reading your wish
+Your wish and the page about how things are made go to the model "home". Nothing else of yours does, unless you allow it.
+* The model writes
+| WALKED is a lovely piece of defiance. The danger is that the last thing we see is Nell being carried anyway. The forest could make that picture, right down to her good hand holding the pencil. Give her the last inch. Keep the tap on the head and "You let her go." Then let us hear something the forest could never get right.
+| 
+| Her heel drops the last inch to the metal step.
+| 
+| Even through the rotors you hear the second foot come down.
+* The checkweighman asks you
+? Put "The last inch" into your system?
+  One objection to the final image and a change to the landing.
+  text, 5 lines, 435 bytes
+  It goes to /notes/the-last-inch.txt
+  Checksum 3bd25e87cfdc60952babc3c4b397da297990ce6959c60dcfa91fd96719ba5ed8
+  yes, no, or all (everything in that folder)
+> yes
+All done! It's in /notes/the-last-inch.txt now. Say: open it. Or tell me what should be different.
++ /notes/the-last-inch.txt
+> read /notes/the-last-inch.txt
+WALKED is a lovely piece of defiance. The danger is that the last thing we see is Nell being carried anyway. The forest could make that picture, right down to her good hand holding the pencil. Give her the last inch. Keep the tap on the head and "You let her go." Then let us hear something the forest could never get right.
+
+Her heel drops the last inch to the metal step.
+
+Even through the rotors you hear the second foot come down.
+

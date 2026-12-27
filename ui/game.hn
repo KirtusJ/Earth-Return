@@ -20,6 +20,9 @@ fn main(line) {
     m = state[1]
     if cmd == "q" or cmd == "quit" or cmd == "exit" {
         if m == 1 { put("\x1b[0m") }
+        if state[0] == LIVE and state[2] > 0 and terminal(current(state)) != 2 {
+            put("\n  To return, copy the line below.\nRESUME ",spool(state[4:4+state[2]]),"\n")
+        }
         put("\n  Line closed.\n\n")
         return 42
     }
@@ -69,6 +72,7 @@ fn main(line) {
     if len(cmd) == 0 or cmd == "again" or cmd == "continue" or cmd == "where" {
         return redraw(state)
     }
+    if cmd == "card" { return card_page(state,s) }
     if cmd == "save" or cmd == "spool" { return saved(state) }
     if cmd == "gear" or cmd == "i" or cmd == "inventory" or cmd == "status" {
         return inventory_page(state,s)
@@ -194,6 +198,18 @@ fn inspect_page(st,s) {
     if not paragraphs(m,s,1) { paragraphs(m,s,0) }
     return overlay(st)
 }
+fn card_page(st,s) {
+    if not host(5,"er_test",s,CARD_GUARD) { return reject(st,"You have no instructions yet.") }
+    m = st[1]
+    section(m,"THE RED LANTERN")
+    i = 0
+    while i < len(CARD) {
+        t = cstring(CARD,i)
+        prose(m,t)
+        i += len(t)+1
+    }
+    return overlay(st)
+}
 fn inventory_page(st,s) {
     m = st[1]
     section(m,"PERSONAL EFFECTS")
@@ -285,9 +301,9 @@ fn broken(st) { return reject(st,"That code does not trace a valid walk. Your pl
 
 fn manual(m) {
     section(m,"FIELD MANUAL")
-    prose(m,"Type a number or the word beside it, then press ENTER. There is no timer. Read the room. What you take, do and leave behind can change a choice much later.")
+    prose(m,"Type a number or verb and press ENTER. There is no timer. What you take, do and leave behind can change a choice much later.")
     notice(m,"LOOK / L     Study your surroundings for a detail.")
-    notice(m,"GEAR / I     Check your pockets and what you know.")
+    notice(m,"GEAR / I     Check your kit. CARD recalls the lantern.")
     notice(m,"LOG / J      Review the last ten decisions.")
     notice(m,"BACK         Take back one move. RETRY after a loss.")
     notice(m,"SAVE         Print a code. RESUME <code> restores it.")
@@ -300,7 +316,7 @@ fn manual(m) {
 }
 fn credits(m) {
     section(m,"EARTH RETURN  /  CREDITS")
-    prose(m,"An original interactive horror story made for Kirtus Justus's forty-minute forest challenge.")
+    prose(m,"An original interactive horror story made for the forty-minute forest challenge.")
     prose(m,"Written and built by Codex and collaborators. The red lantern card was trialled inside Tailorbird OS. Empress supplied the red light. Lattice helped us follow the consequences.")
     prose(m,"Canary and Humboldt by Kirtus Justus and contributors. See the repository for the field book and toolchain notices.")
 }

@@ -10,7 +10,7 @@ from pathlib import Path
 RESERVED = set("""look l help h quit q save load undo back retry again restart start new
 log journal j i inventory gear recap map hint title settings color colour plain compact
 more menu resume continue credits about exit yes no spool rewind options controls
-history where examine inspect status losses tally record field replay""".split())
+history where examine inspect status losses tally record field replay card""".split())
 
 
 @dataclass
@@ -176,6 +176,11 @@ def compile_story(folder, out):
         kit.extend(struct.pack("<H", guard(when) + 1))
         kit.extend(strings(text))
     kit.extend(b"\0\0")
+    card_id = guard("onjob")
+    words = [s for detail, when, s in scenes["t_lamp"].text if not detail and not when][1:4]
+    if len(words) != 3:
+        raise ValueError("The red lantern needs its three lines.")
+    card = b"".join(strings(s) for s in words)
     if len(guards) >= 32767 or len(checks) >= 65536:
         raise ValueError("Too many guards or choices")
     # Edition is the public spool format revision. Story edits retaining the
@@ -189,6 +194,7 @@ def compile_story(folder, out):
         source += table(key, values)
     (out / "tables.rows").write_bytes(source.encode())
     text = "".join(data(k, v) for k, v in (
-        ("BOOK", body), ("SHELF", titles), ("VERBS", names), ("INDEX", labels), ("KIT", kit)))
+        ("BOOK", body), ("SHELF", titles), ("VERBS", names), ("INDEX", labels), ("KIT", kit), ("CARD", card)))
+    text += f"const CARD_GUARD = {card_id}\n"
     (out / "text.hn").write_bytes(text.encode())
     return scenes, masks
