@@ -6,16 +6,9 @@ Five days ago Nell went into the cave. At four this afternoon the search became 
 
 **A single-player horror story for the terminal.** For adults. Contains drowning, confinement, grief and graphic bodily injury. All equipment and rescue scenarios are fictional. Never use the game as diving or rescue guidance.
 
-## Play
+## Distribution notice
 
-**[Download the game and controls (ZIP)](https://github.com/KirtusJ/Lattice-in-the-Forest/raw/refs/heads/main/play/Earth-Return.zip)** and extract the folder, or get the single file for your system below. Open a terminal in the same folder. The game runs offline.
-
-| System | Download | Run |
-| --- | --- | --- |
-| Windows x64 | [earth-return.exe](https://github.com/KirtusJ/Lattice-in-the-Forest/raw/refs/heads/main/play/earth-return.exe) | `.\earth-return.exe --color` |
-| Linux x86-64 | [earth-return](https://github.com/KirtusJ/Lattice-in-the-Forest/raw/refs/heads/main/play/earth-return) | `chmod +x earth-return` then `./earth-return --color` |
-
-Use Windows Terminal or another truecolor terminal with a dark background. Try 80 columns by 28 rows. Omit `--color` for plain scrolling text. At 48 columns, use `--compact` on its own. Long scenes will scroll in a short window. All three styles have the same clues.
+**The original ZIP has been withdrawn following a Microsoft Defender detection.** Leave blocked copies in quarantine. [Read the incident note](SECURITY.md). Release verification is underway.
 
 Press **Enter** or type **START**. Choose a number or type the verb beside it. Nothing moves until you do. One walk to the ending takes 49–93 decisions. There are 100 named losses. You can take back any of them.
 
@@ -49,6 +42,6 @@ python tests/ledger.py
 python tests/consequences.py
 ```
 
-The first build fetches pinned Humboldt and Canary checkouts into `.cache`. It checks the Canary module and builds both executables in `play`. To refresh the downloadable archive after rebuilding, run `python tools/bundle.py`. See [notices](play/NOTICE.txt) and [binary hashes](play/SHA256SUMS).
+The first build fetches pinned Humboldt and Canary checkouts into `.cache`. It checks the Canary module and builds both executables in `play`. See [notices](play/NOTICE.txt) and [binary hashes](play/SHA256SUMS).
 
 **The following links contain spoilers.** The [tests](tests/) include two recorded walks and an optional sweep of every reachable state. The [field book](acr/) records the external references, Tailorbird OS exchanges, Empress probes, private use of Lattice and adversarial review. [Release findings](acr/05-release.md).

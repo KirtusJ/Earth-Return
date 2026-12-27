@@ -7,7 +7,6 @@ import hashlib
 import json
 import subprocess
 
-from zipfile import ZipFile
 
 from explore import BIN, ROOT
 from ledger import fixture
@@ -40,12 +39,6 @@ if __name__ == "__main__":
     record = json.loads((ROOT/"acr/platforms.json").read_bytes())
     for name, expected in record["binaries"].items():
         assert digest((ROOT/"play"/name).read_bytes()) == expected, name
-    with ZipFile(ROOT/"play"/"Earth-Return.zip") as package:
-        names = {*record["binaries"], "README.txt", "NOTICE.txt", "SHA256SUMS"}
-        assert sorted(package.namelist()) == sorted("Earth Return/"+n for n in names)
-        for name in names:
-            assert package.read("Earth Return/"+name) == (ROOT/"play"/name).read_bytes()
-        assert package.getinfo("Earth Return/earth-return").external_attr >> 16 == 0o100755
     seen = set()
     total = 0
     for name, opts, tape in examples():
