@@ -93,6 +93,25 @@ def spool(path):
     return "E1-" + "-".join(digits[i:i+5] for i in range(0,len(digits),5)) + f"-{code(path):03d}"
 
 
+# The physical order of the source remains the E1 save code order.
+# Only visible rows get printed numbers, after applying the permutation.
+LAYOUT = {}
+for raw in (ROOT/"story/order.txt").read_text(encoding="ascii").splitlines():
+    if raw and not raw.startswith("#"):
+        key, order = raw.split()
+        LAYOUT[key] = [int(d)-1 for d in order]
+
+
+def printed(page, facts):
+    order = LAYOUT.get(page.name, range(len(page.moves)))
+    return [page.moves[i] for i in order if eligible(page.moves[i][-1], facts)]
+
+
+def button(page, facts, ordinal):
+    legal = [m for m in page.moves if eligible(m[-1], facts)]
+    return 1 + printed(page, facts).index(legal[ordinal-1])
+
+
 def ordered(pages):
     result, visited, active = [], set(), set()
 
@@ -152,6 +171,10 @@ def walk(pages, flags, check=True):
             assert high <= 112, (key, high)
             table.extend(pack("<QHBBH",here,page.kind + 4*page.act + 16*page.depth,len(moves),len(path),code(path)))
             table.extend(path)
+            # Upper byte of each edge record is the E1 slot expected at
+            # that SCREEN position. Lower bytes check the original edge.
+            layout = [1+moves.index(m) for m in printed(page, facts)]
+            assert sorted(layout) == list(range(1,len(moves)+1))
             next_states = []
             for n,(eid,verb,label,to,edits,cond) in enumerate(moves,1):
                 seen_actions.add(eid)
@@ -159,7 +182,7 @@ def walk(pages, flags, check=True):
                 w = word(to,dest)
                 next_states.append(w)
                 choices += 1
-                table.extend(pack("<IQ",eid,w))
+                table.extend(pack("<IQ",eid | layout[n-1] << 24,w))
                 example.setdefault((to,dest),path+bytes([n]))
                 v,l,h = population[to].get(dest,(0,1000,0))
                 population[to][dest] = (v+count,min(low+1,l),max(high+1,h))

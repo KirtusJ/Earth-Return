@@ -1,6 +1,6 @@
 @t_truck|The last truck|0
 You have to put the other L in your sister's name on all three copies. The chief has already pulled the carbon out.
-Five days since Nell went into the cave. At four this afternoon the search became a recovery. You get one last job. Wind up the wire through the woods, fetch the upper phone, stay out of the hole.
+Five days since Nell went into the cave. At four this afternoon the chief struck out SEARCH and wrote RECOVERY. "Wind up the wire. Bring me the upper phone. You stay out of the hole."
 The others drive off. A spring in the road gravel below your truck keeps one white stone turning. On your seat there's a sandwich in wax paper and the recorder they used for calls from below.
 *The chief pencilled his radio channel on the dash. You're due to check in from the cave mouth. Your helmet, cutters and take-up reel are on the tailgate.
 >unwrap|Open the lunch Nell made you|t_heel|+bread
@@ -39,7 +39,7 @@ There's a crease in the wire where the brake caught it. While you straighten it,
 >wrap|Take the rag and keep the wire taut|t_lamp|+rag,+onjob
 
 @t_lamp|The red lantern|0
-You buckle your helmet and take the reel and cutters into the alders. Through their leaves you can still see the sea. At the end of the gravel a red lantern hangs from a nail. Rain has got under the laminate on its card.
+You buckle your helmet and carry the reel and cutters into the alders. The sea's still in sight. A red lantern hangs in the sag of a copper wire. Rain drips off its card into a split in the limestone.
 White tape marks our end.
 Reel it in through a rag.
 Cut round anything healed over.
@@ -93,7 +93,7 @@ The cut end comes back too fast to see. You feel a hot line below your chin. Whe
 
 @t_limb|The climbing tree|0
 Half a mile in, the spruce boughs meet. Even the lowest is a good fifty feet up.
-Hanging by your hands from a much smaller tree once, you felt Nell take you by the ribs. You heard the whistle her chipped front tooth made when she breathed out.
+The first tree you climbed was a spruce. You hung on long after Nell had both hands round your ribs. You could hear her breath whistle through her chipped front tooth.
 "I've got your weight. You can let go."
 The wire crosses a steep cut. There's a shelf between the trees and below it a disappearing creek. An old logging tower leans into the boughs.
 *A white lime mark on the trunks shows where the creek rose last winter. The wire disappears over the lip. You'll have to pick it up round the bend.
@@ -102,7 +102,7 @@ The wire crosses a steep cut. There's a shelf between the trees and below it a d
 >tower|Try the catwalk up on the logging tower|t_tower
 
 @t_high|The colonnade|0
-You walk beside a file of old spruces so regular you could sight a gun down it. Nell taught you this one. Seedlings take on a fallen tree. Long after the nurse log rots away its children keep the line.
+You walk beside a file of old spruces so regular you could sight a gun down it. Nell taught you to find a nurse log by the row of trees that took root in it. The log itself can be fifty years gone.
 There's still a tunnel under the roots where the trunk lay. A wet scraping sound follows you along it. The ground just ahead sags like the seat of a chair.
 *The lowest roots make a series of arches above the tunnel. The nearest has a raw patch the width of a back.
 >crawl|Get on your belly and look along the tunnel|t_tunnel
@@ -168,7 +168,7 @@ The wire is in your hands again. White tape at a repair, last turn folded back i
 A second turn, also folded back. And a third. You unwrap quite a bit of tape before you get to the copper. Each layer has been put on by someone who thought they were the last.
 *Somebody has put a length of black thread under each new turn. There are tiny knots in it, close together as stitches.
 >loose|Leave a loose bight for the rest of the walk|t_nursery|+hush
->strip|Wind to the hub for the last strip of rag|t_nursery|+rag,-hush|!rag
+>strip|Wind tight to reach the last scrap of oilcloth|t_nursery|+rag,-hush|!rag
 >swift|Wind fast and go on with the line drawn up|t_nursery|-hush|rag
 
 @t_trapdoor|Surface tension|0|loss
@@ -221,7 +221,8 @@ A hook of bare copper works into its cheek at each breath.
 @t_release|Give|0
 You work a loop up under the lip, take the strain and slip the hook free. A glittering drop rolls the length of a beard hair.
 "That's better."
-A long sigh goes right down the suit, pushing a wave of pollen in front of it. For a moment the air is yellow. When it clears the mouth asks you again about the truck.
+A long sigh goes right down the suit, pushing a wave of pollen in front of it. For a moment the air is yellow.
+"Does the passenger door still stick?"
 *Beyond the first stitch the line is caught in the cloth a dozen more times. The shivering's stopped, for now.
 >promise|Tell him you'll see him home|t_promise|+pledge
 >trace|Trace the stitches while he rests|t_seam
@@ -230,7 +231,7 @@ A long sigh goes right down the suit, pushing a wave of pollen in front of it. F
 A pair of old boots stands beyond the long, filled legs of the suit. Small spruces grow out of both. A third tree, hardly more than a green brush, rises through the heel of a yellow diving fin.
 Nell paints little black arrows on all her gear. You can see one through the moss. It points toward a bank of white stone. A jet of water as fine as silk sprays from under the fin.
 *Water has scoured a channel in the rock where the spray hits. It's working its way deeper as you watch.
->dig|Dig the fin out for evidence, roots and all|t_unshoe
+>dig|Dig the fin out against the water pressure|t_unshoe
 >call|Go back along the body and try to get an answer|t_holt
 >stone|Take the hint and search the limestone bank|t_stone
 
@@ -325,7 +326,7 @@ A buckle catches you in the small of the back. You feel the litter rising. From 
 
 @t_paint|The old way in|0
 Under the mud the white paint resolves into a single diving fin. Nell used to do all the trail signs with a four-inch brush and one tin of road paint. You follow a row of her fins to the lamp at the upper station.
-The phone hums inside the biscuit tin you bolted to the cliff. Someone's done a terrible thing to the length of wire outside. It's been stripped and braided with hair.
+The phone hums inside the biscuit tin you bolted to the cliff. The last foot of wire is stripped and braided with wet hair. When the wind takes the braid your scalp pulls tight under the helmet.
 *The hair is quite fine and grey. Some strands have a bead of flesh at the root.
 >pull|Unplug the set by its insulated grip|t_witness|+set
 >answer|Listen without touching the braid|t_answer
@@ -339,7 +340,7 @@ The cloth at your wrist stirs in the draught from the grille.
 ?pledge|A small, patient cough. Somebody still waiting for a ride.
 *The voice continues to speak when you take your thumb off the key. It's asking for something to hold between its teeth.
 >count|Ask how many are on the line|t_count
->lend|Muffle the grille with your cuff|t_milk
+>lend|Muffle the voice with your sleeve|t_milk
 >disconnect|Pull the plug and take the set|t_witness|+set
 
 @t_count|Roll call|0
@@ -360,11 +361,12 @@ The rain comes hard now. A spruce slides six feet down the hillside, still uprig
 >mouth|Push your lips to the crack and breathe for her|t_share
 
 @t_chief|Hold there|0
-The chief reads your position back. "Two hours to turn the team. If she's breathing, you hold there. You hear me?"
+You hold the radio to the crack and key it for two breaths.
+"I heard her." The chief shouts away from the mike. "Get the drivers back." Then, close again, "Two hours to turn the team. You hold there. Copy?"
 You hear a noise like a sheet ripping. A hundred trees follow the first one downhill, roots travelling on a single slab of earth. Between you and them the wire lifts off the ground.
 The gear cache is three strides inside the entrance. There's a high shelf behind it.
 *There are grey stones chattering in the hollow under the phone box. No gap between the roots is wider than your hand.
->tin|Get down in the hollow under the phone box|t_press
+>tin|Crouch under the box where the stones rattle|t_press
 >inside|Get above the stream by the gear cache|k_cache|-tape,-hush
 >sprint|Try to run across the face of the slide|t_race
 

@@ -82,14 +82,14 @@ def build(parent, story, art):
     run(c, "check", "return.canary")
     report = run(c, "show", "return.canary", silent=True)
     (BUILD / "contracts.txt").write_text(report + "\n", encoding="utf-8")
-    if "may never end" in report or report.count("always ends") != 7:
+    if "may never end" in report or report.count("always ends") != 8:
         raise SystemExit("Not all engine functions have termination checks.")
     run(c, "humboldt", "return.canary", h, "-o", "lab" + EXE)
     lab = BUILD / ("lab" + EXE)
     if not EXE:
         lab.chmod(0o755)
     api = run(lab, "functions", silent=True)
-    if any(fn + "(" not in api for fn in ("er_origin", "er_choice", "er_step", "er_meta", "er_test",
+    if any(fn + "(" not in api for fn in ("er_slot", "er_origin", "er_choice", "er_step", "er_meta", "er_test",
                                           "er_replay", "er_sum")):
         raise SystemExit(f"Missing function in the game image:\n{api}")
     content = [ROOT / "ui/game.hn", art, BUILD / "text.hn"]

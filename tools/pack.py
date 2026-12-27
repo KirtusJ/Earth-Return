@@ -150,6 +150,17 @@ def compile_story(folder, out):
         k = tuple(bits(p) for p in pair(expr))
         return guards.setdefault(k, len(guards))
 
+    # These rows govern the screen only. E1 routes retain the original order.
+    order = {}
+    for line, where in rows(folder / "order.txt"):
+        scene, digits = line.split()
+        if scene not in scenes or scene in order:
+            raise ValueError(f"{where}: unknown or repeated scene {scene}")
+        perm = [int(i)-1 for i in digits]
+        if sorted(perm) != list(range(len(scenes[scene].choices))):
+            raise ValueError(f"{where}: each source choice must appear once")
+        order[scene] = perm
+    display = [0]
     places = [3]
     checks, take, release = [0], [0], [0]
     body, names, kit = bytearray(), bytearray(), bytearray()
@@ -162,6 +173,7 @@ def compile_story(folder, out):
             body.extend(strings(text))
         body.extend(b"\0\0")
         first = len(checks)
+        display.extend(first+i for i in order.get(s.key, range(len(s.choices))))
         for o in s.choices:
             add, sub = pair(o.effects, True)
             checks.append(guard(o.when))
@@ -190,7 +202,7 @@ def compile_story(folder, out):
     req, ban = zip(*guards)
     source = "".join(f"const {k} = {v}\n" for k, v in constants.items())
     for key, values in (("places", places), ("required", req), ("forbidden", ban),
-                        ("guards", checks), ("release_bits", release), ("take_bits", take)):
+                        ("display", display), ("guards", checks), ("release_bits", release), ("take_bits", take)):
         source += table(key, values)
     (out / "tables.rows").write_bytes(source.encode())
     text = "".join(data(k, v) for k, v in (

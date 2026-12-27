@@ -1,0 +1,126 @@
+{
+  "binaries": {
+    "earth-return": "cd13eddd3ef3e73768761f2a4e1f643314bbb3c9f9c7c5459f496c7092be327a",
+    "earth-return.exe": "49607829884f68daf79a4961e1eb52af2b06ff79ec6510a9a4ea6ff199ba2e42",
+    "return.canary": "f71a3c6aa0305140b3a236932422c39f26bba9cd22298dba3d54cbc26f6de08a"
+  },
+  "linux_guest": "Linux (none) 6.12.117+deb13-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.12.117-1 (2026-11-12) x86_64 GNU/Linux",
+  "redirected_process_pairs": 17,
+  "stdout_bytes_per_platform": 3463539,
+  "routes_and_controls": 489329,
+  "ledger_stdout_bytes": 2974210,
+  "ledger_stdout_sha256": "307a1c59e484807aae370409397320ebd3d83e5bfe05e9682fda7beb146717c4",
+  "ledger_commands": 4086,
+  "ledger_stamps": 136,
+  "serial_commands": 19,
+  "windows_save_entered_on_linux": 99,
+  "conpty_route_prompts": 672,
+  "conpty_mixed_style_prompts": 47,
+  "compact_scroll_prompts": 94,
+  "checkpoint_probe_commands": 8289,
+  "checkpoint_mode_visits": 435,
+  "redirect_details": {
+    "intro": {
+      "status": 0,
+      "stdout_sha256": "745779f9dd93254bd6604251d6d33e7598386352ff0da24cc6d24dc11aafe1ce",
+      "stdout_bytes": 11432,
+      "stderr_bytes": 0
+    },
+    "compact": {
+      "status": 0,
+      "stdout_sha256": "26cd9f50a6bb0106723b836569c0c1d4aae5ea64c41f922617ae4433d81ac4f5",
+      "stdout_bytes": 8463,
+      "stderr_bytes": 0
+    },
+    "color": {
+      "status": 0,
+      "stdout_sha256": "7d552fbc337a8e7598737a0dee08ac94b7af098f8b1c6f20ba366be5a2459953",
+      "stdout_bytes": 20410,
+      "stderr_bytes": 0
+    },
+    "prompt": {
+      "status": 0,
+      "stdout_sha256": "5d8eaae36c4702b78ee6da8fb309d487affbaa0eff1b51955429c66968444b92",
+      "stdout_bytes": 1216,
+      "stderr_bytes": 0
+    },
+    "usage": {
+      "status": 0,
+      "stdout_sha256": "d3644a3a16d20399c4ee048d60df6bf72536d3736de139e9ee52ac266a52ab41",
+      "stdout_bytes": 105,
+      "stderr_bytes": 0
+    },
+    "badoption": {
+      "status": 2,
+      "stdout_sha256": "d3644a3a16d20399c4ee048d60df6bf72536d3736de139e9ee52ac266a52ab41",
+      "stdout_bytes": 105,
+      "stderr_bytes": 0
+    },
+    "encoding": {
+      "status": 0,
+      "stdout_sha256": "5c8786574db9c0d2db3a2490dae054420776b6f3db29099ff61f1cd10a49a511",
+      "stdout_bytes": 3788,
+      "stderr_bytes": 0
+    },
+    "lines": {
+      "status": 0,
+      "stdout_sha256": "40d19f50c40446202f52db50837865c591ab1615357f39fefd178f971cbc8ed7",
+      "stdout_bytes": 2379,
+      "stderr_bytes": 0
+    },
+    "restart": {
+      "status": 0,
+      "stdout_sha256": "3f15f676dae0edc545573879fbdd5933a4ebeada9a0ead900faf199651ee2954",
+      "stdout_bytes": 5942,
+      "stderr_bytes": 0
+    },
+    "badcode": {
+      "status": 0,
+      "stdout_sha256": "98e77e49390874ff0f304e2251fcc357112b68892ac74b1a46ea36a42ad9a9a9",
+      "stdout_bytes": 4056,
+      "stderr_bytes": 0
+    },
+    "careful_plain": {
+      "status": 0,
+      "stdout_sha256": "dc8d21194d3bde713ef6a0317dcf0e8c46ffe8c9094389525fdcd8b4e8e88dad",
+      "stdout_bytes": 72801,
+      "stderr_bytes": 0
+    },
+    "careful_color": {
+      "status": 0,
+      "stdout_sha256": "e9c5009e9474f5c60205ce21007db54d0a4d381b24076706067a0d5ac892a8f1",
+      "stdout_bytes": 111492,
+      "stderr_bytes": 0
+    },
+    "careful_compact": {
+      "status": 0,
+      "stdout_sha256": "eeb269d92d1c9c72639b71a97da996fe0e0499f1f4b3b8f2cb0ca88e2d9520eb",
+      "stdout_bytes": 65863,
+      "stderr_bytes": 0
+    },
+    "quick_plain": {
+      "status": 0,
+      "stdout_sha256": "306811271aea9e902b2da346e399c72812fd7b676c36257621ba5101c512cb50",
+      "stdout_bytes": 52605,
+      "stderr_bytes": 0
+    },
+    "quick_color": {
+      "status": 0,
+      "stdout_sha256": "581dc0fdd1be9e633b8ebfcca14f1b01da2dadf2b6cfd07b6c61a729e6e77b5b",
+      "stdout_bytes": 80497,
+      "stderr_bytes": 0
+    },
+    "quick_compact": {
+      "status": 0,
+      "stdout_sha256": "793c441bd569ae93f632d82a5263ce44b37df2821abe42362b149f5eb2015cea",
+      "stdout_bytes": 48175,
+      "stderr_bytes": 0
+    },
+    "ledger": {
+      "status": 0,
+      "stdout_sha256": "307a1c59e484807aae370409397320ebd3d83e5bfe05e9682fda7beb146717c4",
+      "stdout_bytes": 2974210,
+      "stderr_bytes": 0
+    }
+  }
+}

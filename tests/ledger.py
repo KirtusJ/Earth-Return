@@ -20,7 +20,7 @@ import hashlib
 from pathlib import Path
 import subprocess
 
-from explore import BIN, changed, eligible
+from explore import BIN, changed, eligible, button
 from terminal import PAGES, verify_frame
 
 
@@ -79,7 +79,7 @@ def fixture():
             state = target, changed(edits, state[1])
             # Mix ordinal, verb and full-label input, including pasted whitespace.
             pasted = " \t " + label.upper().replace(" ", "\t") + "  "
-            move((str(number), verb, pasted)[(seed + i) % 3], state)
+            move((str(button(PAGES[before[0]],before[1],number)), verb, pasted)[(seed + i) % 3], state)
         if PAGES[state[0]].kind == 1:
             seen.add(state[0])
             move("retry", before)

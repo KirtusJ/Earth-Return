@@ -1,5 +1,5 @@
 # EARTH RETURN | The terminal
-# Only the played digits have to survive a turn. The checked module
+# Only stable E1 ordinals have to survive a turn. The checked module
 # determines the current place, everything carried and each available move.
 # 0 screen, 1 style, 2 length, 3 confirmation, 4..115 path,
 # 116..243 loss stamps, 244 overlay. Each line runs in fresh memory.
@@ -29,7 +29,9 @@ fn main(line) {
     if state[3] != 0 {
         state[3] = 0
         if cmd == "yes" or cmd == "y" { return start_run(state) }
-        return redraw(state)
+        # Handle utility commands after cancelling. Never let a stray
+        # number or mistyped answer commit a story decision.
+        if not utility(cmd) { return redraw(state) }
     }
     if cmd == "color" or cmd == "colour" or cmd == "plain" or cmd == "compact" {
         if m == 1 { put("\x1b[0m") }
@@ -47,8 +49,9 @@ fn main(line) {
         return overlay(state)
     }
     if cmd == "tally" or cmd == "losses" {
-        return ledger(state)
+        return ledger(state,0)
     }
+    if begins(cmd,"tally ") { return ledger(state,page_number(cmd[6:len(cmd)])) }
     if begins(cmd,"resume ") or begins(cmd,"load ") {
         return restore(state,cmd[find(cmd,' ',0)+1:len(cmd)])
     }
@@ -56,7 +59,7 @@ fn main(line) {
     if cmd == "start" or cmd == "new" or cmd == "restart" {
         if state[0] == LIVE and state[2] > 0 and terminal(current(state)) == 0 {
             state[3] = 1
-            notice(m,"Discard this walk and start again? Type YES to confirm.")
+            notice(m,"Discard this walk? YES restarts. ENTER keeps your place.")
             art_cursor(m)
             return 0
         }
@@ -78,8 +81,9 @@ fn main(line) {
         return inventory_page(state,s)
     }
     if cmd == "j" or cmd == "journal" or cmd == "log" or cmd == "history" or cmd == "recap" {
-        return journal(state)
+        return journal(state,1)
     }
+    if begins(cmd,"log ") { return journal(state,page_number(cmd[4:len(cmd)])) }
     if cmd == "look" or cmd == "l" or cmd == "examine" or cmd == "inspect" {
         return inspect_page(state,s)
     }
@@ -101,6 +105,14 @@ fn main(line) {
     return redraw(state)
 }
 
+fn utility(t) {
+    if begins(t,"resume ") or begins(t,"load ") or begins(t,"log ") or begins(t,"tally ") { return 1 }
+    if t == "help" or t == "h" or t == "?" or t == "controls" or t == "credits" or t == "about" { return 1 }
+    if t == "look" or t == "l" or t == "examine" or t == "inspect" or t == "card" { return 1 }
+    if t == "gear" or t == "inventory" or t == "i" or t == "status" or t == "save" or t == "spool" { return 1 }
+    if t == "log" or t == "j" or t == "history" or t == "recap" or t == "journal" { return 1 }
+    return t == "tally" or t == "losses" or t == "compact" or t == "color" or t == "colour" or t == "plain"
+}
 fn clean(t) {
     if len(t) > 256 { return "#too-long" }
     b = bytes(len(t))
@@ -127,9 +139,10 @@ fn verb_of(e) { return cstring(VERBS,get4(INDEX,4*e)) }
 fn label_of(e) { return cstring(VERBS,find(VERBS,0,get4(INDEX,4*e))+1) }
 fn match_choice(s,t) {
     for n in 1 .. 10 {
-        e = host(5,"er_choice",s,n)
-        if e == 0 { break }
-        if t == decimal(n) or t == verb_of(e) or t == clean(label_of(e)) { return n }
+        slot = host(5,"er_slot",s,n)
+        if slot == 0 { break }
+        e = host(5,"er_choice",s,slot)
+        if t == decimal(n) or t == verb_of(e) or t == clean(label_of(e)) { return slot }
     }
     return 0
 }
@@ -156,8 +169,9 @@ fn redraw(st) {
     paragraphs(m,s,0)
     if k == 0 {
         for n in 1 .. 10 {
-            e = host(5,"er_choice",s,n)
-            if e == 0 { break }
+            slot = host(5,"er_slot",s,n)
+            if slot == 0 { break }
+            e = host(5,"er_choice",s,slot)
             choice(m,n,verb_of(e),label_of(e))
         }
     }
@@ -224,33 +238,46 @@ fn inventory_page(st,s) {
     put("\n")
     return overlay(st)
 }
-fn journal(st) {
+fn page_number(t) {
+    for i in 1 .. 11 { if decimal(i) == t { return i } }
+    return 11
+}
+fn journal(st,page) {
     m = st[1]
-    section(m,"LINE LOG  /  LAST TEN MOVES")
     n = st[2]
+    if page > 10 { return reject(st,"Use LOG or a page from LOG 1 to LOG 10.") }
+    skip = 10 * (page-1)
+    if page > 1 and skip >= n { return reject(st,"No earlier entries on that page. LOG returns to the latest ten.") }
+    if page == 1 { section(m,"LINE LOG  /  LAST TEN MOVES") }
+    else { section(m,join("LINE LOG  /  PAGE ",decimal(page))) }
     if n == 0 { prose(m,"Nothing on the reel yet.") }
     for i in 0 .. n {
-        if i+10 < n { continue }
+        if i+10+skip < n or i+skip >= n { continue }
         s = host(5,"er_replay",st[4:4+i])
         e = host(5,"er_choice",s,st[4+i])
         notice(m,join(decimal(i+1),". ",room(s)," / ",label_of(e)))
     }
     put("\n")
     notice(m,join("Now at ",room(current(st)),"."))
+    if n > skip+10 { notice(m,join("Earlier entries / LOG ",decimal(page+1))) }
     put("\n")
     return overlay(st)
 }
-fn ledger(st) {
+fn ledger(st,page) {
     m = st[1]
-    section(m,"INCIDENTS  /  THIS SESSION")
+    if page > 10 { return reject(st,"Use TALLY or a page from TALLY 1 to TALLY 10.") }
+    if page == 0 { section(m,"INCIDENTS  /  THIS SESSION") }
+    else { section(m,join("INCIDENTS  /  PAGE ",decimal(page))) }
     n = 0
     book = BOOK_bytes()
     for id in 1 .. len(SHELF)/4 {
         if st[116+(id>>3)] & (1 << (id&7)) {
             n += 1
-            notice(m,cstring(book,get4(SHELF,id*4)))
+            if page == 0 or (n-1)/10+1 == page { notice(m,cstring(book,get4(SHELF,id*4))) }
         }
     }
+    if page > 0 and (page-1)*10 >= n and n > 0 { prose(m,"No entries here. TALLY shows the full list.") }
+    if page > 0 and page*10 < n { prose(m,join("Next page / TALLY ",decimal(page+1))) }
     if n == 0 { prose(m,"No losses recorded.") }
     else { put("\n") prose(m,join("Distinct losses witnessed: ",decimal(n),".")) }
     return overlay(st)
@@ -269,7 +296,7 @@ fn spool(path) {
 }
 fn saved(st) {
     section(st[1],"FIELD COPY")
-    prose(st[1],"Copy this line. Enter it at any prompt to retrace your steps. The incident tally stays with this session.")
+    prose(st[1],"Copy the whole RESUME line, even if it wraps. Paste it in one piece at any prompt. The tally stays with this session.")
     put("RESUME ",spool(st[4:4+st[2]]),"\n\n")
     return overlay(st)
 }
@@ -304,10 +331,10 @@ fn manual(m) {
     prose(m,"Type a number or verb and press ENTER. There is no timer. What you take, do and leave behind can change a choice much later.")
     notice(m,"LOOK / L     Study your surroundings for a detail.")
     notice(m,"GEAR / I     Check your kit. CARD recalls the lantern.")
-    notice(m,"LOG / J      Review the last ten decisions.")
+    notice(m,"LOG / J      Last ten moves. LOG 2 goes back ten more.")
     notice(m,"BACK         Take back one move. RETRY after a loss.")
     notice(m,"SAVE         Print a code. RESUME <code> restores it.")
-    notice(m,"TALLY        Read this session's incident list.")
+    notice(m,"TALLY        Session losses. TALLY 1 lists the first ten.")
     notice(m,"COLOR        Redraw in color on a VT terminal.")
     notice(m,"PLAIN        Scroll without color. COMPACT for narrow screens.")
     notice(m,"RESTART      Return to the truck. QUIT closes the game.")
@@ -316,7 +343,7 @@ fn manual(m) {
 }
 fn credits(m) {
     section(m,"EARTH RETURN  /  CREDITS")
-    prose(m,"An original interactive horror story made for the forty-minute forest challenge.")
+    prose(m,"Second edition. An original forest horror story for one terminal.")
     prose(m,"Written and built by Codex and collaborators. The red lantern card was trialled inside Tailorbird OS. Empress supplied the red light. Lattice helped us follow the consequences.")
     prose(m,"Canary and Humboldt by Kirtus Justus and contributors. See the repository for the field book and toolchain notices.")
 }

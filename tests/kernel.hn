@@ -20,9 +20,11 @@ fn main(b) {
         if host(5,"er_sum",path) != get2(b,i+12) { stop("spool ",decimal(s)) }
         if host(5,"er_choice",s,0) or host(5,"er_step",s,0) { stop("choice 0") }
         if host(5,"er_choice",s,n+1) or host(5,"er_step",s,n+1) { stop("phantom action ",decimal(s)) }
+        if host(5,"er_slot",s,0) or host(5,"er_slot",s,n+1) { stop("unprinted slot ",decimal(s)) }
         i += 14 + length
         for k in 1 .. n+1 {
-            if host(5,"er_choice",s,k) != get4(b,i) { stop("edge ",decimal(s)," ",decimal(k)) }
+            if host(5,"er_slot",s,k) != get4(b,i) >> 24 { stop("display order ",decimal(s)) }
+            if host(5,"er_choice",s,k) != (get4(b,i) & 0xffffff) { stop("edge ",decimal(s)," ",decimal(k)) }
             if host(5,"er_step",s,k) != get8(b,i+4) { stop("destination ",decimal(s)," ",decimal(k)) }
             moves += 1
             i += 12

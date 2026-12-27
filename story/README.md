@@ -19,6 +19,7 @@ This fragment illustrates the notation. It is outside the playable story.
 - Plain lines appear on arrival. A leading star gives a LOOK detail. A question mark and conditions limit a line to particular visits.
 - A choice has a verb, visible label, destination, optional changes and optional conditions. All comma-separated conditions must hold before the move. A bare name requires a fact. An exclamation mark forbids it. Plus sets a fact and minus clears it. Only visible choices get numbers.
 - A kit line has conditions, a vertical bar and the text to show. The lantern CARD comes from the three instructions in `t_lamp`.
-- SAVE records the sequence of visible choice numbers. If changing their meaning, review the edition marker and the replay tests before releasing another edition.
+- [order.txt](order.txt) can change the printed order. Each sequence lists all physical choice rows in the scene, numbered from one before applying conditions. A sequence of `312` shows row three first when eligible. Consecutive printed numbers skip hidden rows.
+- E1 stores the ordinal among eligible choices in **source order**. Canary maps printed positions back to those stable slots. Keep existing rows in place. Recheck [the action graph](../tests/agency.py) before publishing.
 
 After editing, rebuild and run the [checks](../tests/). Check both sides of each changed arrival with and without LOOK. A later line can contradict an earlier choice even when the state machine is correct.

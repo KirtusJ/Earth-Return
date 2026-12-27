@@ -1,10 +1,10 @@
-earth-return.exe 49607829884f68daf79a4961e1eb52af2b06ff79ec6510a9a4ea6ff199ba2e42
+earth-return.exe c046dfb8c1bcb8e18d16a770ee471fd8f4290142661da0bb19b384f7008a7bb0
 Unseen choices [] unseen paragraphs [] unwinnable rooms []
 {"action_rows": 333, "authored_losses": 100, "display_cases": 378, "loss_histories": 218516008070582, "loss_length": [4, 89], "playing": 126, "states": 160134, "transitions": 195761, "true_endings": 1, "winning_histories": 173901838032000, "winning_length": [49, 93]}
 Canary: 160134 reachable states, 195761 legal transitions
 plain 378 display cases, max scene columns/rows 72 25
 color 378 display cases, max scene columns/rows 72 24
-compact 378 display cases, max scene columns/rows 46 32
+compact 378 display cases, max scene columns/rows 46 31
 State sweeps verified 16384
 State sweeps verified 32768
 State sweeps verified 49152
@@ -14,4 +14,4 @@ State sweeps verified 98304
 State sweeps verified 114688
 State sweeps verified 131072
 State sweeps verified 147456
-PASS {'processes': 508, 'input_lines': 652807, 'verified_frames': 165271, 'terminal_paths': 134, 'full_states': 160134}
+PASS {'processes': 565, 'input_lines': 653161, 'verified_frames': 165271, 'terminal_paths': 134, 'full_states': 160134}

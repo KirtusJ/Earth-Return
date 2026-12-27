@@ -32,8 +32,8 @@ fn er_test(s, i) -> u64
   link no
     return 0
 
-# Player numbers count the choices that exist here, skipping those ruled out
-# by an earlier action. Return the record number, never a destination guess.
+# E1 codes count legal rows in stable story order. The printed number
+# is translated to this ordinal by er_slot before entering the trail.
 fn er_choice(s, wanted) -> u64
     if wanted == 0 -> none
     m = er_meta(s)
@@ -56,6 +56,52 @@ fn er_choice(s, wanted) -> u64
     -> scan
   link found
     return i
+  link none
+    return 0
+
+# Convert a printed position into the E1 ordinal of the selected edge.
+# Walk display rows, skipping unavailable choices. The same guard function
+# applies to both traversals. A bad position, mapping or state returns zero.
+fn er_slot(s, wanted) -> u64
+    if wanted == 0 -> none
+    m = er_meta(s)
+    k = m & 3
+    if k != 0 -> none
+    start = m >> 16
+    start &= 65535
+    i = start
+    end = m >> 32
+  link scan
+    if i >= end -> none
+    if i >= EDGE_LIMIT -> none
+    map = display
+    e = map[i]
+    if e >= EDGE_LIMIT -> none
+    if e >= end -> none
+    if e < start -> none
+    tests = guards
+    g = tests[e]
+    ok = er_test(s, g)
+    if ok == 0 -> next
+    if wanted == 1 -> found
+    wanted -= 1
+  link next
+    i += 1
+    -> scan
+  link found
+    rank = 1
+    pos = start
+  link count
+    if pos >= e -> done
+    if pos >= EDGE_LIMIT -> none
+    conditions = guards
+    check = conditions[pos]
+    live = er_test(s, check)
+    rank += live
+    pos += 1
+    -> count
+  link done
+    return rank
   link none
     return 0
 

@@ -7,7 +7,9 @@ the wire through the woods, fetch the upper phone, stay out of the hole.
 For adults. Includes drowning, confinement, grief and graphic bodily
 injury. This story is fiction. Never use it as diving or rescue guidance.
 
-Extract the archive if necessary. Open a terminal in this folder.
+Second edition. Open a terminal in the program's folder. The original
+ZIP was withdrawn after a Defender alert. Leave flagged files blocked.
+Read SECURITY.md in the repository before running the game.
 
     Windows x64, in Windows Terminal
 
@@ -33,7 +35,12 @@ Nothing moves until you do.
 
 Keep the entire RESUME line from SAVE. Paste it at the next title screen
 to retrace your steps. There are no automatic save files. The tally
-stays with the current session.
+stays with the current session. First edition E1 codes still work, even
+where the current menu numbers have changed.
+
+LOG 2 shows the ten moves before the latest ten. TALLY 1 shows the first
+ten names. Increase the page number to keep reading. RESTART asks for
+confirmation. Type YES for a new walk or press ENTER to cancel.
 
 https://github.com/KirtusJ/Lattice-in-the-Forest
 See NOTICE.txt for toolchain credits.

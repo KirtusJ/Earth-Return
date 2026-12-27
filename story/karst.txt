@@ -1,16 +1,16 @@
 # ACT II. Earth in the circuit.
 @k_cache|The dry locker|1
-The hill grinds its teeth. Then the entrance is gone. The stream rises to your boots. There's another way out, if Nell's map is right.
+Daylight narrows to the width of the phone wire. The light goes. The wire goes on. Water over your boots. Nell's map shows another way out.
 Five hooks in the locker, six wet outlines of suits. One bends and goes out under the door.
 ?soaked|You bite your cuff to peel the sodden sleeve off.
-You pull on fresh gear. Helmet lights, cutters, phone. Dive rig at the first pool. One pocket left. Slate or lamp.
+You change. Helmet lights, cutters, phone. Dive rig at the first pool. One flat pocket at your chest. Slate or lamp.
 ?bread|The sandwich goes inside your suit.
-*A route slate in Nell's own hand. A lamp small enough to lend somebody. Nine feet of crawl ahead where an extra inch under your bib might have to be surgically removed.
+*A route slate in Nell's handwriting. A lamp small enough to lend somebody. Nine feet of crawl ahead where an extra inch under your bib might have to be surgically removed.
 >slate|Take Nell's slate and read the submerged route|k_slate|+ink,-soaked,-hush
 >lamp|Pocket the spare and light up the descent|k_lamp|+spare,-soaked,-hush
 
 @k_slate|Corrections in pencil|4
-A sketch of the first flooded tunnel. Halfway along it the white dive line forks. Nell has drawn a steel washer on the branch that comes up in air. She liked to sew scrap metal into the braid so you could read her maps in the dark.
+A sketch of the first flooded tunnel. Halfway along it the white dive line forks. Nell has drawn a steel washer on the branch that comes up in air. She sews scrap metal into the braid so you can read the map in the dark.
 Two ways down to the pool. A chimney with a rope and a scramble through broken stone. A draught from a third hole carries the smell of coffee. Nell has drawn the walls touching ten inches in.
 *On Nell's plan the hole is a blind crack. Something in there is giving a long low whistle, almost the sound she makes.
 >rocks|Cross the breakdown under the leaning slabs|k_scree
@@ -19,7 +19,7 @@ Two ways down to the pool. A chimney with a rope and a scramble through broken s
 
 @k_lamp|Candling|4
 The spare shines right through your thumb. You try it on a thin curtain of stone and see a hundred delicate fans of fern, each one folded tight for the night.
-A rope hangs down a chimney on the left. Water tickles through a fall of rock to the right. A draught brings up the smell of coffee from a low triangular hole between them. Grit patters down inside each time the draught stops.
+A rope hangs down a chimney on the left. Water runs through a fall of rock on the right. A draught brings up the smell of coffee from a low triangular hole between them. Each time the draught stops the roof settles. There goes another inch.
 *A drift of pale, clean toenails has collected where the warm air hits the cold.
 >rope|Take the chimney and the fixed rope|k_shaft|+chimney
 >coffee|Crawl in to see if anybody stayed behind|k_steam
@@ -30,7 +30,7 @@ You get as far as the source. A thermos crushed flat in an old cave-in. The wind
 
 @k_shaft|The chimney|11
 The rope uncurls into empty space. Below, your lamp finds an iron ladder bolted to one wall. There's enough rust on the floor to draw the whole thing again.
-Somebody has wedged a blue rubber glove in a crack just above the ladder. Three fingers stick out. You come level with them and see them flatten, one after another, as if somebody were counting you down.
+A blue rubber glove sticks out of a crack above the ladder. Three fingers. As you come down level with it the first finger folds. You stop. So does the count.
 *The rope still carries your weight. In the open shaft the tips of your boots just touch the rungs.
 >push|Push off the wall and stay on the rope|k_pendulum
 >glove|Get a look at the cuff from the rope|k_cuff
@@ -40,9 +40,9 @@ Somebody has wedged a blue rubber glove in a crack just above the ladder. Three 
 The bolts stay put. The stiles come away in one heavy piece and go down through you like a staple. For a while you can still feel somebody trying to climb up.
 
 @k_cuff|A cuff turned down|13
-The glove flattens completely. On the cuff, in your own slanting hand, the date Dad died. Nell wrote it on one glove, you on the other. A nurse had put the pair, full of warm water, in his hands to hold until you got there.
-Through the loose stones you see a vinyl chair against a wall. One stone rolls out. The whole room shifts towards you.
-*Water running over stone should smell of stone. For three breaths you smell the disinfectant they used in the lift.
+You pay out six inches. The last two fingers fold. On the cuff, in your own slanting hand, the date Dad died. Nell wrote it on one glove, you on the other. A nurse had filled them with warm water so he'd have hands to hold until you got there.
+Through the rubble you see a vinyl chair against a wall. One stone rolls out. The whole room slides towards you.
+*For three breaths you smell the disinfectant they used in the lift. The chair still has your coat on it.
 >away|Leave it to its work and swing clear|k_pendulum
 >chair|Shift a stone to see who sits in the chair|k_visitor
 
@@ -50,8 +50,8 @@ Through the loose stones you see a vinyl chair against a wall. One stone rolls o
 Dad has saved the chair for you. It takes most of your scalp and one ear to get your head through the crack. Inside, a nurse ties a knot in your neck, tests your temperature against her cheek and puts you in his hand.
 
 @k_pendulum|The catch|17
-You swing out. Somewhere overhead the pulley complains. The heel of one boot hits the far wall and goes in up to the ankle.
-The rope is still tight. Any lower and you'll be upside down. The wall gives the boot a succession of brisk little squeezes, from the toe up, helping you on with it.
+You swing out. The pulley squeals. One boot hits the far wall and goes in up to the ankle.
+The rope is tight. Any lower and you'll be upside down. The wall gives your boot three brisk squeezes from the toe up, helping you on with it.
 *The laces are moving through the eyelets. The knot is drawing up as small and hard as a tick.
 >rise|Climb a foot and pull straight out|k_station
 >drop|Drop hard in the harness to tear free|k_stirrup
@@ -61,7 +61,7 @@ The boot stays put. So does your foot. There's a sound like a piece of celery br
 
 @k_scree|The loose floor|10
 The creek spreads thin as spilled tea over a staircase of fallen limestone. You go down sideways. A slab the size of a kitchen table settles a fraction under your sole.
-A timber prop holds the next one up. Three green leaves have opened on it. The prop rocks in the wash. There's a groove in the outer wall where hundreds of wet palms have passed. Lower down you can see the route the water takes.
+A timber prop holds the next one up. Three green leaves have opened on it. Each time the prop rocks in the wash a gap opens under its foot. In the outer wall, a groove worn by wet palms. Below it a chute carries the creek down.
 *The sapling isn't braced against anything solid. Its roots close around a soft grey clump of hair.
 >groove|Edge along with one hand in the worn groove|k_groove
 >creek|Lie down and slide through the watercourse|k_grate
@@ -72,7 +72,7 @@ It breaks at the roots. You fall forward. The slab settles the breadth of your t
 ?pledge|The wet ends of a beard brush your cheek. "I can drive," he says.
 
 @k_groove|The rail|14
-You move hand over hand until your fingers meet somebody else's, coming the other way along the groove. You snatch your hand away. There they are, embedded in the limestone to the second knuckle. Little moons of clean pink skin under each nail. They reach for you and a stone rolls out.
+You move hand over hand until your fingers meet somebody else's coming the other way along the groove. You snatch yours back. There they are, buried in the limestone to the second knuckle. Clean pink moons under the nails. They reach for you and a stone rolls out.
 ?pledge|A voice among the stones whispers, "You said home."
 You can get down the last few feet on a rib of solid bedrock if you're willing to leave them there.
 *There is a callus on the last finger exactly where a reel handle rubs.
@@ -95,10 +95,10 @@ The mat of leaves pressed up behind you keeps you dry from the waist down. When 
 @k_station|The wet exchange|21
 ?chimney|You fish your foot out and come down with a boot full of warm water.
 ?!chimney|You come clear of the slabs. Behind you the passage fills to the roof.
-A whistle leaks from a junction box. One wire in, two out. One join wears a grubby bandage of white tape. The other gleams like a boiled egg and dimples when you breathe.
+A whistle leaks from a junction box. One wire in, two out. One join wears a grubby bandage of white tape. The other is smooth white, without a seam. It dimples when you breathe.
 ?splice|The old tape has an ear folded back for cold hands. You know which join is ours.
 An arrow points up a slot. SURVEY REGISTER. EMERGENCY LIGHT.
-*The shining one has no seam at all. A blue vessel branches under the skin.
+*A blue vessel branches under the skin of the bright one. You close your mouth. The dimple fills up.
 >ear|Clip your field phone under the folded ear|k_line||splice
 >tape|Feel around the wrinkled tape with a nail|k_tab|+splice|!splice
 >gloss|Take a reading off the bright white joint|k_egg
@@ -114,9 +114,10 @@ Under it the copper has gone green. Under the other join you can see an eyelid m
 
 @k_line|The other receiver|21
 You make contact. Someone puts down a heavy pan. There's a shuffle of paper and then the sound of a spoon going round and round a cup.
-A man so bored you almost trust him. "First sump. Left fork. Steel washer marks the way to air."
+A man's voice, so bored you almost trust him. "First sump. Left fork. Steel washer marks the way to air."
 ?ink|You check the mark on Nell's slate. He has it right.
-The spoon stops. You hear him practising your breathing. "What do you want me to tell your sister you sound like?"
+The spoon stops. You hear him practising your breathing.
+"Say Nell for me, would you? She can still tell us apart."
 *With the phone clear of your ear you hear the same spoon scraping under your boot.
 >unclip|Break contact and pocket the directions|k_narrow|+ink
 >sample|Give him a few words for Nell to recognize|k_voice
@@ -130,8 +131,8 @@ Something behind the white skin answers before you can get the receiver up. Each
 ?pledge|Out in the woods your voice is offering a man a ride.
 
 @k_narrow|One arm each way|28
-A split in the bedding plane. You know this one. Your shoulders only pass if you stretch one arm ahead and leave the other down by your hip. Once your cheek touches stone you must stay like that for nine feet.
-The field wire runs down the right wall, just where it can catch the phone on your right hip. Your cutters are there too. You won't be able to reach either with the hand you lead with.
+A split in the bedding plane. Your shoulders only pass if you stretch one arm ahead and leave the other down by your hip. Once your cheek touches stone you're like that for nine feet.
+The wire runs down the right wall at the height of the phone on your right hip. Your cutters are there too. Only the hand you leave behind can reach them.
 *In the grit are two tracks. A long scuff on the left and, on the right, the prints of fingers walking alongside a body.
 >right|Reach in with your right arm first|k_right
 >left|Lead with the left and trail the right|k_left|+left
@@ -152,8 +153,8 @@ At your knee the wire has grown into the wall. Two inches on either side of the 
 >pull|Haul the wire out by the root|k_stitch|+scar
 
 @k_right|The forward hand|29
-Two feet of stone between your right hand and the catch at your hip. The phone slips its clip and stops short, caught on the belt by its cord. You hear the dry rasp of wire winding round it. Your left hand can't get under you.
-A turn of the wire comes loose by your outstretched fingers. It's soft and sticky.
+Your right hand is two feet past the clip when the phone slips off. It hangs by its cord. You hear the dry rasp of wire winding round it. Your left hand can't get under you. Even a slight turn brings your shoulder hard against the roof.
+A sticky loop comes loose by your outstretched fingers. A pull on it lifts the phone.
 ?spare|You're carrying the spare lamp in that hand.
 *You try to turn your head. There's just enough room to fold the rim of your ear over once.
 >hold|Take that turn round your wrist and pull|k_stitch|+scar
@@ -167,8 +168,8 @@ You give the rock the breadth of a shoulder by pushing the ball of it out of the
 ?left|The wall gives up a wet inch. Then the loop you pulled pays out all at once.
 ?!left|Your wrist takes the full weight of your hips as the phone jerks free.
 A fine wire draws a red bracelet round your wrist and vanishes into it. You get your hips through and tumble out onto the bank below.
-The cut has already closed over. A bright end wags at either side, coiling in search of the other. Both lengths are still attached to the wall.
-*The pulse in your wrist carries on when you press the two loose ends apart. The wire has a pulse of its own.
+An inch of wire has healed over already. You lift it by the exposed ends. Your middle finger bends. Both lengths still run back into the wall.
+*You can count two pulses in that wrist. One in the flesh. One in the copper.
 >trim|Cut either side of the buried inch and keep it|k_beach
 >strip|Wind the whole thing out through your skin|k_reel
 
@@ -178,7 +179,7 @@ You expected an inch. It takes eleven yards to reach your elbow. One more turn a
 @k_beach|Cylinder store|35
 The stone lets you stand. You do it twice for the pleasure of it.
 ?print|The rag bears a greasy print. A hand inside out.
-Drysuit on. The phone goes in a sealed bag on your belt. Two side cylinders, fins darned in orange thread. A short reserve bottle buys time in murk but rides at your thigh, wide enough to jam.
+Drysuit on. You lay out two side cylinders, the bag for the phone and fins darned in orange thread. A short reserve buys time in murk but rides at your thigh, wide enough to jam.
 On the board, Nell's survey from last summer. LAID ORANGE LINE. RETURN SIPHON TO SPRING BELOW TRUCK. FULL CYLINDERS STAGED BEYOND FIRST SUMP.
 ?rag|You stuff the rag up your cuff.
 *The seals smell like the inside of a balloon. An arrow on the board picks out the spring where a white stone turns over and over in the road gravel.
@@ -186,9 +187,10 @@ On the board, Nell's survey from last summer. LAID ORANGE LINE. RETURN SIPHON TO
 >slim|Leave the third bottle and keep a narrow profile|k_water|+rig,-left,-chimney
 
 @k_water|The first sump|38
-For the first few kicks you keep trying to swallow. The water is clear enough to see the numbers on the far wall, fifty yards away.
-A white braided dive line leads away from its tie on the bank. The smooth insulated phone wire crosses it, climbing to a silver ceiling where a light is circling. Below the crossing there's a choice of routes on the braid. A high arch full of what looks like timber, or a low run over flour-fine silt.
-*The braid is under tension. The wire describes loops like the writing on a birthday cake. The light goes round over a single spot.
+The bagged phone taps the cylinder at your hip with each kick. You keep trying to swallow. You can read the survey numbers fifty yards away.
+The white dive line rasps through your glove, tight all the way back to the bank. A smooth phone wire crosses it in loose coils and runs up to a silver ceiling where a light is circling.
+The braid splits. One run under a high arch full of standing timber, one low over flour-fine silt.
+*You turn your head. The light at the ceiling turns with you. The numbers on the far wall are backwards.
 >high|Stay on the braid under the standing timber|k_grove
 >low|Take the lower run close to the silt|k_milk|+bloom
 >light|Leave the braid for the light on the wire|k_glass
@@ -198,8 +200,8 @@ The light is your own, going round and round inside a bubble the size of a roof.
 
 @k_grove|An acre under glass|44
 It's the forest again.
-A straight row of great pale trunks rises from a log on the floor of the chamber. You swim along it for the length of a freight train. Your beam can't pick out the crowns.
-A pair of heels goes up. The tree nearest you has gone on tiptoe to see over the heads of the others. Every few seconds a great gulp draws water in between them.
+A row of pale trunks rises from a log on the floor of the chamber. You swim along it for the length of a freight train. Your beam can't pick out the crowns.
+A pair of heels goes up. The tree nearest you has gone on tiptoe to see over the heads of the others. Every few seconds the water sucks in between them hard enough to pull the line against your ribs.
 *Where the trees have rubbed one another the bark has rolled up into grey worms, like the stuff you rub off your shins in the bath.
 >shade|Hood the lamp and move along the line by touch|k_fork
 >floor|Duck under the nearest heels into the soft bed|k_milk|+bloom
@@ -209,10 +211,11 @@ A pair of heels goes up. The tree nearest you has gone on tiptoe to see over the
 A pool of water, far below. A small swimmer coming in, crossing under a wire, choosing the high arch. A hand the size of a hillside closes over the swimmer. All around you the trees settle back on their heels.
 
 @k_milk|Snow in the mask|46
-Silt comes up around you in lobes. It takes the line first. Then the gloves. Then the inside of your mask seems to be painted white. Two things left to feel. Braid rasping through your fingers. Stone tapping on your helmet.
-Something else joins it. A fine line, smooth and warm, stroking the side of your index finger with the urgency of a little dog.
+The silt takes the line first. Then your gloves. Then the inside of your mask seems to be painted white.
+Two things left to feel. Braid rasping through your fingers. Stone tapping on the crown of your helmet.
+Now a third. Something smooth and warm strokes your index finger. A loop of it winds on and starts to pull.
 ?scar|The buried inch in your wrist pricks up to meet it.
-*The harder you shine the light the thicker the white gets. The warm line has no weight on it at all.
+*Your lamp makes the white thicker. Through the braid you feel the surge of the water. The warm line is pulling against it.
 >rough|Keep the rough strand against your finger|k_fork
 >warm|Follow the warm line out of the cloud|k_thread
 >clear|Let go and kick straight up for clear water|k_up
@@ -224,7 +227,7 @@ The warm line reels you in. Your light picks out one lower incisor resting on th
 Your helmet hits the roof before your legs are straight. Three times you find a gap and three times it's the very same gap. By the fourth there's a soft round plug in it. A plug of your own hair.
 
 @k_fork|Two loops|51
-The high and low runs meet, then divide around a wedge of stone. You spread your arms as wide as they'll go, a line in each hand. The left strand carries a hard flat ring. Something springy and round clenches on the right, then slowly lets go.
+The high and low runs meet, then divide around a wedge of stone. Arms spread wide, a line in each hand. The left strand carries a hard flat ring. On the right a soft ring closes round your fingertip, then slowly lets go.
 ?ink|Nell's mark for air is a steel washer.
 ?!ink|There should be a key on the small brass plate at the fork. Even through a glove you can feel how furred up it is.
 ?bloom|The water is still thick enough to write in.
@@ -239,7 +242,7 @@ The high and low runs meet, then divide around a wedge of stone. You spread your
 
 @k_plate|Air this side|52
 A steel washer stamped into the corner of the brass. Beside it, in punched dots, the word AIR. The right-hand loop is marked CORE SAMPLE ONLY. It leads into a hole the diameter of a dinner plate.
-You polish a bit farther. A vertical line of dates. Today, yesterday, tomorrow, tomorrow, tomorrow. While you read, the needle on your gauge has moved the width of your thumb.
+You rub a little farther. A column of dates. Today, yesterday, tomorrow, tomorrow, tomorrow. By the third tomorrow the needle on your gauge has dropped the width of your thumb.
 *On the left the flat ring catches the light at the edge, a thin bright crescent.
 >steel|Take the steel marker toward air|k_washer|+ink
 >dots|Work one more date out of the brass|k_date
@@ -248,9 +251,9 @@ You polish a bit farther. A vertical line of dates. Today, yesterday, tomorrow, 
 The next date takes you a surprising amount of time to read. In the meantime the rubber has perished on both your hoses. A tiny crab has grown big and old inside your suit and is working on a way out.
 
 @k_feel|How to read a knot|52
-You run a gloved thumb around each ring. Steel stamped thin and sewn on with a dozen turns of thread on the left. A circle of warm cartilage on the right.
-From the left there's a tug and release with each surge of water. From the right a series of slow, deliberate swallows. You feel something trying to suck the glove off.
-*The turns in the thread are tight and mean. You know whose idea of sewing that is. Look at your fins.
+You run a thumb round each ring. On the left, thin steel sewn down with the same tight, mean stitches as the repair on your fins. On the right, a circle of warm cartilage.
+The left line tugs with the surge. On the right you feel a series of slow, deliberate swallows. Something is trying to suck the glove off.
+*A knot pulled so tight the steel has cut halfway through it. You could pick out Nell's work blind.
 >thread|Stay with the steel and the familiar stitches|k_washer|+ink
 >suction|Let the pull on the right take you|k_gum
 
@@ -260,8 +263,8 @@ The circle on the right sucks hard enough to turn the glove inside out. Your han
 
 @k_washer|Orange thread|54
 ?bloom|The silt peels off on the far side of the wedge.
-You turn the washer over. The same ugly orange whipstitch as the repair on your fins. Nell always sewed a washer to the line when she found air beyond it.
-The braid runs along a slanted crack. The top lip is narrow, polished by passing tanks. More room along the bottom. A fan of loose field wire stirs down there. Each cut end is forking into two.
+Nell's mark for air. The washer has the same ugly orange whipstitch as the repair on your fins. She charged you a dollar a fin. "Matching thread's extra."
+The braid runs along a slanted crack. The top lip is narrow, polished by passing tanks. More room below, where a fan of loose field wire stirs. Each cut end is forking into two.
 ?reserve|You judge the width of the top lip against the third bottle. Close.
 *The line itself runs between the two, an arm's length from either lip. Indentations in the bottom of the fan are exactly the size of fingers.
 >top|Slide along the polished lip|k_bottle||reserve
@@ -270,10 +273,10 @@ The braid runs along a slanted crack. The top lip is narrow, polished by passing
 >cut|Enter the fan and cut yourself a straight path|k_mesh
 
 @k_fan|A little current|57
-The wire opens to let you pass. It swings shut around your ankle. The lights on your helmet wink out, then come back dim. You can feel the line in one hand and the wire searching for a seam along the back of your calf.
+The fan opens to let you pass, then shuts around your ankle. Your lights wink out and come back dim. One hand still on the braid. You feel wire searching for a seam up the back of your calf.
 ?scar|The buried inch in your wrist gets hot.
-You bend double to get a hand to the catch. The tension goes out of the wire when you stop kicking. Loose ends crowd your wrist.
-*The wire has taken a single turn about your fin strap. It tightens whenever you straighten the leg.
+You bend double. The wire slackens. Loose ends run up your glove towards the wrist. Straighten the leg an inch and the wire bites back into your ankle.
+*The wire has gone right through the strap. A loop on the far side is laced through the rubber of your boot.
 >strap|Trade your wrist for your ankle and pull free|k_print|+scar,+caught
 >kick|Kick hard and let the fin go|k_toe
 >lamp|Give it the spare for something warm to hold|k_print|-spare|spare
@@ -285,20 +288,20 @@ Each cut gives you two fresh ends to deal with. At first you make good progress,
 Your fin goes. The strap stays put. The more you kick, the shorter your leg gets. The last thing you feel is a stitch being made, with exquisite care, through the thick skin under your big toe.
 
 @k_bottle|The third bottle|58
-The short cylinder rolls into a groove, a perfect fit. You go six inches farther before the clip stops you. The line is between your first two fingers and you have one hand free.
-You can leave the bottle here. Or go back half a body length and see if you can guide it past the groove. The water behind you is full of fine, busy wire.
-*There is a bright score half an inch deep in the rock where another diver tried to drag a tank through.
+The short cylinder rolls into a groove, a perfect fit. You go six inches farther before the clip stops you. The valve is hard against a tooth of stone.
+The line is between your first two fingers. One hand free to undo the clip. You could leave the bottle or back up and guide it through by hand. Behind you the water is full of fine, busy wire.
+*A bright score half an inch deep runs along the rock. At the end of it, the brass neck of somebody else's bottle.
 >unclip|Leave the reserve in its groove|k_print|-reserve
 >ease|Back up to carry the bottle through in one hand|k_hold
 >drag|Take a run at it with the bottle clipped on|k_valve
 
 @k_hold|Hand luggage|59
-It comes free. As you roll the bottle over your ribs the wire behind you runs forward and lays a cold loop across your hand. Now you've got to get three things through a gap wide enough for two. Both ends feel for your wrist.
+It comes free. As you roll the bottle over your ribs a cold loop of wire slips over your hand. The neck of the bottle fits through the loop. Your fist doesn't. Both ends feel for your wrist.
 ?scar|The scar opens neatly down the middle to receive it.
 ?print|A turn of wire feels the handprint in the rag. It takes it for yours.
 ?rag,!print|Your oily rag runs straight through the loop. It wants the shape of a hand.
 A tug from behind. You pull back and it answers hard enough to hurt.
-*The loop is still slack. The neck of the bottle fits through it. Your fist doesn't.
+*Between tugs the wire slides across the back of your glove. You feel the barbs catch in the stitching, one by one.
 >feed|Keep the bottle. Give the wire your wrist|k_print|+scar,+caught|!print
 >rag|Feed it through with the rag round your wrist|k_print||print
 >ditch|Let the bottle carry the loop away|k_print|-reserve
@@ -324,10 +327,10 @@ It goes up alone. A minute later you get the most wonderful sensation of being t
 ?print|The rag shifts in your cuff. The print on it is trying to hold a pen.
 
 @k_bell|The far lip|68
-You break through. You have room to get your mouth clear and no more. You keep a fist on the white guide.
+You break through. There's room to get your mouth clear and no more. You keep a fist on the white guide.
 The field phone wakes up in its sealed bag. "I've got your weight. You can let go."
 Nell used to say that to you. But it's your own voice. It's coming from behind you, travelling down the wire into the dark ahead.
-There's that little whistle between her teeth. Metal scrapes down the rock an inch and stops. She's heard you. She's thinking about it.
+There's the whistle between her teeth. Metal scrapes down the rock an inch and stops. Through the wire you hear one wet finger peel away. Then a second.
 *The wire comes up under the bag, snakes over the rock and goes on. A square of white tape lifts and falls in the draught.
 >rap|Knock on the stone with the butt of your cutters|d_lung|-bloom,-ink,-print,-caught
 >echo|Say it again in your own voice|k_harmony
@@ -340,7 +343,7 @@ You hear her hit once. Then again much farther down. The wire goes slack. For as
 # Optional survey crawl. The measuring instrument has made a record of everyone before you.
 @k_gauge|The ceiling gauge|20
 Over a low slab hangs a comb of steel pins. The survey crew put them here to measure how fast the roof was coming down.
-Someone has gone under on their back. The pins have ridden up and stayed there, a perfect impression of the traveller. Buckles. Eyelashes. A mouth open so wide you can count the teeth.
+Someone has gone under on their back. The pins have ridden up and stayed there. Buckles. Eyelashes. A mouth open so wide you can count the teeth. One pin drops out of the upper lip and strikes the slab.
 Beside this, a gutter just wide enough for your body on its side.
 *Under the steel face, in a strip of the driest dust in the cave, a single wet tear.
 >match|Lie back in the space the last person made|k_sitting
@@ -351,7 +354,7 @@ A soft click. The pins fall one by one to the level of the stone. You learn how 
 
 @k_inch|One hole tighter|20
 You get your head through. Your belt catches on a brass hook. The next breath costs more than it should.
-You push with your feet and a ratchet pays out one tooth. A row of pins follows you down into the trough. When you let the breath out you have room to turn the buckle flat.
+You push with your feet and a ratchet pays out one tooth. A row of pins follows you down into the trough. When you let the breath out you have room to turn the buckle edge on.
 The edge of the book is just brushing your nose.
 *The last pin to descend has a shred of skin on it, thin as tracing paper. Somebody tried to write on it.
 >push|Force one more tooth on the ratchet|k_rule

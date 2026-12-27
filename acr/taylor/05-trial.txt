@@ -1,0 +1,24 @@
+* Reading your wish
+Your wish and the page about how things are made go to the model "home". Nothing else of yours does, unless you allow it.
+* The model writes
+| "Let go of my hand a second, will you? I need to know you still can."
+|
+| She watches the gap between your palms until your lamp shines through it.
+|
+| The old line tells us what's wrong with the hands below and lets us off too easily about our own.
+* The checkweighman asks you
+? Put "A second" into your system?
+  A line for Nell and a small test before you cut.
+  text, 5 lines, 244 bytes
+  It goes to /notes/a-second.txt
+  Checksum 3d9f623ad2121fe90b4d18d1931a7e7541ed96788fcdbc587e80c5a02b4cceb5
+  yes, no, or all (everything in that folder)
+> yes
+All done! It's in /notes/a-second.txt now. Say: open it. Or tell me what should be different.
++ /notes/a-second.txt
+> read /notes/a-second.txt
+"Let go of my hand a second, will you? I need to know you still can."
+
+She watches the gap between your palms until your lamp shines through it.
+
+The old line tells us what's wrong with the hands below and lets us off too easily about our own.

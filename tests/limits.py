@@ -6,7 +6,7 @@ selected walks with the authored text through the shipping console.
 """
 from struct import unpack_from
 
-from explore import BUILD, spool
+from explore import BUILD, spool, button
 from terminal import PAGES, play, follow, verify_frame, flatten, eligible
 
 
@@ -42,7 +42,11 @@ def extremes():
 def check(path, kind, mode):
     # No jumps on the first walk. Then enter the same code on the title
     # screen in a separate process and compare the history after resumption.
-    first = play(["start", *map(str,path), "save", "log", ""], mode)
+    digits = []
+    for i, n in enumerate(path):
+        key, facts = follow(path[:i])
+        digits.append(str(button(PAGES[key], facts, n)))
+    first = play(["start", *digits, "save", "log", ""], mode)
     for i in range(len(path)+1):
         key, facts = follow(path[:i])
         verify_frame(first[i], PAGES[key], facts, mode)

@@ -4,20 +4,21 @@
 # marks. No input, scene copy or command ever passes through art_print.
 
 data ART_WOOD =
-    "   @f    |@d                       /                       /      ,\n"
-    "   @f   /|\\  @d   '      /                     '                       @f |\n"
-    "   @f  ./|\\. @d                                               .       @f /|\\\n"
-    "   @f .-'|`-.@d   .      @tE  A  R  T  H     R  E  T  U  R  N@f           ./|\\.\n"
-    "   @f /-/@c+--.@m                                               |      @c.--+@f`-.\n"
-    "   @f./| | | @c`--.@m   | @d        .         /              '  @m /|\\  @c.--'@f /|\\-\\\n"
-    "   @f-.' | `.-   @c`--..@d    .       '               .        @c..--'@f  ./| | |\\.\n"
-    "   @f/-./|\\.-\\ @m   .'| @c`--..__                      __..---'@m |\\.-  @f-.' | `.-\n"
-    "   @f.'/ | \\`. @m  -./|\\.-     @c`--..___     ___..--'@m        / | \\   @f/-./|\\.-\\\n"
-    "   @f././|\\.\\. @m   / | \\     @d ^        @c`-o-'@d         ^   @m  ./|\\.   @f.'/ | \\`.\n"
-    "   @f.' /|\\ `._@m^  ./|\\.   @d  /|\\    /    @c|@d       '  /|\\  @m /-/|\\-\\  @f././|\\.\\.\n"
-    "   @f-/./|\\.\\-@m/|\\/-/|\\-\\ @d  ./|\\. '     @c_n_@d        ./|\\. @m.'/ | \\`.^@f.' /|\\ `._\n"
-    "   @f -./|\\.-@m./|\\./ | \\`.@d^ -/:\\-       @r[+]@d   /    -/:\\- ^@m/-/|\\-\\/|\\@f/./|\\.\\-.\n"
-    "   @f/.//|\\\\.@m-/:\\--/|\\-\\@d/|\\./|\\.       @c'-'@d        ./|\\./|@m\\./|\\../|\\@f../|\\.- \\\n"
+    "   @f\\/ /||\\__  /-.    /         @d'    /         /          / @f_,-'/|\\  /-.-\\\\\n"
+    "   @f-\\/-||`-.\\\\'-.    /    @d/             '           /      @f.-'  / ,|-\\|/-'\n"
+    "    @f/. ||-. \\\\       @tE  A  R  T  H     R  E  T  U  R  N       @f./  .-|:| \\,\n"
+    "      @f/:/    @d/      '       /                ,           /          @f/|.|\n"
+    "     @c=(:+--...__       @d/          .            /             @c__...--+:)=\n"
+    "     @f/|:|   @m|   @c`---.._____   @d/          /        @c_____..---'  @m|    @f|:|.\n"
+    "     @f||:|  @m/|\\    @d|        @c`---...____o____...---'       @d|    @m/|\\   @f|:|.\n"
+    "    @f.'|:| @m./|\\.  @d/|\\   |        /    @r_n_        @d/  |    /|\\  @m./|\\.  @f|:|\\\\\n"
+    "   @f/.:|/  @m-/|\\- @d./|\\. /|\\       @m_..-'@r[@t*@r]@m'-.._     @d/|\\  ./|\\. @m-/|\\-  @f\\.|\\\\_\n"
+    "   @f.-'   @m/./|\\.\\@d-/|\\-./|\\.   @m.-' /   @r'-' @m\\  `-._ @d./|\\. -/|\\-@m/./|\\.\\@f__  `-.\n"
+    "      @f_.-.  `-.__  @m___..--'   /| @c_o_    @m/ | :  `--..___       @f_.--'   `-._\n"
+    "   @f.-' / / `--.. `-.   @m/  //   @c./ |\\   @m/  |   \\    / |    @f.-' .--.._\\  \\-.\n"
+    "    @f./  /__.-.  `-.  \\   @m/:   @c[_]/ \\   @m|  |    / / .    @f/ .-'   .-.`-. \\ \\\n"
+    "   @f/_.-'  /   \\@m_.-.`--._  /     @c_/ |_  @m|  /  / .-'_/_.-'_ @f/   `-.   \\--.._\n"
+    "   @d/.-' .-..__,--....___/___.. @m-==   -==  @d-'.__..__..--..__..-.   `--..\n"
 
 data ART_POCKET =
     "    |         /                   '     |\n"
@@ -26,16 +27,20 @@ data ART_POCKET =
     "  ./|\\.  '---..___        ___..---'   ./|\\.\n"
     "  /:|:\\   ^       '--o---'      ^     /:|:\\\n"
     "  //|\\\\  /|\\   .     |        ./|\\.  //|\\\\\n"
-    "  /:|:\\ ./|\\.       [+]    .  /:|:\\ ./|\\.\n"
+    "  /:|:\\ ./|\\.       [*]    .  /:|:\\ ./|\\.\n"
+    "  .-'\\____   __..--'   |\\`--..__   ____/-.\n"
+    "  /_.-.   '--.   _o_   | |     .--'   .-._\\\n"
+    "   /   '--._ \\  / |\\   | |   / _.--'   \\\n"
+    "  /___..-._ '--[]/ |_  | /.-' _..-.__.  '---\n"
 
 fn art_ink(mode, c) {
     if mode != 1 { return "" }
-    if c == 'f' { return "\x1b[0;38;2;127;159;142m" }  # canopy
+    if c == 'f' { return "\x1b[0;38;2;122;161;143m" }  # canopy
     if c == 'm' { return "\x1b[0;38;2;92;128;122m" }   # middle distance
     if c == 'd' { return "\x1b[0;38;2;67;90;90m" }     # in the rain
-    if c == 'c' { return "\x1b[0;38;2;212;169;115m" }  # copper
-    if c == 't' { return "\x1b[1;38;2;241;228;201m" }  # paper
-    if c == 'r' { return "\x1b[1;38;2;255;98;78m" }    # red glass
+    if c == 'c' { return "\x1b[0;38;2;219;156;104m" }  # copper
+    if c == 't' { return "\x1b[1;38;2;247;225;184m" }  # worn ivory
+    if c == 'r' { return "\x1b[1;38;2;255;88;60m" }    # red glass
     if c == 's' { return "\x1b[0;38;2;151;171;164m" }  # metal
     return "\x1b[0m"
 }
@@ -169,7 +174,12 @@ fn art_link(mode, width, meta) {
     for i in 0 .. n / 2 { put('-') }
     if kind == 1 { put(art_ink(mode,'r')) }
     else { put(art_ink(mode,'c')) }
-    put(m,art_ink(mode,'m'))
+    if kind == 0 and mode == 1 {
+        lamp = find(m, 'o', 0)
+        put(m[0:lamp],art_ink(mode,'r'),"o",art_ink(mode,'c'),m[lamp+1:len(m)])
+    }
+    else { put(m) }
+    put(art_ink(mode,'m'))
     for i in 0 .. n - n / 2 { put('-') }
     put(art_ink(mode,0))
 }
@@ -231,7 +241,7 @@ fn prompt(mode, kind) {
     }
     else if kind == 2 { art_print(mode,"@tCREDITS    START    QUIT") }
     else if mode == 2 { put("Number or verb  LOOK  GEAR  BACK  SAVE  HELP") }
-    else { art_print(mode,"@sNumber or verb   @m/   @sLOOK    GEAR    BACK    SAVE    HELP") }
+    else { art_print(mode,"@sNumber or verb   @m/   @tLOOK    @sGEAR    BACK    SAVE    HELP") }
     put("\n")
     art_cursor(mode)
 }

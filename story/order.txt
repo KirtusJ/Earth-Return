@@ -1,0 +1,47 @@
+# Visible order, in one-based source row numbers BEFORE guards.
+# Scenes not listed keep their E1 order. Never shuffle on retry.
+# Forest: keep equipment decisions steady. Mix the tempting shortcuts.
+t_creek 312
+t_feet 321
+t_promise 231
+t_forked 132
+t_tower 21
+t_echo 21
+t_gullet 231
+t_answer 132
+# Cave: keep related directions together, rotate the unsafe approach.
+k_slate 312
+k_shaft 132
+k_cuff 21
+k_groove 21
+k_station 12453
+k_line 21
+k_narrow 132
+k_right 312
+k_water 132
+k_milk 213
+k_fork 126345
+k_feel 21
+k_bottle 312
+k_hold 1243
+k_print 21
+# Deep: interruptions, tools, offers of help, and the trip back.
+d_tree 132
+d_lead 21
+d_wake 312
+d_port 132
+d_mirror 21
+d_last 21
+d_gullet 21
+d_sister 132
+d_hours 312
+d_drop 21
+d_shift 1243
+d_earth 21
+d_pocket 213
+d_shelf 21
+d_slot 3124
+d_join 231
+d_dial 21
+d_chain 21
+d_tangle 21

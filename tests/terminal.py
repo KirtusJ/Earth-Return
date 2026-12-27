@@ -12,7 +12,7 @@ import hashlib
 import re
 import subprocess
 
-from explore import ROOT, BIN, read, walk, spool, eligible, changed
+from explore import ROOT, BIN, read, walk, spool, eligible, changed, printed, button
 
 ESC = re.compile(r"\x1b\[[0-9;]*[A-Za-z]")
 PAGES, FLAGS = read()
@@ -68,7 +68,7 @@ def verify_frame(frame, page, facts, mode):
     assert ("SURFACE" if not page.depth else f"-{page.depth} m") in shown, shown
     items = body(page,facts)
     expected = [page.title]+[text for d,text in items if not d]
-    for i,(_,verb,label,*_) in enumerate((m for m in page.moves if eligible(m[-1],facts)),1):
+    for i,(_,verb,label,*_) in enumerate(printed(page,facts),1):
         expected.append(f"[{i}] {verb} {label}")
     relevant = shown.split(page.title,1)[-1].strip()
     for t in expected[1:]:
@@ -138,7 +138,7 @@ def reach_terminals(signatures):
             cmds.append(edge[1].upper())
             expected.append((edge[3],changed(edge[4],facts)))
         if page.kind == 1:
-            cmds.extend(["retry",str(path[-1]),"tally"])
+            cmds.extend(["retry",str(button(PAGES[at],facts,path[-1])),"tally"])
         else:
             cmds.extend(["credits","","back"])
         frames = play(cmds)
@@ -165,6 +165,18 @@ def adverse():
     assert play(["start","unwrap"])[1] == play(["start","  OpEN   the Lunch NELL made you  "])[1]
     assert play(["start","work","peel","feed","card"])[-1].count("White tape marks our end.") == 1
     assert "no instructions" in play(["start","card"])[-1]
+    for mode in ("plain","compact","color"):
+        for cmd, title in [("help","FIELD MANUAL"), ("resume "+spool(b"\x01"), "The two ends"),
+                           ("save","FIELD COPY"), ("gear","PERSONAL EFFECTS")]:
+            trial = play(["start","work","restart",cmd,"save"], mode)
+            assert title in trial[-2] and spool(bytes([1 if cmd.startswith("resume") else 3])) in trial[-1]
+        for verb in ("log","tally"):
+            for word in ("0","x","-1","11","999"):
+                trial = play(["start","work",verb+" "+word,"save"],mode)
+                assert "Use "+verb.upper() in trial[2] and spool(b"\x03") in trial[-1]
+        for word in ("", "no", "1", "peel", "ye"):
+            trial = play(["start","work","restart",word],mode)
+            assert trial[1] == trial[-1]
     for raw in [b"1\x00",b"\x1b[2J",b"\xff",b"\x02\x03",b"0"*65537]:
         s = run_bytes(b"start\r\n"+raw+b"\r\nsave\r\nquit\r\n","plain")
         assert "RESUME E1-0-101" in s and "printed number" in s

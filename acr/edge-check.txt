@@ -1,0 +1,13 @@
+earth-return.exe c046dfb8c1bcb8e18d16a770ee471fd8f4290142661da0bb19b384f7008a7bb0
+Checked 18291
+Checked 37515
+Checked 56925
+Checked 78751
+Checked 95605
+Checked 113951
+Checked 137159
+Checked 156631
+Checked 173579
+Checked 185899
+Steps 195761 BACK 118849 RETRY 68272 ending 8640
+PASS
