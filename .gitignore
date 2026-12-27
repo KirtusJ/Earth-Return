@@ -5,4 +5,6 @@ __pycache__/
 *.log
 *.tmp
 /qa-scratch/
+/play/earth-return.exe
+/play/Earth-Return.zip
 

@@ -36,11 +36,18 @@ def digest(data):
 
 if __name__ == "__main__":
     record = json.loads((ROOT/"acr/platforms.json").read_bytes())
+    # Preserve the historical Windows receipt without distributing the EXE.
+    current = {name: record["binaries"][name] for name in ("earth-return", "return.canary")}
+    for withdrawn in ("earth-return.exe", "Earth-Return.zip"):
+        assert not (ROOT/"play"/withdrawn).exists(), "Withdrawn artifact present. See SECURITY.md"
     lines = (ROOT/"play/SHA256SUMS").read_text().splitlines()
-    expected_lines = [f"{value}  {name}" for name, value in record["binaries"].items()]
+    expected_lines = [f"{value}  {name}" for name, value in current.items()]
     assert sorted(lines) == sorted(expected_lines)
-    for name, expected in record["binaries"].items():
+    for name, expected in current.items():
         assert digest((ROOT/"play"/name).read_bytes()) == expected, name
+    if BIN.name not in current:
+        print("Manifest verified. Windows distribution suspended. No game executed.")
+        raise SystemExit(0)
     seen = set()
     total = 0
     for name, opts, tape in examples():

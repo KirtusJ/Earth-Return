@@ -1,10 +1,10 @@
 # Checking Earth Return
 
-Run in the repository root. The commands use Python's standard library and Git. Leave Python assertions enabled. Run `python tools/build.py` before the graph and module checks. For direct tests, keep the distributed binaries in `play/`. A build creates temporary files under `build/`. The two files in [routes](routes/) work directly with the packaged program.
+[Windows distribution and Windows playtests are suspended.](../SECURITY.md) Run in the repository root on Linux x86-64. The commands use Python's standard library and Git. Leave Python assertions enabled. Run `python tools/build.py` before the graph and module checks. For direct tests, keep the distributed files in `play/`. A build creates temporary files under `build/`. The two files in [routes](routes/) work directly with the packaged program.
 
 | Command | Coverage |
 | --- | --- |
-| `python tests/release.py` | Verify the checksum file, all three artifact hashes and each input digest, then replay the [17 recorded interface tests](../acr/platforms.json) locally. Does not require a build. This test targets the exact distributed revision. |
+| `python tests/release.py` | Verify the checksum file, both current artifact hashes and each input digest, then replay the [17 recorded interface tests](../acr/platforms.json) locally. Does not require a build. This test targets the exact distributed revision. |
 | `python tests/consequences.py` | Check paired walks against hand-selected consequences. The first loop of wire, cut strap, lunch, promise, oilcloth, injury and four complete returns are covered. Does not require a build. |
 | `python tests/agency.py` | Compare the ordered action graph against the first edition. Play the first, second and last choice policies from every cave entry in all three modes. |
 | `python tests/retries.py` | Drive the executable from the prompts alone. Prefer the first, second or last number, then retry untried buttons. Count the cost of each blind walk. |

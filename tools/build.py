@@ -1,4 +1,4 @@
-"""Rebuild the two native Earth Return binaries. Python is only a build tool."""
+"""Rebuild the distributed Linux game and Canary module. Python is only a build tool."""
 from __future__ import annotations
 import argparse
 import hashlib
@@ -105,18 +105,18 @@ def build(parent, story, art):
     (BUILD / "host.txt").write_bytes((command[:start] + entry + command[end:]).encode())
     run(h, "make", "host.txt", "--output", "host/humboldt.hb")
     shutil.copyfile(BUILD / "game.hb", host / "page.txt")
-    for target, name in (("=windows", "earth-return.exe"), ("=linux", "earth-return")):
-        run(h, "run", src / "build.hb", "=", target, "--read", "host", "--allow", "programs",
-            "--output", "outer")
-        run(c, "humboldt", "return.canary", "outer", "-o", BUILD / name)
-        if not name.endswith(".exe"):
-            (BUILD / name).chmod(0o755)
-        shutil.copy2(BUILD / name, DIST / name)
-        print(name, digest(DIST / name))
+    # Windows distribution is suspended. See SECURITY.md.
+    name = "earth-return"
+    run(h, "run", src / "build.hb", "=", "=linux", "--read", "host", "--allow", "programs",
+        "--output", "outer")
+    run(c, "humboldt", "return.canary", "outer", "-o", BUILD / name)
+    (BUILD / name).chmod(0o755)
+    shutil.copy2(BUILD / name, DIST / name)
+    print(name, digest(DIST / name))
     shutil.copyfile(BUILD / "return.canary", DIST / "return.canary")
     (DIST / "SHA256SUMS").write_bytes("".join(
         f"{digest(DIST / name)}  {name}\n"
-        for name in ("earth-return", "earth-return.exe", "return.canary")).encode())
+        for name in ("earth-return", "return.canary")).encode())
 
 
 if __name__ == "__main__":

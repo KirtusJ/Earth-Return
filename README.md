@@ -2,7 +2,7 @@
 
 # Earth Return
 
-**Second edition** · Interactive survival horror · One player · Windows x64 and Linux x86-64
+**Second edition** · Interactive survival horror · One player · Linux x86-64 · Windows distribution suspended
 
 > You have to put the other L in your sister's name on all three copies. The chief has already pulled the carbon out.
 
@@ -12,13 +12,12 @@ There's only one wire. The earth carries the other half of the call.
 
 ## Play
 
-**Distribution notice.** The first edition ZIP was withdrawn after a Microsoft Defender detection. Leave any flagged copy blocked. The finding remains unresolved. Read the [incident and build notes](SECURITY.md) before running the game.
+**Windows distribution suspended.** Microsoft Defender flagged both the first edition ZIP and the second edition Windows program. Do not run or restore either file. Both have been withdrawn. [Read the incident notice](SECURITY.md).
 
-Choose the second edition program for your system. Each file runs offline in a terminal. No installation, network connection, browser or language runtime is needed.
+The Linux program runs offline in a terminal.
 
 | Program | Run from the download folder |
 | --- | --- |
-| [Windows x64](https://github.com/KirtusJ/Lattice-in-the-Forest/raw/refs/heads/main/play/earth-return.exe) | `.\earth-return.exe --color` |
 | [Linux x86-64](https://github.com/KirtusJ/Lattice-in-the-Forest/raw/refs/heads/main/play/earth-return) | `chmod +x earth-return` then `./earth-return --color` |
 
 [SHA-256 checksums](play/SHA256SUMS) · [Plain text manual](play/README.txt) · [Credits and licenses](play/NOTICE.txt)
@@ -53,7 +52,7 @@ There is **one ending**. Getting there takes 49–93 decisions. Each of the 100 
 
 [Canary](engine/return.rows) checks which moves exist, translates the visible menu to stable save slots and applies every consequence. [Humboldt](ui/game.hn) handles input, the journal and the [terminal artwork](ui/art.hn). Python packs the editable source and runs tests.
 
-With Git and 64-bit Python 3.11+ in the repository root, run `python tools/build.py`. The first build fetches pinned compiler sources into `.cache`, checks the module and writes both programs to `play/`. We built on Windows and exercised the Linux program in QEMU.
+With Git and 64-bit Python 3.11+ in the repository root, run `python tools/build.py`. The first build fetches pinned compiler sources into `.cache`, checks the module and writes the Linux program and module to `play/`.
 
 [Edition history](CHANGELOG.md) · [Visual and writing guide](brand/) · [Project catalog](CATALOG.md)
 

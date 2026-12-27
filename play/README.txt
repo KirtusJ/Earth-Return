@@ -7,13 +7,9 @@ the wire through the woods, fetch the upper phone, stay out of the hole.
 For adults. Includes drowning, confinement, grief and graphic bodily
 injury. This story is fiction. Never use it as diving or rescue guidance.
 
-Second edition. Open a terminal in the program's folder. The original
-ZIP was withdrawn after a Defender alert. Leave flagged files blocked.
-Read SECURITY.md in the repository before running the game.
-
-    Windows x64, in Windows Terminal
-
-        .\earth-return.exe --color
+Windows distribution is suspended. Defender flagged the original ZIP
+and the second edition Windows EXE. Do not run or restore either one.
+See SECURITY.md for the current incident notice.
 
     Linux x86-64
 

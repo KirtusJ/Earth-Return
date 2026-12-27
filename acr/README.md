@@ -1,5 +1,7 @@
 # Earth Return · Field book
 
+**Historical record. [Windows distribution is suspended](../SECURITY.md).**
+
 **This record discusses the ending.** [Play first](../README.md) to avoid spoilers.
 
 For the first edition the user allowed ten minutes for external grounding, then forty minutes from the first collaboration with Taylor. Grounding opened at 00:03:14 UTC on 27 December 2026. The first guest brief went out at 00:13:18. The delivery cutoff was 00:53:18.

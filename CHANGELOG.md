@@ -7,7 +7,7 @@ The red lantern on the cover now hangs on the same wire you follow from the truc
 - Choices have a fixed new layout. Use the numbers on screen or the verbs beside them. First edition E1 saves still work.
 - GEAR now shows the broken cutters, the missing bread, an injured finger and a change of hands for a lamp as they happen.
 - HELP and RESUME work during restart confirmation. Use LOG 2 to read back further and TALLY 1 to page through incident names.
-- The original ZIP is withdrawn following a Defender alert. Keep it blocked. See the [distribution notice](SECURITY.md) and [individual checksums](play/SHA256SUMS).
+- The Windows executable and original ZIP are withdrawn after separate Defender alerts. Keep both blocked. See the [distribution notice](SECURITY.md) and [individual checksums](play/SHA256SUMS).
 
 [Read the playtest report](acr/07-second-edition.md) for spoilers and measured results.
 

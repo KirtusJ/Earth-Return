@@ -2,11 +2,7 @@
 
 **Spoilers.** These command files replay two playtests from the title screen through the ending. Each line holds one ASCII command. Both runs finish with `SAVE`, `TALLY` and `QUIT`.
 
-From the repository root on Windows in PowerShell, run
-
-```powershell
-Get-Content tests/routes/careful.txt | .\play\earth-return.exe --plain
-```
+[Windows distribution is suspended.](../../SECURITY.md)
 
 On Linux, run
 

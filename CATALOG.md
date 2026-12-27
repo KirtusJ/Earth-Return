@@ -6,7 +6,7 @@
 | Form | Single-player terminal fiction in English |
 | Genre | Survival horror, cave exploration, psychological and body horror |
 | Audience | Adults. Confinement, drowning, grief, bodily injury and strong language |
-| Systems | Windows x64 and Linux x86-64 |
+| Systems | Linux x86-64 · [Windows distribution suspended](SECURITY.md) |
 | Interaction | Keyboard, line input, untimed decisions, undo, retry and transferable save codes |
 | Presentation | Plain text, truecolor or compact plain text |
 | Persistence | E1 history codes. No automatic file saves. Session incident tally |
@@ -22,7 +22,7 @@
 
 | Folder | Contents |
 | --- | --- |
-| [play](play/) | Standalone programs, checked module, controls and notices |
+| [play](play/) | Linux program, checked module, controls and notices |
 | [brand](brand/) | Cover illustration, terminal colors and writing guide |
 | [engine](engine/return.rows) | State transitions, visible choices and faithful replay |
 | [ui](ui/) | Terminal commands, journal, save handling and artwork |
