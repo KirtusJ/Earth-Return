@@ -5,3 +5,4 @@
 /play/earth-return binary
 *.reply.txt -text
 *.png binary
+*.zip binary

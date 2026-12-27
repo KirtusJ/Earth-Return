@@ -1,9 +1,11 @@
 # Checking Earth Return
 
-Run in the repository root. The commands use Python's standard library and Git. Leave Python assertions enabled. When starting with a clone, run `python tools/build.py` first. A build creates temporary files under `build/`. The two files in [routes](routes/) work directly with the packaged program.
+Run in the repository root. The commands use Python's standard library and Git. Leave Python assertions enabled. Run `python tools/build.py` before the graph and module checks. For the two direct tests, keep the distributed binaries in `play/`. A build creates temporary files under `build/`. The two files in [routes](routes/) work directly with the packaged program.
 
 | Command | Coverage |
 | --- | --- |
+| `python tests/release.py` | Verify all three artifact hashes and the six entries in the ZIP, then replay the [17 recorded interface tests](../acr/platforms.json) locally. Does not require a build. This test targets the exact distributed revision. |
+| `python tests/consequences.py` | Check paired walks against hand-selected consequences. The first loop of wire, cut strap, lunch, promise, oilcloth, injury and four complete returns are covered. Does not require a build. |
 | `python tests/explore.py` | Independently parse the three acts. Walk all reachable combinations of scene and facts. Save a witness for each in `build/cases.bin` and have [kernel.hn](kernel.hn) compare every transition to the linked Canary functions. |
 | `python tests/terminal.py` | Includes the previous check. Drive the packaged program through stdin, compare the available text and choices in all three modes, then reach each loss text and the one ending by typing verbs from the truck. Test refusals, resuming, invalid input, undo and restart. |
 | `python tests/terminal.py --all-states` | Add a longer sweep. Resume one legal history for every reachable state in plain mode, check the screen and gear, send an invalid command, and verify that SAVE still gives the same route. Runs up to four terminal sessions concurrently. |

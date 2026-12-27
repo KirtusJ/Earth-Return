@@ -10,9 +10,9 @@
 * The first yard of slack could be taken up without an acknowledgement. At 00:43:50–00:45:11 we took this back through Taylor. [Brief](taylor/04-brief.txt), [home response](taylor/yard.reply.txt), [guest display and read-back](taylor/04-trial.txt). The new line puts the same loose yard on the far side of a tree. A worker could be mistaken about its length. Leave time for doubt. Only the player who let out that yard and used the rag sees it. Request SHA-256 e334934813b3e6176b1e7b906346f19f7cc9a9d3d6a949d7576d9f77ab3935cf. Reply 11f3bd29af6a37ef34f66914046d434a724d91c6e6846bfc93975e8868c71abd.
 * Issued OFF in the disposable guest after reading the fourth note back. QEMU and its wrapper exited with status 0. The two monitoring threads reported exceptions during teardown after all four read-backs. The guest had no direct access to physical disks. The local relay ended with the guest.
 
-## Release candidate under check
+## Release artifacts
 
-The exact [programs and checked module](../play/SHA256SUMS) under review are below. The set of legal moves and their destinations stayed the same after 3df7bcd. One label changed to make the risk explicit. The new conditional sentence does change the compiled guard table. The new build was checked again.
+These checks apply to the following [programs and checked module](../play/SHA256SUMS). The set of legal moves and their destinations stayed the same after 3df7bcd. One label changed to make the risk explicit. The new conditional sentence does change the compiled guard table. The new build was checked again.
 
 | Artifact | SHA-256 |
 | --- | --- |
@@ -32,3 +32,19 @@ The exact [programs and checked module](../play/SHA256SUMS) under review are bel
 The strongest delayed consequence belongs to the rag. It can preserve a wrist, affect the reserve choice and give the player a way to pass the barb later. Taking the sandwich makes the paper available under the hill. Promising a ride changes what the dispatcher and the passenger say without becoming a required password. The choice at the forms can change who takes the pencil first. Both readings leave the last step to Nell.
 
 Some decisions converge quickly. For example, easing the wire again can leave the same equipment and tension regardless of the first yard. The opening already distinguishes those histories. We judge the slow shift from routine work to physical impossibility, the tightening spaces and the return to the forms to answer the creative brief. Fear and satisfaction remain judgments. These playtests involved AI collaborators and automated checks. There was no independent human audience test.
+
+## 00:46–00:50 · G5 checking and judgment
+
+The [long Windows sweep](terminal-check.txt) completed with exit 0. In 508 processes the harness supplied 652,807 input lines and compared 165,271 frames, including a visit to each of the 160,134 logical states. Some input lines deliberately followed QUIT to check that the program stopped. State coverage used one valid history per state in plain mode. The 378 distinct combinations of prose, details and legal choices were checked separately in every display mode. Each live state had a working continuation. No assertion about testing every possible input or every possible history follows from this.
+
+The [platform record](platforms.json) contains the output digests and sizes from 17 paired redirected runs. Windows and a Debian x86-64 kernel in disconnected QEMU matched across 3,463,539 bytes per platform. This includes two full [player tapes](../tests/routes/) in all three modes and one 4,086-command incident run. All 133 loss texts were visited twice, with 136 checks of TALLY. All 100 incidents survived a win and restart. The Windows instance and recovered Linux transcript both passed [the ledger checker](../tests/ledger.py). A separate Linux serial session echoed all 19 commands, accepted a Windows save and reached the same ending. The serial harness was corrected to wait for the complete prompt before this run.
+
+The lead read back the submitted source, routes, home replies, results and digests, matched both sets of platform observations to the summary and repeated the [fixed revision checks](../tests/release.py). The [paired walks](../tests/consequences.py) also reached the same ending after changing the promise, the lunch or the wrist injury. These checks support claims 1–4 within the opening scope. The artistic judgment remains subjective. Linux execution was tested in a VM. Clean builds were performed on Windows.
+
+## G6 findings and release
+
+The user commissioned a working native horror game and publication on main in this repository. The game runs in its own terminal interface, offline, with one successful ending. [44e857a](https://github.com/KirtusJ/Lattice-in-the-Forest/commit/44e857afdbf999e759f09100d9a81f022191de9c) delivered the exact game above. A fresh clone ran the seven-loss route before building. The default build fetched the pins, regenerated all three binaries without a diff, and passed the terminal, limit and ledger checks. Both direct download links returned matching binaries.
+
+The final delivery adds the records, portable checks, player notes and a [ZIP](../play/Earth-Return.zip) containing the same two native programs, module, notices, hashes and controls. Its SHA-256 is c69a3433d16135a35630a2c430074a989f906cf495b52c565d2973415d0abca2. Verified all six entries and the Linux executable bit. Ran both color tapes from the extracted folder and compared them to the recorded outputs. The program created no files there. Source, test evidence and the playable edition are admitted for publication under the original commission. Reconcile the final main ref and the archive download after pushing.
+
+Limits for players include manual save codes, an in-session tally and scrolling in small windows. The story is a work of fiction. No claim of safe diving practice, formal content rating, protocol certification or human response is made.
