@@ -7,7 +7,6 @@ import hashlib
 import json
 import subprocess
 
-
 from explore import BIN, ROOT
 from ledger import fixture
 
@@ -37,17 +36,22 @@ def digest(data):
 
 if __name__ == "__main__":
     record = json.loads((ROOT/"acr/platforms.json").read_bytes())
+    lines = (ROOT/"play/SHA256SUMS").read_text().splitlines()
+    expected_lines = [f"{value}  {name}" for name, value in record["binaries"].items()]
+    assert sorted(lines) == sorted(expected_lines)
     for name, expected in record["binaries"].items():
         assert digest((ROOT/"play"/name).read_bytes()) == expected, name
     seen = set()
     total = 0
     for name, opts, tape in examples():
+        assert digest(tape) == record["input_sha256"][name], name
         result = subprocess.run([BIN,*opts], input=tape, capture_output=True, timeout=90)
         observed = dict(status=result.returncode, stdout_sha256=digest(result.stdout),
                         stdout_bytes=len(result.stdout),stderr_bytes=len(result.stderr))
         assert observed == record["redirect_details"][name], (name, observed)
         seen.add(name)
         total += len(result.stdout)
-    assert seen == set(record["redirect_details"])
+    assert seen == set(record["redirect_details"]) == set(record["input_sha256"])
+    assert len(seen) == record["redirected_process_pairs"]
     assert total == record["stdout_bytes_per_platform"]
     print("PASS", BIN.name, len(seen), "recorded cases,", total, "output bytes")

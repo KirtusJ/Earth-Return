@@ -1,7 +1,8 @@
 """Measure blind positional play with unlimited RETRY, using only terminal text.
 
-Take the preferred button if available, then the remaining buttons in
-ascending order (descending for last). Forget failed buttons on moving on.
+Try all buttons in ascending order for first and descending order for last.
+For second, start at two, count up and wrap to one, as in the review.
+Forget failed buttons on moving on.
 This deliberately knows nothing about scenes, gear or the meaning of verbs.
 """
 import re
@@ -40,7 +41,7 @@ def trial(preference, mode):
             if preference == "last":
                 keys.reverse()
             elif preference == "second" and len(keys) > 1:
-                keys[0], keys[1] = keys[1], keys[0]
+                keys.append(keys.pop(0))
             key = next(k for k in keys if k not in failed)
             send(key)
             result = screen()
