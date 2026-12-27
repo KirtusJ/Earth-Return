@@ -114,8 +114,14 @@ def strings(s):
 
 
 def data(name, payload):
+    if len(payload) > 50000:
+        parts = [payload[i:i+50000] for i in range(0, len(payload), 50000)]
+        keys = [f"{name}_{i}" for i in range(len(parts))]
+        return ("".join(data(k, part) for k, part in zip(keys, parts))
+                + f"fn {name}_bytes() {{ return join({', '.join(keys)}) }}\n")
     chunks = [payload[i:i+32].hex(" ") for i in range(0, len(payload), 32)]
-    return "data " + name + " = " + "\n".join(chunks) + "\n"
+    return ("data " + name + " = " + "\n".join(chunks) + "\n"
+            + (f"fn {name}_bytes() {{ return {name} }}\n" if name == "BOOK" else ""))
 
 
 def table(name, values):
@@ -186,4 +192,3 @@ def compile_story(folder, out):
         ("BOOK", body), ("SHELF", titles), ("VERBS", names), ("INDEX", labels), ("KIT", kit)))
     (out / "text.hn").write_bytes(text.encode())
     return scenes, masks
-

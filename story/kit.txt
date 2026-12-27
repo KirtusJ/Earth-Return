@@ -1,0 +1,20 @@
+|Line crew / Your name is still on the call sheet.
+bread|Two heels of bread, butter to butter, in wax paper.
+rag|A scrap of oilcloth from the take-up reel.
+splice|Crew splice / A square ear of tape for a cold thumbnail.
+soaked|Cold water in your clothes.
+pledge|A promise to the man in the suit. "I'll see you home."
+hush|The wire is quiet while you keep the tension off it.
+tape|Nell's last call. One diver. Something had her sleeve.
+spare|A spare hand lamp that will shine through a thumb.
+ink|Route mark / Feel for a steel washer on the dive line.
+reserve|Short third cylinder. Extra time, less clearance.
+scar|A red ring with an inch of wire just under the skin.
+tested|A lead held by the wood could never fall again.
+lit|The spare lamp is with Nell.
+broken|Only the handles of your cutters are left.
+short,!down|Your main bottles are gone. The reserve is running low.
+paper|A square of wax paper tucked in Nell's collar.
+cut,!bare|A piece of copper remains in Nell's arm.
+bare|The field set and belt were left in the air chamber.
+hurt|The pad of your middle finger is gone.

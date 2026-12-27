@@ -118,7 +118,7 @@ fn cstring(b,off) { return b[off:find(b,0,off)] }
 fn current(st) { return host(5,"er_replay",st[4:4+st[2]]) }
 fn terminal(s) { return host(5,"er_meta",s) & 3 }
 fn offset(s) { return get4(SHELF,(s & 1023)*4) }
-fn room(s) { return cstring(BOOK,offset(s)) }
+fn room(s) { return cstring(BOOK_bytes(),offset(s)) }
 fn verb_of(e) { return cstring(VERBS,get4(INDEX,4*e)) }
 fn label_of(e) { return cstring(VERBS,find(VERBS,0,get4(INDEX,4*e))+1) }
 fn match_choice(s,t) {
@@ -161,12 +161,13 @@ fn redraw(st) {
     return 0
 }
 fn paragraphs(m,s,detail) {
-    at = find(BOOK,0,offset(s)) + 1
+    book = BOOK_bytes()
+    at = find(book,0,offset(s)) + 1
     shown = 0
     loop {
-        g = get2(BOOK,at)
+        g = get2(book,at)
         if g == 0 { break }
-        t = cstring(BOOK,at+2)
+        t = cstring(book,at+2)
         if (g >> 15) == detail and host(5,"er_test",s,(g & 32767)-1) {
             prose(m,t)
             shown += 1
@@ -227,10 +228,11 @@ fn ledger(st) {
     m = st[1]
     section(m,"INCIDENTS  /  THIS SESSION")
     n = 0
+    book = BOOK_bytes()
     for id in 1 .. len(SHELF)/4 {
         if st[116+(id>>3)] & (1 << (id&7)) {
             n += 1
-            notice(m,cstring(BOOK,get4(SHELF,id*4)))
+            notice(m,cstring(book,get4(SHELF,id*4)))
         }
     }
     if n == 0 { prose(m,"No losses recorded.") }

@@ -1,0 +1,380 @@
+@t_truck|The last truck|0
+You have to put the other L in your sister's name on all three copies. The chief has already pulled the carbon out.
+Five days since Nell went into the cave. At four this afternoon the search became a recovery. You get one last job. Wind up the wire through the woods, fetch the upper phone, stay out of the hole.
+The others drive off. A spring in the road gravel below your truck keeps one white stone turning. On your seat there's a sandwich in wax paper and the recorder they used for calls from below.
+*The chief pencilled his radio channel on the dash. You're due to check in from the cave mouth. Your helmet, cutters and take-up reel are on the tailgate.
+>unwrap|Open the lunch Nell made you|t_heel|+bread
+>play|Listen to the last call|t_tape|+tape
+>work|Go straight to the reel on the tailgate|t_reel
+
+@t_heel|The two ends|0
+Two heels pressed butter to butter. Dry as a pair of coasters now.
+At eight you managed to convince your big sister the crust was the expensive bit. She let you have both ends of every loaf. Then one day you caught her telling her husband how she'd got out of eating crusts for thirty years.
+You have to sit on the running board until the laugh has gone out of you. You wrap it back up and put it inside your coat.
+*She irons the paper with a thumbnail. The folds are sharp enough to turn the rain.
+>play|Hear her on the recorder while you're sitting down|t_tape|+tape
+>reel|Take a moment to inspect the take-up reel|t_reel
+
+@t_tape|The last eight seconds|0
+The surface man asks for a count. You hear drops striking the metal shell of a phone.
+"One," Nell says.
+A squeak of neoprene against the mouthpiece. Then, very near, "That's my sleeve. Take your teeth out of it."
+The button pops up. Beneath the typed transcript somebody has written POSSIBLE SEAL in ballpoint. A seal this far up a freshwater creek would make the papers.
+*The label says FAR BANK. Nell made it through the flooded passage. You know that swim. You've laid line in it with her.
+>reel|Put the recorder down. Check the drum brake|t_reel
+>leave|Take your kit and shut the door on that voice|t_lamp
+
+@t_reel|Tailgate|0
+You've spent half your adult life fixing phones for people who are going to get them wet. There's one copper wire to each set. The earth makes the other half of the circuit.
+The night shift left the reel brake on. Beneath the first coil you find a repair in white tape and a folded square of old oilcloth. The last turn of tape sticks up.
+*The tab is intentional. Imagine having to get the tape off with fingers that no longer feel the cold.
+>peel|Learn the joint by touch before you go|t_ear|+splice
+>cloth|Pocket the oilcloth and shoulder the reel|t_lamp|+rag
+
+@t_ear|A little ear|0
+Your nail finds the edge. The last turn is folded back to leave a square ear for a cold hand to lift. All the crew's joints are dressed this way.
+There's a crease in the wire where the brake caught it. While you straighten it, a tug comes up the line from the trees. Probably a wet branch settling. Another, hard enough to snap the wire straight.
+*Water beads on the line, jumps when it jerks. A loop on the ground would show whether anything is still pulling.
+>feed|Let a yard out and watch it lie still|t_lamp|+hush
+>wrap|Take the rag and keep the wire taut|t_lamp|+rag
+
+@t_lamp|The red lantern|0
+You buckle your helmet and take the reel and cutters into the alders. Through their leaves you can still see the sea. At the end of the gravel a red lantern hangs from a nail. Rain has got under the laminate on its card.
+White tape marks our end.
+Reel it in through a rag.
+Cut round anything healed over.
+?rag|The oilcloth is in your pocket.
+?!rag|There's a greasy rag on a hook beneath the lamp.
+*A curl of graphite under the laminate where the pencil broke on HEALED. In the first stretch of alders, one fork has already closed over the wire.
+>rag|Draw the wire slowly through the cloth|t_pitch|+rag
+>fork|Start cutting round the first sealed fork|t_fork
+>haul|Lock the reel and pull the whole stretch free|t_taut
+
+@t_pitch|Pitch|0
+The reel takes up sixty yards. Copper whiskers stand up in the cloth. One has gone right through and pricks your thumb when you fold it away.
+A splice passes under your hand. Then the wire stops. It goes into a young alder at the height of your navel and comes out the other side. A shiny collar of new bark fits it exactly.
+*Three names and a heart are cut high on this tree. The bark's had years to close those cuts. Your wire went up on Monday.
+>ease|Ease the line and cut out the buried length|t_limb|+hush
+>study|Study the splice before you nip either side|t_fork|+splice
+>wind|Put the reel in its high gear and wind|t_taut
+
+@t_fork|Bridge cut|0
+You leave two copper ends flush with the bark. A pale bead wells up on each one.
+?!splice|You lift the white dressing at the next joint. The crew folds the tape back at the end to make a square ear. You'll know it blind now.
+?splice|Another ear of white tape lifts at the next joint. Deep inside the dressing is a dead winged ant. The sharp smell of it stays on your fingers.
+Beyond the cut, the free wire ticks against your trouser button, harder and harder.
+*All the branches overhead have gone still. It's the far length, the one leading up to the cave, that wants to move.
+>hurry|Hurry on with the line taut above the mud|t_limb|+splice,-hush
+>slack|Pay out enough slack to still it|t_limb|+splice,+hush
+
+@t_taut|The brake shoe|0
+The trunk gives an inch. Under your left boot the soil rises another inch. You can smell a cellar full of old potatoes. The whole root plate is coming up. Behind it a white wedge of sky grows among the branches.
+The reel locks against your belly. There's time to drop the harness if you give up your leverage.
+*An alder that small has no business lifting so much ground. Its roots are knitted into the roots of the trees behind it.
+>brace|Brace your heels and try to save the stand|t_windthrow
+>drop|Shed the reel and dive toward the gravel|t_spill|+soaked
+>slash|Slice the tight wire at your waist|t_string
+
+@t_spill|Ditch water|0
+Brown water runs down the inside of your shirt. You get to your feet as the alders go over in a single sheet. Ferns and a bird's nest land on the track, intact.
+The reel lies half buried. The trunk above it sweats so much sap you can hear it splash. The red lantern swings in ever smaller arcs.
+*The wire is clear of the wood. The harness is scuffed raw. A length of cloth hangs from the buckle.
+>dig|Dig the reel out and let some slack off|t_limb|+hush
+>strip|Recover the cloth. Wind fast to make up time|t_limb|+rag,-hush
+
+@t_windthrow|The understory|0|loss
+For a second you hold several tons of forest upright. Then a knee breaks and the root plate comes home.
+The hub of the reel and your right boot remain in view. The boot is still full of you.
+
+@t_string|The short end|0|loss
+The cut end comes back too fast to see. You feel a hot line below your chin. When you lower your head to see what you've done, the wind goes straight through your neck and whistles in the trees behind you.
+
+@t_limb|The climbing tree|0
+Half a mile in, the spruce boughs meet. Even the lowest is a good fifty feet up.
+Hanging by your hands from a much smaller tree once, you felt Nell take you by the ribs. You heard the whistle her chipped front tooth made when she breathed out.
+"I've got your weight. You can let go."
+The wire crosses a steep cut here. You can go high along a shelf between the trees or follow the creek to where it sinks.
+*A white lime mark on the trunks shows where the creek rose last winter. The wire disappears over the lip. You'll have to pick it up round the bend.
+>high|Climb onto the shelf among the spruces|t_high
+>creek|Go upstream under the shelf|t_creek
+
+@t_high|The colonnade|0
+You walk beside a file of old spruces so regular you could sight a gun down it. Nell taught you this one. Seedlings take on a fallen tree. Long after the nurse log rots away its children keep the line.
+There's still a tunnel under the roots where the trunk lay. A wet scraping sound follows you along it. The ground just ahead sags like the seat of a chair.
+*The lowest roots make a series of arches above the tunnel. The nearest has a raw patch the width of a back.
+>crawl|Get on your belly and look along the tunnel|t_tunnel
+>cross|Run the short stretch of sagging ground|t_trapdoor
+>edge|Keep your weight out on the flared roots|t_crown
+
+@t_tunnel|Under the colonnade|0
+You get your cheek down on the moss. A trail of helmet scrapes scores the roof of the tunnel. The marks get closer and closer together until they overlap. A curl of shaved yellow plastic still turns on the nearest one.
+Whoever crawled through here tried more and more often to lift their head. You can't see past the last scrape. The roof is that low.
+*There's a split in the bank halfway along, open to the creek. Water is rising in the nearest print.
+>follow|Crawl all the way to the last helmet mark|t_wedge
+>rise|Get up and use the roots above|t_crown
+>side|Go through the side split to the creek|t_wade|+soaked
+
+@t_crown|Crown shyness|0
+Up on the roots you can see over the blowdown. Above you the crowns leave a thin blue seam of sky between them. It runs on for hundreds of yards. Another seam joins it at a right angle. Five more open out from the end.
+You spread your fingers. The gaps fit.
+A few yards on, your wire is caught in the fork of a dead snag. The top leans well out over you.
+?hush|The slack you left hangs in a loose bight.
+?!hush|The wire hums like a bowstring.
+*Strips of wood are peeling off the high side of the snag. Wind hasn't moved a needle.
+>loop|Slip the loose wire over the fork|t_mark|+splice|hush
+>jerk|Jerk hard to get the wire off the snag|t_spear||!hush
+>climb|Go up the snag to see the shape in the canopy|t_branchfall
+>skirt|Leave the snag alone and pick up beyond it|t_nursery
+
+@t_creek|The disappearing stream|0
+There are fish in the footpath. Silver bars of fry hold their positions against a current running down the hill. A strip of bark floats past them. A drain in the streambed catches it and holds it upright, vibrating hard enough to blur the edges.
+Upstream, the whole creek pours through a bed of fractured limestone. The wire spans the water. Someone has made a crossing out of two planks and the side of a packing crate.
+*The crate is stencilled THIS WAY UP. You can read it in the water, right side up.
+>wade|Step off into the flooded path above the sink|t_wade|+soaked
+>plank|Try the planks one step at a time|t_planks
+>bark|Lift the standing bark and see what's under it|t_grate
+
+@t_planks|An inch of air|0
+The nail heads rise from the wood. The crate starts breaking up beneath you. There's an inch of clear air left between the planks and the moving water. Then half an inch.
+You can get wet or you can duck under the wire and make a long step onto the bank.
+?hush|There's enough slack to lift the wire over your head.
+?!hush|It's drawn up hard, high enough to catch you across the throat.
+*You're wearing the reel. As you shift your weight the line moves with you.
+>duck|Lift the slack over your head and duck through|t_mark|+splice|hush
+>duck|Try to get under the taut span and leap|t_garrote||!hush
+>kneel|Kneel and cut the span before crossing|t_nursery
+>water|Step down on the upstream side|t_wade|+soaked
+
+@t_wade|The lower track|0
+Water pours over the tops of your boots. You taste the water on your lips. Old pennies. At the bend the bottom disappears in reddish silt. Your leading foot touches something ridged and hard under the water. It moves up an inch against your sole and holds there.
+The thing is loaded like a spring. With your other foot you feel laces.
+*One boot, toe up, firmly wedged. There's no one in it. A branch has sprung back against the heel.
+>lace|Lever it away from you with the reel handle|t_boot
+>stand|Step hard on the boot to gain the bank|t_spring
+>bank|Scramble out among the bare roots|t_nursery
+
+@t_boot|Size nine|0
+The boot sails off downstream. A length of white tape, folded like a laundry label, stays caught on the reel. There's a name on the inside.
+M. HOLT. Your old line boss. They buried his empty boots in the bad year, when the cave gave back only the pad of his thumb. You carried one of them up the church steps yourself.
+*The tape hasn't yellowed. The ink still stains your fingertip. It smells faintly of peppermint.
+>read|Read the little folded tab on the wire, too|t_mark|+splice
+>climb|Leave it there and climb through the ferns|t_nursery
+
+@t_mark|The old dressing|0
+The wire is in your hands again. White tape at a repair, last turn folded back into a square ear. You hook a nail underneath.
+A second turn, also folded back. And a third. You unwrap quite a bit of tape before you get to the copper. Each layer has been put on by someone who thought they were the last.
+*Somebody has put a length of black thread under each new turn. There are tiny knots in it, close together as stitches.
+>loose|Leave a loose bight for the rest of the walk|t_nursery|+hush
+>strip|Wind to the hub for the last strip of rag|t_nursery|+rag,-hush|!rag
+>swift|Wind fast and go on with the line drawn up|t_nursery|-hush|rag
+
+@t_trapdoor|Surface tension|0|loss
+A sheet of moss gives way. You fall the length of a telephone pole through a slot so straight you scarcely touch either side. Your legs go into your chest at the bottom. Overhead the moss slowly levels itself.
+
+@t_wedge|Running out of room|0|loss
+You leave the next yellow mark. The roots lock your shoulders when you try to back out. The way ahead is too narrow to open your jaw. When the water finally comes you taste the boot black your crew uses to mark bad passages.
+
+@t_spear|The long splinter|0|loss
+You get the whole dead top down. A branch enters above your collarbone and comes out through the heel of your hand, pinning it to the earth. You can feel the wind up in the high branches by the circles your hand makes in the mud.
+
+@t_branchfall|The view from above|0|loss
+The snag comes apart in your hands. You land across a root and lose all feeling below the waist. Flat on your back you finally get a good look at the shape above you. It closes one finger at a time.
+
+@t_grate|The standing piece|0|loss
+The bark slips away. The creek takes your wrist to the bottom, neatly plugs a drain with your elbow, then levers you down by the shoulder. They'll put three inches in the report. Someone will ring back to make sure.
+
+@t_garrote|A shallow cut|0|loss
+The bank slides. The reel falls one way, you the other. Your mouth shuts on the wire with a click. It takes the corners of your smile back past your ears and leaves you hanging above the water by the hinges of your jaw.
+
+@t_spring|Thrown free|0|loss
+The bent branch lets go. It catches you under the jaw and drives your head back so far that you see the trees hanging down into the sky. When you hit the water the view stays the same.
+
+@t_nursery|The nursery|0
+Beyond the cut you have to turn sideways to pass between the trees. The trunks go up out of the reach of your headlamp. At their feet a line of knee-high hemlocks grows on a fallen log.
+The last one is shivering. Then the one before it. The shiver travels all the way up the row to you.
+Down on one knee you part the sword ferns. The log is wearing orange rescue coveralls.
+*The zipper runs for nine paces. At the near end, below a mess of small roots, there's an empty place for a name patch.
+>collar|Go to the collar and ask if they can hear|t_holt
+>wire|Keep your distance and trace the wire past it|t_seam
+>boots|Go round to the feet and look for an ID|t_feet
+
+@t_holt|On its side|0
+A mouth in a side seam. Grey beard hairs in the zip. That stain of chewing tobacco. It could be old Holt, the man who taught you the work. You went to his funeral.
+"Is the truck here?"
+It's a small voice. All the air has to come up a very long way. One corner of the mouth has been stretched to a sore by the weight of the trees.
+A hook of bare copper works into its cheek at each breath.
+*The cheek closes fast on the hook when you put a hand near it. A bit of slack in the line would let you work from the outside.
+>hook|Draw the hook out with a loop of slack|t_release||hush
+>hook|Reach between its jaws to lift the taut hook|t_pull||!hush
+>linen|Shade the mouth with the loose collar|t_seam
+>promise|Say, "I'll see you home."|t_promise|+pledge
+
+@t_release|Give|0
+You work a loop up under the lip, take the strain and slip the hook free. A glittering drop rolls the length of a beard hair.
+"That's better."
+A long sigh goes right down the suit, pushing a wave of pollen in front of it. For a moment the air is yellow. When it clears the mouth asks you again about the truck.
+*Beyond the first stitch the line is caught in the cloth a dozen more times. The shivering's stopped, for now.
+>promise|Tell him you'll see him home|t_promise|+pledge
+>trace|Trace the stitches while he rests|t_seam
+
+@t_feet|A diver's mark|0
+A pair of old boots stands beyond the long, filled legs of the suit. Small spruces grow out of both. A third tree, hardly more than a green brush, rises through the heel of a yellow diving fin.
+Nell paints little black arrows on all her gear. You can see one through the moss. It points toward a bank of white stone. A jet of water as fine as silk sprays from under the fin.
+*Water has scoured a channel in the rock where the spray hits. It's working its way deeper as you watch.
+>dig|Dig the fin out for evidence, roots and all|t_unshoe
+>call|Go back along the body and try to get an answer|t_holt
+>stone|Take the hint and search the limestone bank|t_stone
+
+@t_promise|Comfort measures|0
+"I don't need the whole trip," it says. "Just do the bit where you get me up."
+The saplings go still. Beneath them you feel a convulsion that goes on and on. You've ridden in ambulances with people that sick. Sometimes all there is to do is let them squeeze your hand.
+?tape|You remember Nell on the tape. Take your teeth out of it.
+The left sleeve squeezes and releases a stump it's worn to a point.
+*Each time the mouth opens you can smell peppermint on the breath.
+>stay|Put your arm through the sleeve and help it sit|t_lift
+>prop|Prop the head up on folded moss|t_seam
+>tell|Promise to send a team. Take the high bank|t_stone
+
+@t_seam|A buried length|0
+The phone wire has been stitched in and out of the coveralls in even, widely spaced bites. Where it goes in, a lip of skin has grown over it. Where it comes out, it's bright and wet.
+?pledge|"In the front," the mouth says. "I'm sick in the back."
+You need the end nearest the cave. Both ends are moving. Each twitch leaves a coin of blood on the cloth.
+*The lamp catches on a curl of white tape just beyond the last stitch. The line between the stitches is the colour of boiled shrimp.
+>thumb|Lift the ear of tape on the far side|t_white||splice
+>cloth|Use the cloth to feel for a joint beyond it|t_white|+splice|rag,!splice
+>draw|Pull the wire through till the skin lies flat|t_unpick
+>snip|Cut round the healed part, as the card said|t_forked
+
+@t_stone|The apron|0
+Under the trees is a landing of wet limestone. Rain sinks straight into it. Near the top of the apron a cairn marks the last safe step. Beyond that the stone is combed into flutes too deep for your lamp.
+A second trail of cairns leads down into a flute. Every stone rests on a smaller stone. Even the bottom one.
+*You can get round the head of the flutes on your hands and knees. Old white paint shows on the outer lip.
+>crack|Put your ear to the flute and listen|t_echo
+>crawl|Follow the painted trail on all fours|t_paint
+>step|Try the balancing stones for steps|t_balance
+
+@t_echo|The sound of an open throat|0
+Two voices carry up through the flute. One is saying the names of towns along the highway home. The other is the whistle Nell makes when she breathes out.
+?bread|The paper in your coat crackles as you lean over. The recitation stops. From a very great depth you hear another piece of paper crackle.
+There's room to get one arm down in there. A breeze cools the sweat on your palm. The stone pinches in just beyond the elbow.
+*A drink can trapped at the bottom has the profile of a postage stamp. The printing is still legible.
+>reach|Reach in up to the shoulder and call down|t_sounding
+>paint|Follow the white paint round to the far lip|t_paint
+
+@t_forked|The parting|0
+The wire forks. That's new. One run goes straight down the hill, straight as the row of young trees, without a nick in it. It ends in something red.
+The other takes a crooked run up to the bluff. You can feel the bumps of the joins through your gloves. There's a red light up there too.
+?splice|The upper joins have square ears of folded tape.
+A high note travels up the smooth run. Your ears ache.
+*The light above throws a shadow behind each leaf. The patch of red down below is getting bigger.
+>lower|Get close enough to see the red below|t_gullet
+>upper|Follow the pieced wire up to the bluff|t_white|+splice
+>bare|Lay an ear against the smooth wire|t_inner
+
+@t_gullet|The red below|0
+A red canvas rescue litter. You're on it. It runs the length of the valley. Silver buckles big enough to put your head through are coming up out of the moss on both sides.
+As you turn, the reel catches on a low branch. The smooth wire goes taut. Something downhill is winding it in. The strap rides up under your chin.
+*Your cutters are on your belt. The only thing joining you to the downhill length is the strap of the reel.
+>pull|Try to winch yourself back up by the wire|t_gum
+>rag|Throw the cloth over the branch to slip the strap|t_white|+splice,-rag|rag
+>strap|Cut the strap. Leave the reel and climb|t_white|+splice
+
+@t_white|The last repair|0
+The last joint has a square ear of white tape. You lift it with a thumbnail and feel the copper underneath. Above it, for the first time in a long while, nothing is trying to pull the wire away.
+You helped the crew bolt a biscuit tin to the cliff at the cave mouth. Inside it, under a list of frequencies, the upper phone is humming to itself. Below your boots water runs into blackness.
+*There's a small red bulb above the tin. You remember screwing it into the socket on the first night of the search.
+>answer|Lift the receiver to your ear|t_answer
+>unclip|Disconnect the set before you take it out|t_witness
+
+@t_pull|The bite|0|loss
+It holds you very gently by the finger. "Thank you," it says when the hook is out.
+It takes a little more of you with every word it knows. By the time it gets round to your name you have to stand on tiptoe.
+
+@t_unshoe|Rootstock|0|loss
+The fin comes away and a whole winter of trapped water comes out from under it. You reach the high bank. Thirty feet up, the water gets there too. It takes the name off your helmet one black letter at a time.
+
+@t_lift|Into the chair|0|loss
+You lift together on three. For an instant it's just the weight of a tired old man. He smells of the peppermints he used to give you when you were little.
+"That's the bit," he says.
+Then the whole wood sits up. Your arm stays in the sleeve.
+
+@t_unpick|The hem|0|loss
+One long pull, and the lips of the seam part. There's room in there for all the missing people on the board in the county office. Their hands come up together to help you in.
+
+@t_balance|The next stone|0|loss
+The whole construction turns under your boot with the smooth action of a bearing. You have time to see the next stone. Then the next. Years later you're still counting, long after you stopped falling in one piece.
+
+@t_sounding|How far|0|loss
+A hand takes yours. You get a good purchase against the lip of the flute. The hand turns over, laces its fingers through yours, and draws you into the crack, palm first, as easily as drawing a thread through a needle.
+
+@t_inner|The inner ear|0|loss
+The wire sings until you lift your head. Then the pain starts. You press the copper back into your ear. A little deeper. A little deeper still. You can hear music again the instant you stop hearing anything else.
+
+@t_gum|The carry|0|loss
+A buckle catches you in the small of the back. You feel the litter rising. From miles off comes a hoarse call of "Ready at the head?" Then, directly beneath you, the patient coughs.
+
+@t_paint|The old way in|0
+Under the mud the white paint resolves into a single diving fin. Nell used to do all the trail signs with a four-inch brush and one tin of road paint. You follow a row of her fins to the lamp at the upper station.
+The phone hums inside the biscuit tin you bolted to the cliff. Someone's done a terrible thing to the length of wire outside. It's been stripped and braided with hair.
+*The hair is quite fine and grey. Some strands have a bead of flesh at the root.
+>pull|Unplug the set by its insulated grip|t_witness
+>answer|Listen without touching the braid|t_answer
+>comb|Unwind the hair with your bare hands|t_knit
+
+@t_answer|The party line|0
+The earpiece is warm and damp. There's somebody on the line trying to get a lungful. Then your own voice, speaking with the calm good manners you save for people who are hurt.
+"Just take hold of my sleeve. You can do that for me, can't you?"
+The cloth at your wrist stirs in the draught from the grille.
+?tape|Nell on the tape, asking somebody to let go of her sleeve.
+?pledge|A small, patient cough. Somebody still waiting for a ride.
+*The voice continues to speak when you take your thumb off the key. It's asking for something to hold between its teeth.
+>count|Ask how many are on the line|t_count
+>lend|Muffle the grille with your cuff|t_milk
+>disconnect|Pull the plug and take the set|t_witness
+
+@t_count|Roll call|0
+You hear yourself counting. The numbers are coming out of the earpiece. Your own mouth is shut tight. At eleven a second voice starts on twelve so there's no break for breath. At twenty-three a third takes over. At thirty-four you feel your mouth opening.
+?pledge|The old man's voice comes on. "Count me out," he says very clearly. "I've got a lift."
+*Eleven per breath. Your lungs are already full and your tongue has found the back of your teeth.
+>join|Give them the next eleven|t_next
+>stop|Drop the receiver and unplug the set|t_witness
+>cut|Examine the white splice as you cut it free|t_witness|+splice|rag,!splice
+
+@t_witness|Off the wire|0
+You stow the disconnected phone. In the silence you hear a person trying for air.
+You cup your hands over the rock. At the back of a narrow crack something draws a breath, lets it out with a tiny whistle. That chip in Nell's front tooth. A cough. Wet fingers slip on stone.
+The rain comes hard now. A spruce slides six feet down the hillside, still upright. It's across your trail.
+*The crack admits two fingers. The rescue cache is just inside the main entrance, above the stream. Your radio still has a signal out here.
+>track|Head back up the trail to fetch help in person|t_uphill
+>radio|Call the chief and report signs of life|t_chief
+>mouth|Push your lips to the crack and breathe for her|t_share
+
+@t_chief|Hold there|0
+The chief reads your position back. "Two hours to turn the team. If she's breathing, you hold there. You hear me?"
+You hear a noise like a sheet ripping. A hundred trees follow the first one downhill, roots travelling on a single slab of earth. Between you and them the wire lifts off the ground.
+The gear cache is three strides inside the entrance. There's a high shelf behind it.
+*There are grey stones chattering in the hollow under the phone box. No gap between the roots is wider than your hand.
+>tin|Get down in the hollow under the phone box|t_press
+>inside|Get above the stream by the gear cache|k_cache|-tape,-hush
+>sprint|Try to run across the face of the slide|t_race
+
+@t_knit|The plait|0|loss
+The last knot takes a terrible pull. A patch of your scalp comes free, just over the ear. You wind up facing the cliff with your forehead in a wet cradle of hair. Somebody on the other end winds the drum.
+
+@t_milk|A good hold|0|loss
+You feel a gentle tug. Your coat slides up to the elbow. Somewhere in the hill a frightened woman is taking a very firm grip indeed. You watch the flesh of your wrist go into the round holes in twelve wet strings.
+
+@t_next|The relief|0|loss
+You say forty-four. You wait for somebody to come on and spell you. You say fifty-five. Then sixty-six. By seventy there's blood all over the tin mouthpiece and still you have enough air for one more.
+
+@t_share|The breath of life|0|loss
+You blow. The crack opens a fraction. When you break the seal to take a breath it pulls your lips in and closes on them. You can still hear the whistle of a little air going back and forth. It's in your own chest now.
+
+@t_uphill|Returning party|0|loss
+You get as far as the first spruce. It's walking down the hill on a raft of mud. You turn to run and the rest of the wood arrives. The chief tries you all night. By daylight he's getting answers.
+
+@t_race|The runner|0|loss
+You outrun the first rank of trees. The second rank is closer together. By the third you have to turn sideways. At the fourth the space between two trunks is exactly the width of the wire they strung through here on Monday.
+
+@t_press|Upper station|0|loss
+The cliff holds. The tin folds up neatly against your chest. You feel a slow, steady pressure as the emergency frequencies on the lid are embossed in reverse down the length of your breastbone.

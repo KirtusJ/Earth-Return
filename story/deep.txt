@@ -1,0 +1,562 @@
+# ACT III. Everything under the water is still a forest.
+@d_lung|The other shore|68
+The blow runs a long way through the stone.
+A knock comes back so close it hurts the bones in your ear. Then Nell, distinctly, through rock no thicker than the bottom of a cup.
+"Don't put anything down."
+You turn your head sideways to get one eye above water. On the far side of the air space a shelf slopes up out of the pool. A muddy seat. A place to get those bloody bottles off.
+*There's a heel print on the seat. Down inside the print is the heel.
+>sit|Sit up on the shelf and take the load off|d_cast
+>duck|Look under the shelf with your mask on|d_tree
+>sound|Test the shelf with a weight off your harness|d_lead
+
+@d_cast|Dovetail|68|loss
+For half a minute it is a pleasure almost sexual to be out of that harness. Then you try to stand. You leave a little meat on the seat.
+You sit down hard in the same place. The pieces fit so perfectly you can feel the wound stop bleeding.
+
+@d_tree|The underside of the seat|69
+A branch in full needle, big enough to sit on. There's a pair of hands cupped under it. Work gloves, split at the thumbs. Little freshwater shrimp are picking about in the open ends of the wrists.
+You swim the length of the branch looking for the tree.
+The trunk goes straight down. Your beam follows it until it's a hair. There's a whole blue distance down there in which it's still getting wider.
+*Hundreds of fishing weights among the needles. There's filament on the ones that are lying loose in the mud. On the ones hanging in clear water, every thread is cut.
+>trial|Find out what will hold a piece of lead|d_lead
+>slide|Stay off the wood and swim the gap beside it|d_wake
+>climb|Take the branch in both hands and pull up|d_bark
+
+@d_bark|New wood|69|loss
+Your fingers sink through the soft new bark. While you're still trying to get out, a thin green shoot pushes through the bed of a nail.
+One day someone will cut you here. They'll learn how old you were from the rings.
+
+@d_lead|Two leads|69
+One lead goes straight down. You hang another by its cord over the lip. Let the shelf take its weight. Cut the cord.
+The loose ends drift apart. The lead stays where it hung.
+You push. A resistance like a man's back. Let go and there's the lead again, in the same little dent it made in the water.
+*Even the flecks you shaved off with the cutters are fixed. There's clear water between them and the lead.
+>below|Pass underneath without touching the weight|d_wake|+tested
+>fist|Drag it free and keep hold of it|d_small|+tested
+
+@d_small|The small bones|69|loss
+You get it an inch from its place. It comes back the instant your grip slips, through your palm and out the back, carrying your glove into the hole. Two fingers are caught inside the glove. You could take them off, given a little air.
+
+@d_wake|A family on an outing|71
+The white guide ends at a knot on a steel eye. Next to it a second line goes down, threaded with tufts of orange wool. Nell's work.
+Your lamp picks out a diver kneeling a yard clear of the bottom. His hands have come off. They're still cupped under another man's head, keeping his ears dry.
+A third man kneels behind the first, taking his weight. And behind him another.
+?tested|You think of the lead. Your tongue hunts for a gap in your teeth.
+*A current combs every tuft the same way, into a low window under the kneeling men. The people behind them are so old their lights take candles.
+>row|Swim out beside the row to see how far it goes|d_procession
+>window|Take the orange thread down through the window|d_port
+>lift|Ease the first man's head out of those hands|d_pillow
+
+@d_pillow|The appointment|71|loss
+For an instant he's in your arms. In that instant another pair of hands comes up under your elbows. You turn your head as far as you still can.
+A woman behind you is trying to tell the next man back to let go of her.
+
+@d_procession|All the way to the bend|72
+You swim past a leather hood. A bronze faceplate full of small white crabs. A woman with a skin bag of air sewn to her cheek.
+Your beam falls short of the end of the line. Beyond it their own faint light continues up the curve of something so big you thought it was night sky.
+Every one of them went in after somebody.
+*Ahead of you the water has the light brown tint of tea. Light from the window is going out behind you, one kneeling person at a time.
+>turn|Swim back past the hoods to the orange line|d_port
+>far|Go far enough to see the first person|d_first
+
+@d_first|The reason|75|loss
+There is a small stone at the front. A perfectly ordinary stone. Under it, touching it just enough to keep it up, the soft blunt nose of an animal that's never had eyes.
+You can see it as plainly an hour after you've drowned.
+
+@d_port|The letter box|74
+The window is the space between two slabs that slid past each other. Your shoulders will go. A bottle on either side of your ribs will not.
+Beyond it you can see your sister's yellow helmet in a round pool of air. It's moving a few inches at a time, left and right. The mark of a woman looking for a hold.
+?reserve|The short reserve rides on its own clip at your thigh.
+*A smooth steel hoop hangs beside the orange line. Scrapes on the roof run right through the slot. The floor is lined with soft green needles.
+>stage|Push the rig through ahead, keeping it on a loop|d_feed
+>trail|Tow the bottles behind your boots on the loop|d_behind
+>park|Stand the rig in the bed of needles first|d_kelp
+
+@d_kelp|As fitted|74|loss
+It stands beautifully. You pull on the harness. The buckles cut four neat slits in the webbing. A bright steel cylinder stays where it was put, every breath you'll ever get hissing white out of its neck.
+
+@d_feed|An inch for the regulator|75
+Chest down. Left cheek on stone. Your breathing hose goes forward through the dark between your arms. Your bottles are through.
+Two more inches and your chin catches on a rise in the floor. You try to tuck it. The back of your head strikes the roof.
+You can't get your tongue back between your teeth. A groove in the rise runs under your right cheek.
+*There's a groove in the rise just wide enough for the hose. You can still turn your face into it. A screw on the helmet is already against rock.
+>face|Turn face down into the groove|d_blind
+>chin|Lift your chin and drive with both feet|d_hinge
+>light|Float the spare through to see what caught|d_mirror|-spare|spare
+
+@d_mirror|The loan of a light|75
+A hand takes the lamp. You see a band of tooth marks around the base of the thumb, where Nell bites when she's cold.
+She turns the lamp low and lays the beam along the groove. The rise is a man's neck. The groove is where his throat has been cut.
+*Freshly opened, from the other side. There's just clearance for your mouthpiece if you turn face down.
+>follow|Put your mouth to the cut and slide across|d_blind|+lit
+>pull|Catch the fingers and let Nell pull you out|d_lend
+
+@d_lend|The loan repaid|75|loss
+She gets your head and both arms out. The rest of you comes up in her hands as a hot thickness in the water. She holds your head up until the light she borrowed goes out.
+
+@d_hinge|The hinge|75|loss
+You clear the rise. The stone behind your head fits neatly into the hollow at the top of your spine.
+Your legs go on pushing. It's some time before anything arrives from your head to tell them to stop.
+
+@d_behind|The tow|75
+Your head gets through. You can see Nell's helmet and, underneath it, a wet chin. The rest of her is in one straight line across a hole.
+The bottles jerk to a stop behind your feet. You're stretched to the limit of the hose. A tug from behind. Two tugs. A very long tug. You ease your end. It eases too.
+*Every time you relax the loop the thing behind you pays out a few inches. When you pull, it pulls.
+>give|Feed the loop back until it goes slack|d_slack
+>kick|Pull against it with your heels|d_shoe
+>switch|Cut loose and use the short reserve|d_last|-reserve,+short|reserve
+
+@d_shoe|Shoe tree|75|loss
+One boot comes off. You feel it fill with a foot larger than yours. It searches around until it finds your bare sole and plants itself against you. You are the soft part of a vice that goes on closing after it meets.
+
+@d_last|A short third bottle|75
+The reserve comes up under your chin. Two quick, sour gulps from it and your ears clear. You cut away the main rig.
+Through the gap behind you, its straps settle around a long white shape like the roots of an upturned tree. You hear the first intake of breath.
+*There's a rack of full cylinders clipped up in the air space. You'll need them for any trip out.
+>surface|Keep the reserve on and surface under the helmet|d_sister
+>recover|Take the rig back before it uses all your air|d_avatar
+
+@d_avatar|The plum stone|75|loss
+You get a grip on the regulator. It has already grown gums. They work up over your glove in soft pink waves. Deep in the root ball something turns your thumbnail over with its tongue, sucking the last of the salt out.
+
+@d_slack|Six inches of play|75
+The straps creep past your feet. A shape that braced itself to take a pull drifts out of position. You work forward one rib at a time.
+Behind your knees the two bottles go through side by side. You have never heard anything so lovely as steel knocking on steel.
+*Your head comes up beside a tuft of orange wool. It's tied to a hoop within reach of Nell's boot.
+>air|Draw the bottles up on the loop as you surface|d_sister
+>step|Stand on the soft green bottom to get your arms free|d_ankles
+
+@d_ankles|A hundred feet|75|loss
+Your feet stay put. The rest of you floats up as far as it will go. A second pair of feet grows out of the raw white ends of your legs. They make the very same mistake.
+
+@d_blind|An old way through|75
+Face down you get another inch. A rush of heat across your lips. Something is trying to shut around the mouthpiece. You can feel the blunt edges of back teeth through the rubber. You stop to think. Your lip comes free.
+Your hands are on the far side. There's enough room in there to make a fist. On this side you could still push with your toes.
+*The pressure comes every time you push. When you go limp, the teeth drift apart and the water carries you a little farther.
+>push|Kick hard enough to clear the teeth at once|d_bite
+>drift|Open both hands and let the water move you|d_sister
+>metal|Wedge the cutters in its mouth|d_gullet
+
+@d_bite|The second regulator|75|loss
+There's an expensive little clack as it bites the valve off. You share what's left in your lungs with the man under you. He makes it last a long time.
+
+@d_gullet|Dental work|75
+The teeth close on the cutters. You go through in a cloud of enamel.
+A piece like a milk tooth settles in the fold of your hood. You pull the handles up with you. The jaws have snapped off flush with the hinge.
+*There's a small knife on Nell's chest strap. The band of orange wool on the handle is still there.
+>keep|Keep the broken handles and get your head up|d_sister|+broken
+>dive|Put a hand back to feel for the blades|d_gift
+
+@d_gift|A better tool|75|loss
+It gives you a good strong set of teeth. Two rows in the palm, with a bit of lip for closing over them. Your hand gets hungry first. You last almost to the elbow.
+
+
+@d_sister|Five days|73
+She has made a bridge of herself. Boot heels on one lip of a shaft, shoulder blades on the other. The whole long middle of her is shaking. Under her back, six inches down, a pair of open hands.
+One sleeve of her suit hangs in shreds. The phone wire goes into the inside of her elbow and out again at the underside of her upper arm. The skin has closed. Little blond hairs grow right up to the insulation.
+"Did you bring anything to eat?"
+*There's a rack of spare cylinders above her. Her lips have split in three places. A nest of empty ration tubes and a flask lie wedged in the rock beside her head. The hands follow the small of her back without quite touching.
+>lunch|Show her what you saved from the truck|d_heels||bread
+>water|Put the mouth of her flask to her lips|d_drink
+>brace|Tell her the hands are close enough to rest on|d_receive
+
+@d_receive|A long convalescence|73|loss
+"Thank Christ," she says.
+She sinks back into them. You feel her go wonderfully loose. When you try to lift her she opens her eyes and says, "Don't. I can feel everything they're holding."
+She starts with the weight of the hill.
+
+@d_heels|The expensive bit|73
+You show her two wet ends of bread. Her laugh comes in short spurts through the chip in her tooth.
+"God, you kept the paper."
+She lets you put a pinch of bread on her tongue. You put the rest against the rock where you can both see it. A clean little square of kitchen, seventy-three metres under the trees.
+*The paper still has a dry centre. She wants you to save it. A few drops from the roof have gone into the cut in her mouth.
+>fold|Tuck the paper inside her collar|d_shift|-bread,+paper
+>ask|Ask how long she's been holding herself up|d_hours|-bread
+
+@d_drink|Half a mouthful|73
+Her eyes shut when the metal touches her teeth. She takes half a mouthful and lets the rest run down her cheek.
+"How many have come through?"
+You say it's only you.
+"From this end," she says.
+*Her heels have worn two deep seats in the limestone. Fresh chips lie on the tops of her boots.
+>time|Ask when the hands came|d_hours
+>check|Make sure she's capable of letting something go|d_drop
+
+@d_hours|Short watches|73
+"Sometimes I can sleep. I get an hour, then there's a call and another one of you comes up."
+On the wall beyond her lamp you see the soles of a pair of fins. Orange thread through a split in the rubber. The very darn on your fins. Another pair behind those. The farthest are set deep in flowstone.
+"I've been asking them to drop something."
+*The fins stick out of the wall in pairs at the height of your face. Stone has grown over the oldest straps a little at a time.
+>proof|Ask her to show you how she knows|d_drop
+>trust|Go straight for the wire in her arm|d_shift|+doubt
+>pair|Pull at the newest pair by the straps|d_double
+
+@d_double|The understudy|73|loss
+A face comes through the wall in a bonnet of wet lime. Your face. You pull your own nose clear so you can breathe.
+Now there's no room for the two of you at the lip. You're the one without a grip.
+
+@d_drop|A small experiment|73
+You balance a loose nut on the shoulder of her suit.
+"Shrug."
+The nut falls clear into the shaft. The hands reach across one another for it. The water below makes a small, satisfying plip.
+She puts a second one on a palm. You feel the hand below it tighten. Nell turns the whole hand over. The nut hangs under it like a drop of water that can't fall.
+?tested|"Lead," you say. "Same thing with the lead."
+*You can still hear the first nut making its way down. A hundred brass bells where it's striking the sides.
+>safe|Come up beside her on the bare lip|d_shift|+certain
+>tip|Turn the hand farther to make the nut fall|d_dole
+
+@d_dole|An obligation|73|loss
+The nut stays put. The wrist turns and turns until it's a wrung-out strip no wider than a shoelace. Something breaks far below.
+A weight comes on your palm. You're kneeling under a forest full of rain.
+
+@d_shift|The buried length|73
+Nell wants an arm free to swing herself onto your side. A foot of cable above her elbow disappears into the roof. Below it the wire goes down between the waiting thumbs.
+"If I let them have my back I can't get it back again."
+?scar|The same warmth stirs in your wrist.
+?broken|The cutters are a pair of handles now. Nell wears her knife on her chest.
+*You remember the lantern card. A curl of graphite where the pencil point broke on the word HEALED. The section in her arm has a pulse.
+>ring|Cut on both sides of the healed length|d_offcut||!broken
+>knife|Use her knife to cut on both sides of the skin|d_saw||broken
+>draw|Ease the wire out through the old puncture|d_drawn
+>phone|Use your receiver to listen down the wire|d_dispatch
+
+@d_drawn|French seam|73|loss
+It seems to come easily. Nell can feel it moving in her arm and asks you to stop a second too late.
+Her sleeve fills. From the other end of the wire comes the whole wet branching cast of the blood supply to her hand.
+
+@d_dispatch|Incoming call|73
+You touch the phone to the exposed copper. A hundred distant voices resolve into the voice of a woman who once talked you through a difficult delivery beside the highway.
+"I'm going to need a location. Can you give me something on the surface?"
+Your thumb is on the switch. The wire in Nell's elbow strains towards you.
+?pledge|Under the woman you hear Holt counting seats in the truck.
+*She's been retired for nineteen years. You helped her pack up her desk. She took the black telephone home.
+>road|Give her the name of the road above|d_address
+>open|Open the switch and put the receiver away|d_offcut|+heard|!broken
+>unplug|Break contact and reach for Nell's knife|d_saw||broken
+
+@d_address|A usable address|73|loss
+She reads it back, all the way down to the milepost. Daylight comes on in the shaft.
+You see the underside of a van and a pair of bicycle tyres spinning freely. A few inches below them a child in a red helmet is beginning to understand that the road has gone.
+
+@d_saw|A knife with no point|73
+The insulation parts. Then the fine strands, one at a time. At each small ping Nell flinches. At the last she bites through the side of her tongue.
+She spits blood into the shaft. One hand comes up holding all of it in the shape it was when it left her mouth.
+*Two short ends of copper are sticking out of her arm. You have the blade. She's looking past you, at the severed wire above.
+>cover|Cover the ends and slide your arm under hers|d_catch|+cut,-tested,-heard
+>wipe|Get the blood off that palm with the flat of the blade|d_cup
+
+@d_cup|A mouthful|73|loss
+It rolls up the blade in one piece, still hot. You get the exact taste of her blood. Then you get the tongue, moving very fast and trying to make a case for being put back.
+
+@d_offcut|What the cutters weigh|73
+?heard|With the switch open you can still hear her asking, very far off.
+You cut close above and below the skin. The live ends spring away. A finger's length of wire stays in Nell. She takes her arm back as if somebody had finally handed her a suitcase she'd been waiting for.
+Below, the hands open wider.
+?scar|The piece buried in your wrist stands up like a compass needle.
+*You can put the cutters down in the water if you want to know what the hands will do. Her feet have started to slip.
+>elbow|Get your forearm under her good arm|d_catch|+cut,-tested,-heard
+>tool|Give the hands something else to catch|d_decoy|+cut,-tested,-heard
+>splice|Join the cut ends above her to restore the line|d_loop
+
+@d_loop|Return path|73|loss
+The connection is excellent. You can hear the red lantern ticking as it cools. You can hear a moth crawling inside it. The moth puts one dusty foot on the glass.
+You and Nell are in its shadow.
+
+@d_decoy|Tool allowance|73
+The hands follow the cutters down. You get a good second in which to see the shaft.
+From side to side, as far down as you can see, it's full of the backs of hands. Your light picks out the fine hairs. Acres of them, all moving in the draught.
+*The top pair comes up again. Each hand has the shape of a tool clenched inside it.
+>across|Brace on the lip and reach Nell before they open|d_catch|+busy
+>below|Turn your light into the seam between the hands|d_orchard
+
+@d_orchard|The shelter belt|73|loss
+At the bottom is the crown of a spruce in full sun. Then an entire hillside seen from above, right down to your open truck. There's a figure heading in to collect the wire.
+You lean far enough to warn them.
+
+@d_catch|The branch|73
+Nell shifts her hips. One boot slips. All at once you have your older sister by the ribs.
+She is so light.
+From the phone in your bag comes your own voice. "I've got your weight. You can let go."
+Her eyes are shut. Her good hand is white on a knob of rock. The fingers are starting to open.
+?busy|The hands below are still full of steel.
+*You were eight. The best part was always the little fall at the end when she took her hands away and let your feet find the ground. Your knee is right under her boot.
+>name|Say the words yourself into her ear|d_chorus
+>lower|Let her fall the last inch onto your knee|d_land|+down
+>hold|Keep all her weight until she stops shaking|d_burden
+
+@d_chorus|Choir practice|73|loss
+There are so many ways to say the same eight words. You hear yourself try them all. There is the voice you will have with false teeth. There is the voice with one lung left.
+When you look down she's gone.
+
+@d_burden|A dependable pair of arms|73|loss
+For an hour you hold her. For the second hour it's easier. Late in the third you feel the bones of your arms go down like roots through your knees.
+When she wakes up she asks you to put her down. You have forgotten how to do that.
+
+@d_land|Two on the ledge|73
+You give her an inch. She drops, finds your knee and pushes.
+You go down together on the hard lip of the shaft. Nell rolls on top of you, reaches behind your head and gets her fingers under your neck just before it hits.
+For a few seconds she holds you like that.
+Then, very carefully, she lets your head bump the stone.
+*Her knuckles are raw. She puts one of your hands on her back and takes it away. Then she does it again. You let her.
+>pack|Get the pair of cylinders down from their clips|d_spring
+>rest|Give her a moment to tell you what happened|d_true
+
+
+@d_true|What went in after her|73
+"I slipped on the way out. Something caught me by the sleeve. When I asked for help it took its teeth out and sent a man."
+She points at the shaft.
+"He'd been down here since before we had fire. He tried to get me up. Then he slipped."
+She coughs once, folding over her arm. "You know how you can tell where a log's gone to rot by the line of trees? Stand me up."
+*She stands. From here you can see one straight row of pale fins going into the hill. Above it, long white roots feed on the soft part of each calf.
+>line|Follow the tufts of wool to the cylinder rack|d_spring
+>down|Look down the shaft with her|d_earth
+
+@d_earth|Earth return|73
+The shaft has two walls and a floor a very long way down. You see, by the thin light showing through it, the print of every living thing standing on the earth above you.
+Four hooves. Two bare feet. Miles of tangled root.
+Every few seconds a foot goes up. Something rises to meet it on the way down.
+?pledge|One empty boot is right under your nose. You know the nails in the sole.
+*The cuff of Nell's sleeve has gone into the hole. It hangs there full of a long, imaginary arm.
+>snip|Tear off the empty sleeve and go|d_spring
+>touch|Fit your palm to one of the little feet|d_foot
+
+@d_foot|Walking lessons|73|loss
+You have a little girl by one foot. In a kitchen so far away it might be another planet, a father holds out both his hands.
+She lifts the other foot. You have just enough time to get your free hand up under it.
+
+@d_spring|The return siphon|72
+Six fresh cylinders and a row of black masks look down at you from their clips. Beyond them a long rip in the flooded floor takes the orange line away towards the spring.
+?short|Nell fits you out first. The short bottle comes off with a little frost round the valve.
+?lit|The spare lamp is on Nell's good wrist now. She gives it a shake to show you it's working.
+While you get her into the harness something knocks on the rock. Behind you a white face has come up into the air. Its first breath whistles through a chipped tooth.
+*Your sister's good hand is holding your belt. The face in the water is holding your belt too. You feel the two pulls exactly together.
+>drop|Ask both of them to drop what they're holding|d_belt
+>light|Shine a second lamp across the pool|d_shadow|-spare,+lit|spare
+>call|Ask each one a question only Nell would know|d_memory
+>cut|Cut the belt free of both hands|d_split||!broken,!busy
+
+@d_memory|Security question|72|loss
+You ask which part of the loaf was the expensive bit.
+They answer in your father's voice. You ask another question just to hear him say, "Well, sweetheart," the way he always used to before he had to think.
+You are still asking when the water comes up over the rack.
+
+@d_shadow|Backlight|72
+The second light strikes the face from below. The roots of the teeth glow a beautiful amber. In the mouth, where the tongue should be, you see the tips of five fingers working her lips from inside.
+The fingers draw back, bunch up and come through the teeth.
+*The hand has a hole in it where the mouth was. On the palm side your belt goes in. On the other side a tail of belt comes out.
+>buckle|Slip out of the belt and leave it buckled|d_water|+bare,-doubt,-certain,-short,-busy
+>free|Let Nell open the hand and take the belt|d_wrong
+
+@d_wrong|A face for work|72|loss
+The loose skin of the face comes up around her fingers. She can't shake it off. When you pull it inside out there's another face on the lining.
+It has a terrible, practical little smile. It knows what hands are for.
+
+@d_split|No purchase|72
+You get one jaw of the cutters under the belt. The cut end falls away on Nell's side. On the other it sticks straight out in the air, as stiff as a rule.
+The old rule comes back to you. Cut round anything healed over.
+*The waist strap of your harness is separate. The receiver is still clipped to the belt, inside its sealed bag.
+>leave|Leave the field set on the belt|d_water|+bare,-doubt,-certain,-short,-busy
+>salvage|Unclip the bag and bring the set out|d_pocket
+
+@d_belt|One request|72
+"Let the belt go, please."
+The woman on the ledge lets it go.
+The woman in the pool makes a face of such effort that your own eyes water. She lets one hand go by biting it off at the wrist. It stays fixed on the leather.
+?certain|Nell reaches into her hood and brings out a third nut. She drops it in your hand.
+?doubt|For the first time since you cut her loose you're absolutely sure which one you've got.
+*The field set is clipped to your belt. The fingers have grown through the brass tongue of the buckle. You can get out of the whole thing without opening it.
+>strip|Slip the belt off with the set still on it|d_water|+bare,-doubt,-certain,-short,-busy
+>phone|Take the bagged phone off the belt first|d_pocket
+>saveher|Try to catch the woman in the pool|d_more
+
+@d_more|Both of them|72|loss
+She is light. You set her carefully beside Nell. Already there's another head in the water.
+You get twelve up onto the ledge before your back gives. Six sisters take your weight. The other six start carrying people.
+
+@d_pocket|Holding for you|72
+It rings against your ribs. One short call from the upper station.
+?pledge|"I kept a place for you," Holt says. "Put me in front like you promised."
+?!pledge|The chief is calling for your count. You can hear a man in the background asking for the front seat.
+A line as fine as spider silk trails from the bag. It's going into the new punctures above Nell's elbow.
+*The phone you unplugged at the top has no bell. That sound ought to come from the little brass ringer nailed to the wall of the upper box.
+>bag|Send the bag back along the silk|d_water|+bare,-doubt,-certain,-short,-busy
+>count|Give the surface a count of two|d_passenger
+>tear|Tear off the silk and run for the water|d_ball
+
+@d_passenger|Full crew|72|loss
+"Two," you say. The chief says, "Plus the driver."
+A heavy man settles between your shoulders. The smell of peppermint comes into your mask. You get as far as the first tight bend before he needs you to pull over.
+
+@d_ball|A ball of string|72|loss
+It doesn't break. It unrolls. The pink cords come out through the punctures in Nell's arm and follow you to the water. The longest is dark blue. You know both the places it ought to be attached.
+
+@d_water|Going out|76
+Nell goes first down the rip. You clip the two loops of your buddy cord together. In the light from her helmet the water looks full of tiny mirrors.
+You get close enough to see a tooth in each one. Incisors, in thousands, cutting their way up out of the floor. The first one reaches the underside of the cord and begins to saw.
+?scar|The old wire in your wrist starts twitching in time with the stroke.
+*On the wall a high slot takes the orange line. Beside it the torrent goes down a smooth throat almost big enough to stand up in. Nell can see only the throat.
+>signal|Tap her boot and point out the high slot|d_slot
+>stream|Follow the strong flow into the tall throat|d_mill
+>third|Spend the reserve crossing above the teeth|d_shelf|-reserve|reserve
+
+@d_mill|The grist|81|loss
+For a hundred yards it's the easiest swimming you've ever done. Then the water pulls out of sight through a gap you could barely post a letter through.
+The sides are polished by people trying to stop.
+
+@d_shelf|Time to look|74
+On the reserve you can stay high long enough to see where the wool goes. It comes out of a split in the roof, continues across the ceiling and vanishes into a mat of white roots.
+Nell signals that she can see the same thing. You're above the teeth. Your cord is whole.
+*On the ceiling the roots are growing in parallel lines. Between the lines are narrow troughs of bare stone.
+>groove|Ease along the bare trough beside the wool|d_join|+link
+>pull|Take the roots by the handful and pull along|d_garden
+
+@d_garden|The turning of the year|74|loss
+You give the roots a pull. Up in the air the trees turn over, slowly, like sleepers on a narrow bed. You go round with them. In April your fingers come out of the ground curled tight as fern heads.
+
+@d_slot|The second narrow place|77
+The cord comes apart. Nell takes the slot with her good arm extended. You follow. A long file of stone knobs presses through the soft material of your suit, between your ribs.
+Halfway in, you meet the soles of her boots. She's stopped. A loose strip of suit is caught on a barb behind her knee. There's room for one hand between your cheek and the stone.
+?rag|The oilcloth is still tucked in your cuff.
+*Your fingers just fit together. Your fist won't. The barb points out towards the exit. The cloth must come back an inch to get free.
+>flat|Slide two fingers flat under the strip|d_skin||!rag
+>rag|Slip the oily cloth under it and slide it back|d_join|-rag|rag
+>fist|Get a grip and tear off the strip|d_clench
+>boot|Push hard against her boot with your head|d_staple
+
+@d_clench|A closed hand|77|loss
+You make a fist where the slot widens. The hand swells before you can get it out. You try to open it. There's a piece of fabric jammed between your fingers and the roof.
+Nell feels you tugging her cuff for the whole of the next hour.
+
+@d_staple|The staple|77|loss
+The barb goes through her leg and down into the stone on the other side. When you try to pull her back you feel the ends fold over.
+
+@d_skin|The snag|77
+You peel the cloth back. The barb turns in its socket and takes the pad off your middle finger. A clean cut, scarcely any pain.
+Nell flies forward into the dark. You try to follow and a bright thread comes tight between you and the barb.
+?scar|The thread runs to the old wire in your wrist. The finger is free.
+?!scar|The thread goes under the edge of your torn glove and comes out the other side of the finger.
+*It goes slack when you move back. The severed pad has stuck to the tip of the barb. It has your fingerprint.
+>loop|Move back an inch and work the loop over the tip|d_join|+hurt
+>bolt|Take the pain and swim hard for the exit|d_filament
+
+@d_filament|From the end|77|loss
+It's quite a lot longer than you think, the nerve that runs into your middle finger. You can feel your shoulder pass through the eye of the stitch before you lose the use of your back.
+
+@d_join|The upwelling|64
+There is daylight in the water.
+A million brown needles tumbling in a shaft of light. The spring. You can see the little white stone turning in its collar of gravel.
+A wire runs up through it. One square ear of white tape. Below it, where the light gives out, the orange thread turns away under a ledge.
+?splice|The ear is on the wrong side. They folded the tape in towards the wire. You couldn't get a cold nail under that.
+*The stone turns. Stops. Goes backwards. Comes to the same place and turns again. Below the ledge the frayed tufts of orange are all streaming violently away from you.
+>sun|Swim for the white stone in the light|d_gravel
+>wool|Keep to the orange line under the ledge|d_lastbend
+>test|Cover the lamp and watch the stone|d_dark
+
+@d_gravel|A stone in the road|0|loss
+You put your hand up into the road. You get your head up. Your truck is there.
+The stone weighs more than the truck. The hand that turns it belongs to a man lying just below the road, and he has to move you to do his job.
+
+@d_dark|Lights out|64
+The daylight goes out with your lamp.
+?lit|Nell switches off the little light on her wrist. The last of the sky goes black.
+There is a dark green glow below the ledge. It grows slowly, evenly, as it would if a cloud were passing over the sun.
+*The stone is a polished eye. You can feel the lens turning as it tries to find you again.
+>green|Go under the ledge in the dark|d_lastbend
+>flash|Put your lamp right up against the stone|d_optic
+
+@d_optic|Exposure|64|loss
+The pupil closes round you. You are printed, briefly and in exquisite colour, on the backs of a hundred thousand wet leaves. Each image goes on swimming until it reaches the edge.
+
+@d_lastbend|The elbow of the hill|21
+The water picks you up. Rock goes past your shoulders in a grey blur. Nell's heel hits you hard in the mouth.
+?link|A sharp pull on the cord. She's fallen behind you.
+?!link|Her glove comes out of the murk. You take hold. Now she's behind you.
+Her lips are moving around the rubber. She points at her elbow.
+The two cut ends have put out long white fibres. They're leading off into the rock, steadily taking up the strain.
+*There's still play in the fibres each time the current eases. Her bad arm has to move back towards the rock to get any slack.
+>fight|Use the force of the water to drag her out|d_unpack
+>give|Give back a little ground until the fibres bow|d_bow
+>hands|Pass the strain to your own wrist|d_relay||scar
+
+@d_unpack|Freight|21|loss
+The end of the wire comes out under her arm. A white piece of bone follows, then the smooth ball of a joint the size of a plum. Her hand is still closed on your sleeve. There's no reason for it to come open now.
+
+@d_relay|Relief|21|loss
+The buried inch takes the load. You watch Nell go up like a small moon.
+When she comes back with help you're able to tell her exactly where you are. All she needs is a receiver and somewhere to stick a nail in the ground.
+
+@d_bow|An inch|19
+You give her an inch. The white threads bow. She gets her good hand in under them.
+?paper|You see the wax paper in a pale fan behind her neck. She gets it round the ends.
+?!paper|She folds the loose rubber of her hood over the two stubs.
+One strand stays tight. It runs from the bend of her arm to the fingers of a man with a grey beard. In his other hand he has the front door of your truck.
+?pledge|You promised him a ride.
+*In the glass of the door you can see old Holt's face. His lips are forming a word. Home. His thumb is working at the button that locks the door.
+>ride|Open the door for him|d_infront
+>glass|Meet his eyes in the window|d_window
+>break|Knock the last strand off with your wrist|d_lastwire||!scar
+>touch|Put your scar against the taut strand|d_relay||scar
+
+@d_infront|Passenger side|19|loss
+He climbs in, taking your sister with him. You get behind the wheel. You can't leave them now.
+You drive for the rest of your life along the underside of that road. Now and then there's the sound of a car going over.
+
+@d_lastwire|The skin of your teeth|19
+The strand comes away with a noise you feel in your jaw. There's a blank patch where it touched your glove. Nell seizes your hand before anything has a chance to grow there.
+Your mask goes bright with sky. You feel something hard in your mouth.
+*The current has you both. The thing rolls under your tongue. A wedge of tooth where Nell's boot caught you.
+>spit|Catch the chip in your glove as you surface|d_out|+chip
+>close|Close your mouth round it. Keep hold of Nell|d_out
+
+@d_window|Roll it down|19
+You put your hand flat against the glass. Holt puts his palm against yours. A pale fan of old scars on his thumb, from when he taught you to strip wire.
+?pledge|You move your lips. "I'll see you home." This time you look at the hand.
+?!pledge|You look from his hand to the truck, the way you used to when a job was done.
+Very slowly, he rolls the window down. For one inch there's nothing between your palms.
+*The last turn of white tape has a little square ear, folded out for cold hands. His nail is under it. All he needs is a little more room to turn his wrist.
+>room|Draw your hand away and give him room|d_release|+holt
+>hold|Keep his hand pressed to yours|d_cab
+
+@d_cab|The passenger|19|loss
+You sit beside him in the cab. He puts the heater on. He unrolls a paper twist of peppermints and offers you the end one.
+Outside the windscreen you see Nell break the surface and call down for you, and all the words are bubbles.
+
+@d_release|The last joint|17
+Holt lifts the ear with his thumbnail.
+There is a very small click. The whole hillside drops the length of a fingernail.
+The current kicks you both up into a confusion of roots, tyres and green summer light.
+*Beyond the light, someone has flung a coat down on the road. It has a name on the breast. The letters are backwards through the cloth.
+>rise|Go up with Nell|d_out
+
+@d_out|Road gravel|0
+?chip|Your mouth fills with the taste of a penny. A triangle of tooth lies white against the black rubber of your glove.
+?!chip|Your mouth fills with the taste of a penny. You spit a triangle of tooth into the gravel.
+Beside you a woman in a torn suit coughs, gets onto her knees and is sick until there's nothing left.
+The chief comes running down the road. He gets an arm round you and you hear him say to somebody, in a voice you don't know at first because he's crying, "Get her a fucking chair."
+*The spring keeps one white stone turning. Every turn is a little different. You watch it for a long time.
+>chair|Get an arm round her and walk her to the chair|d_form
+>listen|Listen to her breathe for a minute first|d_whistle
+
+@d_whistle|The duet|0
+When she breathes out you hear the thin whistle. A second one just out of tune with it.
+It's coming from you.
+She makes you show her your front teeth. She takes hold of your chin with her good hand and starts laughing.
+*The chip in yours is the mirror of hers. A fine crescent of blood has dried on her thumb.
+>chief|Take her over to the chief|d_form
+
+@d_form|The third copy|0
+By morning the road has gone in three places. A man with a hand saw is cutting a way through the tops of full-grown trees sticking out of the gravel. They send a helicopter for Nell.
+The chief brings the forms over on a piece of board. He needs a witness to the correction. He's found a fresh piece of carbon.
+?holt|There's a square of white tape folded over the corner so you can get the copies apart.
+*Under PERSON RECOVERED he's put NEL again. He wants you to print the last letter hard enough to go all the way through.
+>write|Reach for the pencil to put the other L in|d_return
+>give|Offer Nell the pencil|d_return|+offer
+
+@d_return|Earth return|0|end
+?!offer|Nell catches your wrist. "Give it here. I can do that."
+?offer|Nell takes the pencil in her good hand. "Took you long enough."
+She puts the other L in her name. Then she crosses out RECOVERED on all three copies and writes WALKED.
+When the crew comes to lift her she makes them wait. She has you put a hand under each of her feet so she can stand up on the step. For one awful second you feel how easy it would be to keep her there.
+She taps you on the head with the pencil.
+You let her go.
+

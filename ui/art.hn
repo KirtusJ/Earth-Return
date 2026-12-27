@@ -150,14 +150,19 @@ fn art_depth(depth) {
     return join("-",decimal(depth)," m")
 }
 
-fn art_middle(kind) {
+# The wire closes around the point of contact as the passage narrows.
+fn art_middle(meta) {
+    kind = meta >> 8
     if kind == 1 { return "  LINE LOST  " }
     if kind == 2 { return "  THE END  " }
+    if (meta & 255) == 2 { return "..__/ o \\__.." }
+    if (meta & 255) == 3 { return ".._/[o]\\_.." }
     return "..___o___.."
 }
 
-fn art_link(mode, width, kind) {
-    m = art_middle(kind)
+fn art_link(mode, width, meta) {
+    kind = meta >> 8
+    m = art_middle(meta)
     n = width - len(m)
     if n < 0 { art_pad(width) return 0 }
     put(art_ink(mode,'m'))
@@ -169,17 +174,17 @@ fn art_link(mode, width, kind) {
     put(art_ink(mode,0))
 }
 
-fn art_bar(mode, left, right, kind) {
+fn art_bar(mode, left, right, meta) {
     art_pad(art_margin(mode))
     put(art_ink(mode,'s'),left,"  ")
-    art_link(mode,art_width(mode)-len(left)-len(right)-4,kind)
+    art_link(mode,art_width(mode)-len(left)-len(right)-4,meta)
     put("  ",art_ink(mode,'s'),right,art_ink(mode,0),"\n")
 }
 
 # The low byte of meta is the act. Above that, 0 live / 1 loss / 2 ending.
 fn header(mode, meta, depth, name) {
     art_begin(mode)
-    art_bar(mode,art_place(meta & 255),art_depth(depth),meta >> 8)
+    art_bar(mode,art_place(meta & 255),art_depth(depth),meta)
     m = art_margin(mode)
     art_pad(m)
     put(art_ink(mode,'t'))
@@ -218,14 +223,14 @@ fn choice(mode, index, verb, label) {
 }
 
 fn prompt(mode, kind) {
-    put("\n")
+    if kind == 0 { put("\n") }
     art_pad(art_margin(mode))
     if kind == 1 {
         if mode == 2 { put("RETRY   START   GEAR   HELP   QUIT") }
         else { art_print(mode,"@cRETRY@s last choice    @tSTART@s over    GEAR    HELP    QUIT") }
     }
     else if kind == 2 { art_print(mode,"@tCREDITS    START    QUIT") }
-    else if mode == 2 { put("Number or verb   LOOK  GEAR  BACK  SAVE  HELP") }
+    else if mode == 2 { put("Number or verb  LOOK  GEAR  BACK  SAVE  HELP") }
     else { art_print(mode,"@sNumber or verb   @m/   @sLOOK    GEAR    BACK    SAVE    HELP") }
     put("\n")
     art_cursor(mode)
