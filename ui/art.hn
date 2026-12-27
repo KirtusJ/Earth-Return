@@ -1,0 +1,232 @@
+# EARTH RETURN
+# ASCII woodcut and field set. The wire stays readable with no color.
+# 0 = plain, 1 = VT color, 2 = compact plain. Only hand-set art has ink
+# marks. No input, scene copy or command ever passes through art_print.
+
+data ART_WOOD =
+    "   @f    |@d                       /                       /      ,\n"
+    "   @f   /|\\  @d   '      /                     '                       @f |\n"
+    "   @f  ./|\\. @d                                               .       @f /|\\\n"
+    "   @f .-'|`-.@d   .      @tE  A  R  T  H     R  E  T  U  R  N@f           ./|\\.\n"
+    "   @f /-/@c+--.@m                                               |      @c.--+@f`-.\n"
+    "   @f./| | | @c`--.@m   | @d        .         /              '  @m /|\\  @c.--'@f /|\\-\\\n"
+    "   @f-.' | `.-   @c`--..@d    .       '               .        @c..--'@f  ./| | |\\.\n"
+    "   @f/-./|\\.-\\ @m   .'| @c`--..__                      __..---'@m |\\.-  @f-.' | `.-\n"
+    "   @f.'/ | \\`. @m  -./|\\.-     @c`--..___     ___..--'@m        / | \\   @f/-./|\\.-\\\n"
+    "   @f././|\\.\\. @m   / | \\     @d ^        @c`-o-'@d         ^   @m  ./|\\.   @f.'/ | \\`.\n"
+    "   @f.' /|\\ `._@m^  ./|\\.   @d  /|\\    /    @c|@d       '  /|\\  @m /-/|\\-\\  @f././|\\.\\.\n"
+    "   @f-/./|\\.\\-@m/|\\/-/|\\-\\ @d  ./|\\. '     @c_n_@d        ./|\\. @m.'/ | \\`.^@f.' /|\\ `._\n"
+    "   @f -./|\\.-@m./|\\./ | \\`.@d^ -/:\\-       @r[+]@d   /    -/:\\- ^@m/-/|\\-\\/|\\@f/./|\\.\\-.\n"
+    "   @f/.//|\\\\.@m-/:\\--/|\\-\\@d/|\\./|\\.       @c'-'@d        ./|\\./|@m\\./|\\../|\\@f../|\\.- \\\n"
+
+data ART_POCKET =
+    "    |         /                   '     |\n"
+    "   /|\\    E A R T H   R E T U R N      /|\\\n"
+    "  /-+--..                     .    ..--+-\\\n"
+    "  ./|\\.  '---..___        ___..---'   ./|\\.\n"
+    "  /:|:\\   ^       '--o---'      ^     /:|:\\\n"
+    "  //|\\\\  /|\\   .     |        ./|\\.  //|\\\\\n"
+    "  /:|:\\ ./|\\.       [+]    .  /:|:\\ ./|\\.\n"
+
+fn art_ink(mode, c) {
+    if mode != 1 { return "" }
+    if c == 'f' { return "\x1b[0;38;2;127;159;142m" }  # canopy
+    if c == 'm' { return "\x1b[0;38;2;92;128;122m" }   # middle distance
+    if c == 'd' { return "\x1b[0;38;2;67;90;90m" }     # in the rain
+    if c == 'c' { return "\x1b[0;38;2;212;169;115m" }  # copper
+    if c == 't' { return "\x1b[1;38;2;241;228;201m" }  # paper
+    if c == 'r' { return "\x1b[1;38;2;255;98;78m" }    # red glass
+    if c == 's' { return "\x1b[0;38;2;151;171;164m" }  # metal
+    return "\x1b[0m"
+}
+
+fn art_print(mode, t) {
+    i = 0
+    while i < len(t) {
+        j = find(t, '@', i)
+        put(t[i:j])
+        if j + 1 >= len(t) { break }
+        put(art_ink(mode, t[j + 1]))
+        i = j + 2
+    }
+    put(art_ink(mode, 0))
+}
+
+fn art_begin(mode) {
+    if mode == 1 { put("\x1b[0m\x1b[2J\x1b[H") }
+    else { put("\n") }
+}
+
+fn art_pad(n) {
+    for i in 0 .. n { put(' ') }
+}
+
+fn art_margin(mode) {
+    if mode == 2 { return 2 }
+    return 5
+}
+
+fn art_width(mode) {
+    if mode == 2 { return 44 }
+    return 67
+}
+
+fn art_center(mode, t) {
+    w = len(t) - count(t, '@') * 2
+    art_pad(art_margin(mode) + (art_width(mode) - w) / 2)
+    art_print(mode, t)
+    put("\n")
+}
+
+fn art_cursor(mode) {
+    art_pad(art_margin(mode))
+    put(art_ink(mode,'c'),"> ",art_ink(mode,0))
+}
+
+fn title(mode) {
+    art_begin(mode)
+    if mode == 2 { put(ART_POCKET) }
+    else { art_print(mode, ART_WOOD) }
+    put("\n")
+    art_center(mode,"@c17+   @sBody horror, drowning and confinement")
+    put("\n")
+    if mode == 2 {
+        art_center(mode,"[ START ]    RESUME <code>    HELP")
+        art_center(mode,"CREDITS    COLOR    PLAIN    COMPACT    QUIT")
+    }
+    else {
+        art_center(mode,"@c[ @tSTART@c ]     @tRESUME @s<code>     @tHELP     CREDITS     QUIT")
+        art_center(mode,"@sCOLOR    @m/    @sPLAIN    @m/    @sCOMPACT")
+    }
+    put("\n")
+    art_cursor(mode)
+}
+
+# Keep complete words inside the frame. A single very long word (for
+# example, a save code) can cross a line without losing any characters.
+# The first line begins where the caller left it. Later lines are indented.
+fn art_wrap(t, indent, width) {
+    i = 0
+    while i < len(t) {
+        if i > 0 { art_pad(indent) }
+        k = i
+        j = i
+        while j < len(t) and j - i < width and t[j] != 10 {
+            if t[j] == ' ' { k = j }
+            j += 1
+        }
+        if j < len(t) and t[j] != 10 and t[j] != ' ' and k > i { j = k }
+        put(t[i:j])
+        i = j
+        if i < len(t) and t[i] == 10 { i += 1 }
+        else { while i < len(t) and t[i] == ' ' { i += 1 } }
+        if i < len(t) { put("\n") }
+    }
+}
+
+fn prose(mode, t) {
+    m = art_margin(mode)
+    art_pad(m)
+    art_wrap(t,m,art_width(mode))
+    put("\n\n")
+}
+
+fn notice(mode, t) {
+    m = art_margin(mode)
+    art_pad(m)
+    put(art_ink(mode,'c'),"* ",art_ink(mode,0))
+    art_wrap(t,m + 2,art_width(mode) - 2)
+    put("\n")
+}
+
+fn art_place(act) {
+    if act == 1 { return "I    FOREST" }
+    if act == 2 { return "II   CAVE" }
+    return "III  DEEP"
+}
+
+fn art_depth(depth) {
+    if depth == 0 { return "SURFACE" }
+    return join("-",decimal(depth)," m")
+}
+
+fn art_middle(kind) {
+    if kind == 1 { return "  LINE LOST  " }
+    if kind == 2 { return "  THE END  " }
+    return "..___o___.."
+}
+
+fn art_link(mode, width, kind) {
+    m = art_middle(kind)
+    n = width - len(m)
+    if n < 0 { art_pad(width) return 0 }
+    put(art_ink(mode,'m'))
+    for i in 0 .. n / 2 { put('-') }
+    if kind == 1 { put(art_ink(mode,'r')) }
+    else { put(art_ink(mode,'c')) }
+    put(m,art_ink(mode,'m'))
+    for i in 0 .. n - n / 2 { put('-') }
+    put(art_ink(mode,0))
+}
+
+fn art_bar(mode, left, right, kind) {
+    art_pad(art_margin(mode))
+    put(art_ink(mode,'s'),left,"  ")
+    art_link(mode,art_width(mode)-len(left)-len(right)-4,kind)
+    put("  ",art_ink(mode,'s'),right,art_ink(mode,0),"\n")
+}
+
+# The low byte of meta is the act. Above that, 0 live / 1 loss / 2 ending.
+fn header(mode, meta, depth, name) {
+    art_begin(mode)
+    art_bar(mode,art_place(meta & 255),art_depth(depth),meta >> 8)
+    m = art_margin(mode)
+    art_pad(m)
+    put(art_ink(mode,'t'))
+    art_wrap(name,m,art_width(mode))
+    put(art_ink(mode,0),"\n\n")
+}
+
+fn section(mode, t) {
+    art_begin(mode)
+    art_bar(mode,"EARTH RETURN","FIELD SET",0)
+    m = art_margin(mode)
+    art_pad(m)
+    put(art_ink(mode,'t'))
+    art_wrap(t,m,art_width(mode))
+    put(art_ink(mode,0),"\n\n")
+}
+
+fn choice(mode, index, verb, label) {
+    m = art_margin(mode)
+    w = art_width(mode)
+    art_pad(m)
+    num = decimal(index)
+    put(art_ink(mode,'c'),"[",num,"] ",art_ink(mode,'t'),verb,art_ink(mode,0))
+    offset = 15
+    if mode == 2 { offset = 12 }
+    used = 3 + len(num) + len(verb)
+    if used + 2 > offset { offset = used + 2 }
+    if offset > w - 12 {
+        put("\n")
+        offset = 4
+        art_pad(m + offset)
+    }
+    else { art_pad(offset - used) }
+    art_wrap(label,m + offset,w - offset)
+    put("\n")
+}
+
+fn prompt(mode, kind) {
+    put("\n")
+    art_pad(art_margin(mode))
+    if kind == 1 {
+        if mode == 2 { put("RETRY   START   GEAR   HELP   QUIT") }
+        else { art_print(mode,"@cRETRY@s last choice    @tSTART@s over    GEAR    HELP    QUIT") }
+    }
+    else if kind == 2 { art_print(mode,"@tCREDITS    START    QUIT") }
+    else if mode == 2 { put("Number or verb   LOOK  GEAR  BACK  SAVE  HELP") }
+    else { art_print(mode,"@sNumber or verb   @m/   @sLOOK    GEAR    BACK    SAVE    HELP") }
+    put("\n")
+    art_cursor(mode)
+}

@@ -1,0 +1,24 @@
+* Reading your wish
+Your wish and the page about how things are made go to the model "home". Nothing else of yours does, unless you allow it.
+* The model writes
+| fn main() {
+|     put("White tape marks our end.\n")
+|     put("Reel it in through a rag.\n")
+|     put("Cut round anything healed over.\n")
+| }
+* Compiling
+* A trial in the stall
+It ran right through without inputs, and wrote: White tape marks our end.
+Reel it in through a rag.
+Cut round anything healed over.
+
+* The checkweighman asks you
+? Put "On the red lantern" into your system?
+  A line worker left these three pencilled instructions for the person collecting the wire.
+  script, 5 lines, 137 bytes
+  It goes to /programs/on-the-red-lantern.txt
+  Checksum 58c820586bed82522630413eba8be40863262daca991f3a2af21ba6a8daf3d7e
+  yes, no, or all (everything in that folder)
+> yes
+All done! It's in /programs/on-the-red-lantern.txt now. Say: open it. Or tell me what should be different.
++ /programs/on-the-red-lantern.txt

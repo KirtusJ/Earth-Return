@@ -1,0 +1,10 @@
+KIND: script
+TITLE: On the red lantern
+ABOUT: A line worker left these three pencilled instructions for the person collecting the wire.
+```
+fn main() {
+    put("White tape marks our end.\n")
+    put("Reel it in through a rag.\n")
+    put("Cut round anything healed over.\n")
+}
+```

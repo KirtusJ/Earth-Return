@@ -1,0 +1,44 @@
+# Replace only the entry point in Humboldt 0.6's command.
+# Slot PAGE now holds our compact bytecode. FUNCTIONS holds the checked
+# Canary module. The play cell gets only the power to call its functions.
+fn main(f, l) {
+    w = words()
+    style = "plain"
+    if len(w) > 1 {
+        if w[1] == "--color" { style = "color" }
+        else if w[1] == "--compact" { style = "compact" }
+        else if w[1] != "--plain" {
+            write(1, "EARTH RETURN   [--plain | --color | --compact]\nStart without arguments to play. Type HELP at any prompt.\n")
+            if w[1] == "--help" or w[1] == "-h" { return 0 }
+            return 2
+        }
+    }
+    o = list(13)
+    o[STEPS] = 100000000
+    o[MEMORY] = 0x8000000
+    o[POWERS] = 32
+    o[MOST] = 32
+    o[PLAIN] = 0
+    o[LOCKED] = 0
+    o[EXECUTABLE] = 0
+    host(6, SETTLE, host(6, PART, FUNCTIONS))
+    p = understood(host(6, PART, PAGE), nil)
+    p[NAME] = "earth-return"
+    k = kept(o, p)
+    r = translate(p, o[POWERS], 1, len(k) > 0)
+    if r != 0 { return complain(p, "refused", r, nil) }
+    p[SHOWS] = 0
+    b = bytes(0x1000000)
+    v = bytes(16)
+    line_in = style
+    loop {
+        if again(o, p, line_in, k) != 0 { return 1 }
+        if host(6, ANSWER) == 42 { return 0 }
+        p[CODE] = nil
+        at = next(b, v)
+        if at == -2 { return wrong("a line is longer than 16 MiB", "") }
+        if at < 0 { write(1, "\n"); return 0 }
+        line_in = b[at >> 32 : at & 0xffffffff]
+    }
+}
+

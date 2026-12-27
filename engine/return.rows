@@ -1,0 +1,109 @@
+# EARTH RETURN | State machine. Checked against all possible inputs.
+# The low ten bits name the place (zero means refusal).
+# The high bits are the facts still true on THIS walk.
+# We never trust a place, an option, or even a saved state from outside.
+# The packer writes immutable tables above this file. Index zero is a sentinel.
+
+fn er_origin(seed) -> u64
+    return FIRST_SCENE
+
+fn er_meta(s) -> u64
+    i = s & 1023
+    if i >= SCENE_LIMIT -> bad
+    m = places
+    r = m[i]
+    return r
+  link bad
+    return 3
+
+# A condition tests its required and forbidden facts against the same instant.
+# Prose, kit and option availability all ask this question.
+fn er_test(s, i) -> u64
+    if i >= GUARD_LIMIT -> no
+    a = required
+    b = forbidden
+    yes = a[i]
+    v = s & yes
+    if v != yes -> no
+    mask = b[i]
+    v = s & mask
+    if v != 0 -> no
+    return 1
+  link no
+    return 0
+
+# Player numbers count the choices that exist here, skipping those ruled out
+# by an earlier action. Return the record number, never a destination guess.
+fn er_choice(s, wanted) -> u64
+    if wanted == 0 -> none
+    m = er_meta(s)
+    k = m & 3
+    if k != 0 -> none
+    i = m >> 16
+    i &= 65535
+    end = m >> 32
+  link scan
+    if i >= end -> none
+    if i >= EDGE_LIMIT -> none
+    tests = guards
+    g = tests[i]
+    ok = er_test(s, g)
+    if ok == 0 -> next
+    if wanted == 1 -> found
+    wanted -= 1
+  link next
+    i += 1
+    -> scan
+  link found
+    return i
+  link none
+    return 0
+
+# The same move governs interactive play, retry, save restoration and QA.
+fn er_step(s, number) -> u64
+    i = er_choice(s, number)
+    if i == 0 -> refused
+    if i >= EDGE_LIMIT -> refused
+    t = release_bits
+    clear = t[i]
+    clear ^= 0xffffffffffffffff
+    s &= clear
+    t2 = take_bits
+    addend = t2[i]
+    s |= addend
+    return s
+  link refused
+    return 0
+
+# A save is a history, never a free choice of equipment or a room number.
+fn er_replay(path: read u8[n], n) -> u64
+    if n > 112 -> failed
+    s = FIRST_SCENE
+    i = 0
+  link more
+    if i >= n -> finish
+    option = path[i]
+    s = er_step(s, option)
+    if s == 0 -> failed
+    i += 1
+    -> more
+  link finish
+    return s
+  link failed
+    return 0
+
+# Short transcription check for a printed spool. No secret, no security claim.
+fn er_sum(path: read u8[n], n) -> u64
+    h = EDITION
+    i = 0
+  link more
+    if i >= n -> done
+    x = path[i]
+    h *= 31
+    h += x
+    divisor = 997
+    h %= divisor
+    i += 1
+    -> more
+  link done
+    return h

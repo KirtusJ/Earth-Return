@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.exe binary
+*.canary binary
+*.hb binary
+/play/earth-return binary
+*.reply.txt -text
+*.png binary

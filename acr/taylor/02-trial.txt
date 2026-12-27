@@ -1,0 +1,27 @@
+* Reading your wish
+Your wish and the page about how things are made go to the model "home". Nothing else of yours does, unless you allow it.
+* The model writes
+| Nell used to hang two lead weights from the practice branch. One for each of you.
+| 
+| Drop one into the silt. Hang the other from a drowned limb. Let it take the strain. Cut the loop.
+| 
+| Both ends float up. The lead stays put.
+| 
+| Now let Nell see a dead rescue diver still kneeling in open water. His hands have come apart at the wrists. They're cupped under a man's head as if he could still keep the man's ears dry.
+* The checkweighman asks you
+? Put "Two leads" into your system?
+  A test Nell can witness in the flooded timber.
+  text, 7 lines, 411 bytes
+  It goes to /notes/two-leads.txt
+  Checksum 1e84f249f520c1916f8786a3bc61ef364433193f3747a72fb98a8f14ac9983ba
+  yes, no, or all (everything in that folder)
+> yes
+All done! It's in /notes/two-leads.txt now. Say: open it. Or tell me what should be different.
++ /notes/two-leads.txt
+> read /notes/two-leads.txt
+Nell used to hang two lead weights from the practice branch. One for each of you.
+
+Drop one into the silt. Hang the other from a drowned limb. Let it take the strain. Cut the loop.
+
+Both ends float up. The lead stays put.
+
